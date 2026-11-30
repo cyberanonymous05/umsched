@@ -1,7 +1,8 @@
 # umsched -- memory behavior of concurrent small-language-model inference on a 16 GB unified-memory Mac
 
 Code and data for the manuscript *Memory Behavior of Concurrent Small-Language-Model Inference on a 16 GB Unified-Memory
-Apple-Silicon Device* (IEEE Access, manuscript Access-2026-57039, under review): the measurement harness, every
+Apple-Silicon Device* (IEEE Access, manuscript Access-2026-57039, under review). Archived on Zenodo:
+[doi:10.5281/zenodo.24696883](https://doi.org/10.5281/zenodo.24696883) (v1.0.0; all versions: [doi:10.5281/zenodo.24696882](https://doi.org/10.5281/zenodo.24696882)). Contents: the measurement harness, every
 experiment script and its configuration, the analysis scripts, the replication kits for a second Mac and for NVIDIA
 GPUs, the processed results and the raw per-request measurements and host telemetry.
 

@@ -25,3 +25,9 @@ authors:
 version: "1.0.0"
 date-released: "2026-12-01"
 license: MIT
+doi: 10.5281/zenodo.24696882
+repository-code: "https://github.com/cyberanonymous05/umsched"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24696883
+    description: "Version v1.0.0"
