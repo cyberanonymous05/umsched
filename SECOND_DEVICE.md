@@ -2,7 +2,7 @@
 
 > **Update 2026-11-28: done.** A friend's M2 (8 GB, macOS 15.6.1) ran the safe kit (`second_device_safe/`) on 2026-11-27; results in
 > `results/second_device_m2/`, written up as Amendment 53 (7 of 8 predictions held; Z7 per-window bound failed in one window; the optional
-> pressure step Z8 ran on 2026-11-28 and held, but the OS pressure level stayed normal, so shielding and the failure level are still untested on a second Mac). Paper: Sec. "A Second Apple-Silicon Mac", Supplement S5.
+> pressure step Z8 ran on 2026-11-28 and held, but the OS pressure level stayed normal, so shielding and the failure level are still untested on a second Mac). Paper: Sec. "A Second Apple-Silicon Mac", Appendix E.
 
 
 Why: every result comes from ONE 16 GiB M5. A second machine -- another chip generation and, ideally, a different RAM size -- tests whether
