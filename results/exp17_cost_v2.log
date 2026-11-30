@@ -1,0 +1,17 @@
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+router fp16 {'steady_gib': 0.875, 'cache_nbytes_gib': 0.875, 'peak_gib': 1.469, 'prefill_s': 1.2, 'decode_ms': 12.847}
+router uniform4 {'steady_gib': 0.253, 'cache_nbytes_gib': 0.246, 'peak_gib': 2.026, 'prefill_s': 2.832, 'decode_ms': 8.1}
+router chan4 {'steady_gib': 0.371, 'cache_nbytes_gib': 0.248, 'peak_gib': 0.992, 'prefill_s': 1.231, 'decode_ms': 37.952}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (288937 > 131072). Running this sequence through the model will result in indexing errors
+extractor fp16 {'steady_gib': 0.279, 'cache_nbytes_gib': 0.25, 'peak_gib': 0.801, 'prefill_s': 1.447, 'decode_ms': 9.021}
+extractor uniform4 {'steady_gib': 0.091, 'cache_nbytes_gib': 0.07, 'peak_gib': 3.387, 'prefill_s': 3.255, 'decode_ms': 9.151}
+extractor chan4 {'steady_gib': 0.105, 'cache_nbytes_gib': 0.071, 'peak_gib': 0.75, 'prefill_s': 1.467, 'decode_ms': 16.125}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+summarizer fp16 {'steady_gib': 0.898, 'cache_nbytes_gib': 0.875, 'peak_gib': 1.43, 'prefill_s': 2.371, 'decode_ms': 17.929}
+summarizer uniform4 {'steady_gib': 0.269, 'cache_nbytes_gib': 0.246, 'peak_gib': 1.606, 'prefill_s': 3.97, 'decode_ms': 13.178}
+summarizer chan4 {'steady_gib': 0.391, 'cache_nbytes_gib': 0.248, 'peak_gib': 0.995, 'prefill_s': 2.446, 'decode_ms': 42.916}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+reasoner fp16 {'steady_gib': 1.133, 'cache_nbytes_gib': 1.125, 'peak_gib': 1.617, 'prefill_s': 6.175, 'decode_ms': 31.006}
+reasoner uniform4 {'steady_gib': 0.331, 'cache_nbytes_gib': 0.316, 'peak_gib': 2.671, 'prefill_s': 10.449, 'decode_ms': 28.337}
+reasoner chan4 {'steady_gib': 0.464, 'cache_nbytes_gib': 0.319, 'peak_gib': 1.055, 'prefill_s': 6.27, 'decode_ms': 63.803}
+OUT

@@ -1,0 +1,196 @@
+studyB start Mon Oct  5 18:41:49 IST 2026
+pyapp probe: 16 launches, 16 ok, median 0.80s p95 0.80s
+pulse: avail 8.21 -> 6.34 GiB while ON (expect ~2 GiB drop)
+STUDYB SMOKE OK
+Traceback (most recent call last):
+[b3_l1_s1_unmanaged] sent=85 done=85 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s1_ar_b2.8_x10] sent=85 done=85 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s1_ar_b2.8_x30] sent=85 done=85 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s1_ar_b3.2_x10] sent=85 done=85 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s1_ar_b3.2_x30] sent=85 done=85 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s1_ar_b3.6_x10] sent=85 done=85 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s1_ar_b3.6_x30] sent=85 done=85 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s2_unmanaged] sent=42 done=42 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s2_ar_b2.8_x10] sent=42 done=42 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s2_ar_b2.8_x30] sent=42 done=42 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s2_ar_b3.2_x10] sent=42 done=42 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s2_ar_b3.2_x30] sent=42 done=42 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s2_ar_b3.6_x10] sent=42 done=42 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s2_ar_b3.6_x30] sent=42 done=42 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s3_unmanaged] sent=57 done=57 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s3_ar_b2.8_x10] sent=57 done=57 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s3_ar_b2.8_x30] sent=57 done=57 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s3_ar_b3.2_x10] sent=57 done=57 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s3_ar_b3.2_x30] sent=57 done=57 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s3_ar_b3.6_x10] sent=57 done=57 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s3_ar_b3.6_x30] sent=57 done=57 err/shed=0 abort=False 
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp03_studyB_tune
+     config  n    dslo  reduction    slo  c_on_p95  qualifies
+ar_b2.8_x10  3 -0.0670    -0.1271 0.8430    1.0538      False
+ar_b2.8_x30  3 -0.1165    -0.0166 0.7934    0.9497      False
+ar_b3.2_x10  3 -0.0630    -0.0879 0.8469    1.0160      False
+ar_b3.2_x30  3 -0.0608    -0.0546 0.8492    0.9846      False
+ar_b3.6_x10  3 -0.0454    -0.2362 0.8645    1.1546       True
+ar_b3.6_x30  3 -0.0866    -0.1593 0.8233    1.0818      False
+SELECTED ar_b3.6_x10
+288ef9606c020ad2
+Traceback (most recent call last):
+[b3_l1_s31_unmanaged] sent=42 done=42 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s31_lod_3.6] sent=42 done=42 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s31_ar_tuned] sent=42 done=42 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s31_ar_tuned_kv8] sent=42 done=42 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s32_unmanaged] sent=45 done=45 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s32_lod_3.6] sent=45 done=45 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s32_ar_tuned] sent=45 done=45 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s32_ar_tuned_kv8] sent=45 done=45 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s33_unmanaged] sent=63 done=63 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s33_lod_3.6] sent=63 done=63 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s33_ar_tuned] sent=63 done=63 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s33_ar_tuned_kv8] sent=63 done=63 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s34_unmanaged] sent=17 done=17 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s34_lod_3.6] sent=17 done=17 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s34_ar_tuned] sent=17 done=17 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s34_ar_tuned_kv8] sent=17 done=17 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s35_unmanaged] sent=49 done=49 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s35_lod_3.6] sent=49 done=49 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s35_ar_tuned] sent=49 done=49 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s35_ar_tuned_kv8] sent=49 done=49 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s36_unmanaged] sent=53 done=53 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s36_lod_3.6] sent=53 done=53 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s36_ar_tuned] sent=53 done=53 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s36_ar_tuned_kv8] sent=53 done=53 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s37_unmanaged] sent=58 done=58 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s37_lod_3.6] sent=58 done=58 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s37_ar_tuned] sent=58 done=58 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s37_ar_tuned_kv8] sent=58 done=58 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s38_unmanaged] sent=85 done=85 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s38_lod_3.6] sent=85 done=85 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s38_ar_tuned] sent=85 done=85 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s38_ar_tuned_kv8] sent=85 done=85 err/shed=0 abort=False 
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp03_studyB_heldout
+Traceback (most recent call last):
+[b3_l0.666667_s31_unmanaged] sent=22 done=22 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s31_lod_3.6] sent=22 done=22 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s31_ar_tuned] sent=22 done=22 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s31_ar_tuned_kv8] sent=22 done=22 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s32_unmanaged] sent=25 done=25 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s32_lod_3.6] sent=25 done=25 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s32_ar_tuned] sent=25 done=25 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s32_ar_tuned_kv8] sent=25 done=25 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s33_unmanaged] sent=40 done=40 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s33_lod_3.6] sent=40 done=40 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s33_ar_tuned] sent=40 done=40 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s33_ar_tuned_kv8] sent=40 done=40 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s34_unmanaged] sent=10 done=10 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s34_lod_3.6] sent=10 done=10 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s34_ar_tuned] sent=10 done=10 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s34_ar_tuned_kv8] sent=10 done=10 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s35_unmanaged] sent=33 done=33 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s35_lod_3.6] sent=33 done=33 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s35_ar_tuned] sent=33 done=33 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s35_ar_tuned_kv8] sent=33 done=33 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s36_unmanaged] sent=34 done=34 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s36_lod_3.6] sent=34 done=34 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s36_ar_tuned] sent=34 done=34 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s36_ar_tuned_kv8] sent=34 done=34 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s37_unmanaged] sent=44 done=44 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s37_lod_3.6] sent=44 done=44 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s37_ar_tuned] sent=44 done=44 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s37_ar_tuned_kv8] sent=44 done=44 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s38_unmanaged] sent=54 done=54 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s38_lod_3.6] sent=54 done=54 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s38_ar_tuned] sent=54 done=54 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l0.666667_s38_ar_tuned_kv8] sent=54 done=54 err/shed=0 abort=False 
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp03_studyB_heldout
+Traceback (most recent call last):
+[b3_l1_s31_idle] sent=42 done=0 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s32_idle] sent=45 done=0 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s33_idle] sent=63 done=0 err/shed=0 abort=False 
+Traceback (most recent call last):
+[b3_l1_s34_idle] sent=17 done=0 err/shed=0 abort=False 
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp03_studyB_heldout
+studyB done Mon Oct  5 22:13:20 IST 2026

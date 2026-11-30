@@ -1,0 +1,93 @@
+Loading weights:   0%|          | 0/326 [00:00<?, ?it/s]Loading weights: 100%|██████████| 326/326 [00:00<00:00, 12866.69it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (288936 > 131072). Running this sequence through the model will result in indexing errors
+SmolLM3-3B nll ctx=2048 w=0 16b=2.503 8b=2.502 4b=2.547
+SmolLM3-3B nll ctx=2048 w=1 16b=2.038 8b=2.034 4b=2.057
+SmolLM3-3B nll ctx=2048 w=2 16b=1.923 8b=1.920 4b=1.934
+SmolLM3-3B nll ctx=2048 w=3 16b=1.652 8b=1.651 4b=1.629
+SmolLM3-3B nll ctx=2048 w=4 16b=2.462 8b=2.462 4b=2.485
+SmolLM3-3B nll ctx=2048 w=5 16b=0.861 8b=0.860 4b=0.895
+SmolLM3-3B nll ctx=2048 w=6 16b=2.347 8b=2.343 4b=2.328
+SmolLM3-3B nll ctx=2048 w=7 16b=2.173 8b=2.174 4b=2.196
+SmolLM3-3B nll ctx=2048 w=8 16b=1.796 8b=1.803 4b=1.761
+SmolLM3-3B nll ctx=2048 w=9 16b=2.566 8b=2.555 4b=2.618
+SmolLM3-3B nll ctx=2048 w=10 16b=2.115 8b=2.118 4b=2.149
+SmolLM3-3B nll ctx=2048 w=11 16b=2.884 8b=2.881 4b=2.908
+SmolLM3-3B nll ctx=2048 w=12 16b=1.540 8b=1.534 4b=1.545
+SmolLM3-3B nll ctx=2048 w=13 16b=2.194 8b=2.196 4b=2.212
+SmolLM3-3B nll ctx=2048 w=14 16b=2.026 8b=2.019 4b=2.047
+SmolLM3-3B nll ctx=2048 w=15 16b=1.610 8b=1.618 4b=1.588
+SmolLM3-3B nll ctx=2048 w=16 16b=2.274 8b=2.282 4b=2.261
+SmolLM3-3B nll ctx=2048 w=17 16b=3.294 8b=3.298 4b=3.339
+SmolLM3-3B nll ctx=2048 w=18 16b=2.001 8b=1.998 4b=2.021
+SmolLM3-3B nll ctx=2048 w=19 16b=2.854 8b=2.861 4b=2.883
+SmolLM3-3B nll ctx=8192 w=0 16b=0.907 8b=0.908 4b=0.905
+SmolLM3-3B nll ctx=8192 w=1 16b=1.493 8b=1.490 4b=1.526
+SmolLM3-3B nll ctx=8192 w=2 16b=1.842 8b=1.831 4b=1.890
+SmolLM3-3B nll ctx=8192 w=3 16b=2.135 8b=2.134 4b=2.149
+SmolLM3-3B nll ctx=8192 w=4 16b=1.381 8b=1.383 4b=1.424
+SmolLM3-3B nll ctx=8192 w=5 16b=1.832 8b=1.824 4b=1.817
+SmolLM3-3B nll ctx=8192 w=6 16b=2.412 8b=2.406 4b=2.337
+SmolLM3-3B nll ctx=8192 w=7 16b=1.269 8b=1.263 4b=1.271
+SmolLM3-3B nll ctx=8192 w=8 16b=1.878 8b=1.873 4b=1.916
+SmolLM3-3B nll ctx=8192 w=9 16b=2.274 8b=2.281 4b=2.332
+SmolLM3-3B nll ctx=8192 w=10 16b=1.701 8b=1.707 4b=1.712
+SmolLM3-3B nll ctx=8192 w=11 16b=1.220 8b=1.225 4b=1.398
+SmolLM3-3B nll ctx=8192 w=12 16b=1.622 8b=1.622 4b=1.696
+SmolLM3-3B nll ctx=8192 w=13 16b=2.039 8b=2.046 4b=2.115
+SmolLM3-3B nll ctx=8192 w=14 16b=2.698 8b=2.705 4b=2.750
+SmolLM3-3B nll ctx=8192 w=15 16b=2.213 8b=2.220 4b=2.257
+SmolLM3-3B nll ctx=8192 w=16 16b=1.833 8b=1.852 4b=1.832
+SmolLM3-3B nll ctx=8192 w=17 16b=2.313 8b=2.318 4b=2.279
+SmolLM3-3B nll ctx=8192 w=18 16b=2.771 8b=2.780 4b=2.812
+SmolLM3-3B nll ctx=8192 w=19 16b=2.293 8b=2.288 4b=2.331
+== SmolLM3-3B nll done at 221s
+SmolLM3-3B mmlu q=0
+SmolLM3-3B mmlu q=50
+SmolLM3-3B mmlu q=100
+SmolLM3-3B mmlu q=150
+SmolLM3-3B mmlu q=200
+SmolLM3-3B mmlu q=250
+== SmolLM3-3B mmlu done at 309s
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+SmolLM3-3B passkey t=0 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=1 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=2 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=3 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=4 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=5 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=6 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=7 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=8 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=9 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=10 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=11 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=12 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=13 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=14 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=15 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=16 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=17 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=18 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=19 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=20 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=21 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=22 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=23 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=24 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=25 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=26 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=27 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=28 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=29 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=30 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=31 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=32 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=33 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=34 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=35 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=36 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=37 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=38 16b=1 8b=1 4b=1
+SmolLM3-3B passkey t=39 16b=1 8b=1 4b=1
+== SmolLM3-3B passkey done at 474s
+ALLDONE

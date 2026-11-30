@@ -1,0 +1,155 @@
+model,bits,trial,depth,key,answer,correct
+Llama-3.2-1B-Instruct,16,0,0.8177710407756604,95041,95041. Remember it.,1
+Llama-3.2-1B-Instruct,8,0,0.8177710407756604,95041,95041. Remember it.,1
+Llama-3.2-1B-Instruct,4,0,0.8177710407756604,95041,95041. Remember it.<|eot_id|>,1
+Llama-3.2-1B-Instruct,16,1,0.2801657519924735,62046,62046. Remember it.,1
+Llama-3.2-1B-Instruct,8,1,0.2801657519924735,62046,62046. Remember it.,1
+Llama-3.2-1B-Instruct,4,1,0.2801657519924735,62046,62046. Remember it.,1
+Llama-3.2-1B-Instruct,16,2,0.7988427563170095,14997,14997. Remember it.,1
+Llama-3.2-1B-Instruct,8,2,0.7988427563170095,14997,14997. Remember it.,1
+Llama-3.2-1B-Instruct,4,2,0.7988427563170095,14997,14997. Remember it.,1
+Llama-3.2-1B-Instruct,16,3,0.756982734706213,92136,92136. Remember it.,1
+Llama-3.2-1B-Instruct,8,3,0.756982734706213,92136,92136. Remember it.,1
+Llama-3.2-1B-Instruct,4,3,0.756982734706213,92136,"92136. 
+
+ = = August",1
+Llama-3.2-1B-Instruct,16,4,0.47434796227497666,21829,21829. Remember it.,1
+Llama-3.2-1B-Instruct,8,4,0.47434796227497666,21829,21829. Remember it.,1
+Llama-3.2-1B-Instruct,4,4,0.47434796227497666,21829,21829. Remember it.,1
+Llama-3.2-1B-Instruct,16,5,0.32274048968061864,83481,83481. Remember it.,1
+Llama-3.2-1B-Instruct,8,5,0.32274048968061864,83481,83481. Remember it.,1
+Llama-3.2-1B-Instruct,4,5,0.32274048968061864,83481,83481. Remember it.,1
+Llama-3.2-1B-Instruct,16,6,0.4560610447061173,74752,74752. Remember it.,1
+Llama-3.2-1B-Instruct,8,6,0.4560610447061173,74752,74752. Remember it.,1
+Llama-3.2-1B-Instruct,4,6,0.4560610447061173,74752,74752. Remember it.,1
+Llama-3.2-1B-Instruct,16,7,0.542797881659594,53033,53033. Remember it.,1
+Llama-3.2-1B-Instruct,8,7,0.542797881659594,53033,53033. Remember it.,1
+Llama-3.2-1B-Instruct,4,7,0.542797881659594,53033,53033. Remember it.,1
+Llama-3.2-1B-Instruct,16,8,0.7341295353710025,55850,55850. Remember it.,1
+Llama-3.2-1B-Instruct,8,8,0.7341295353710025,55850,55850. Remember it.,1
+Llama-3.2-1B-Instruct,4,8,0.7341295353710025,55850,55850. Remember it.<|eot_id|>,1
+Llama-3.2-1B-Instruct,16,9,0.8911681181455079,73024,"73024.
+
+ = = = =",1
+Llama-3.2-1B-Instruct,8,9,0.8911681181455079,73024,"73024.
+
+ = = = =",1
+Llama-3.2-1B-Instruct,4,9,0.8911681181455079,73024,"73024.
+
+ = = = =",1
+Llama-3.2-1B-Instruct,16,10,0.22816962708627564,51960,51960. Remember it.,1
+Llama-3.2-1B-Instruct,8,10,0.22816962708627564,51960,51960. Remember it.,1
+Llama-3.2-1B-Instruct,4,10,0.22816962708627564,51960,51960. Remember it.,1
+Llama-3.2-1B-Instruct,16,11,0.1351536063691067,87170,"87170.
+
+ = = = =",1
+Llama-3.2-1B-Instruct,8,11,0.1351536063691067,87170,"87170.
+
+ = = = =",1
+Llama-3.2-1B-Instruct,4,11,0.1351536063691067,87170,87170. Remember it.,1
+Llama-3.2-1B-Instruct,16,12,0.5119110562170962,50028,50028. Remember it.,1
+Llama-3.2-1B-Instruct,8,12,0.5119110562170962,50028,50028. Remember it.,1
+Llama-3.2-1B-Instruct,4,12,0.5119110562170962,50028,50028. Remember it.<|eot_id|>,1
+Llama-3.2-1B-Instruct,16,13,0.8337342185542819,97323,97323. Remember it.,1
+Llama-3.2-1B-Instruct,8,13,0.8337342185542819,97323,97323. Remember it.,1
+Llama-3.2-1B-Instruct,4,13,0.8337342185542819,97323,97323. Remember it.,1
+Llama-3.2-1B-Instruct,16,14,0.5112941172796112,84111,84111. Remember it.,1
+Llama-3.2-1B-Instruct,8,14,0.5112941172796112,84111,84111. Remember it.,1
+Llama-3.2-1B-Instruct,4,14,0.5112941172796112,84111,84111. Remember it. Wood,1
+Llama-3.2-1B-Instruct,16,15,0.2980119376218647,33964,"33964. 
+
+ = = Awards",1
+Llama-3.2-1B-Instruct,8,15,0.2980119376218647,33964,"33964. 
+
+ = = Awards",1
+Llama-3.2-1B-Instruct,4,15,0.2980119376218647,33964,33964. Remember it.,1
+Llama-3.2-1B-Instruct,16,16,0.2539217151882485,99392,99392. Remember it.,1
+Llama-3.2-1B-Instruct,8,16,0.2539217151882485,99392,99392. Remember it.,1
+Llama-3.2-1B-Instruct,4,16,0.2539217151882485,99392,99392. Remember it.,1
+Llama-3.2-1B-Instruct,16,17,0.26048537918959613,97211,97211. Remember it.,1
+Llama-3.2-1B-Instruct,8,17,0.26048537918959613,97211,97211. Remember it.,1
+Llama-3.2-1B-Instruct,4,17,0.26048537918959613,97211,97211. Remember it. V,1
+Llama-3.2-1B-Instruct,16,18,0.10298739364166076,74887,74887. Remember it.,1
+Llama-3.2-1B-Instruct,8,18,0.10298739364166076,74887,74887. Remember it.,1
+Llama-3.2-1B-Instruct,4,18,0.10298739364166076,74887,74887. Remember it.<|eot_id|>,1
+Llama-3.2-1B-Instruct,16,19,0.2235688648491519,65578,"65578. 
+
+ = = =",1
+Llama-3.2-1B-Instruct,8,19,0.2235688648491519,65578,"65578. 
+
+ = = =",1
+Llama-3.2-1B-Instruct,4,19,0.2235688648491519,65578,65578. Remember it.,1
+Llama-3.2-1B-Instruct,16,20,0.8042657231846629,58042,58042. Remember it.,1
+Llama-3.2-1B-Instruct,8,20,0.8042657231846629,58042,58042. Remember it.,1
+Llama-3.2-1B-Instruct,4,20,0.8042657231846629,58042,58042. Remember it.,1
+Llama-3.2-1B-Instruct,16,21,0.7777201970926955,26760,26760. Remember it.,1
+Llama-3.2-1B-Instruct,8,21,0.7777201970926955,26760,26760. Remember it.,1
+Llama-3.2-1B-Instruct,4,21,0.7777201970926955,26760,26760. Remember it.,1
+Llama-3.2-1B-Instruct,16,22,0.6934167578894856,73713,73713. Remember it.,1
+Llama-3.2-1B-Instruct,8,22,0.6934167578894856,73713,73713. Remember it.,1
+Llama-3.2-1B-Instruct,4,22,0.6934167578894856,73713,73713. Remember it.<|eot_id|>,1
+Llama-3.2-1B-Instruct,16,23,0.532915057101191,52616,52616. Remember it.,1
+Llama-3.2-1B-Instruct,8,23,0.532915057101191,52616,52616. Remember it.,1
+Llama-3.2-1B-Instruct,4,23,0.532915057101191,52616,52616. Remember it.<|eot_id|>,1
+Llama-3.2-1B-Instruct,16,24,0.7970715013543045,75410,75410. Remember it.,1
+Llama-3.2-1B-Instruct,8,24,0.7970715013543045,75410,75410. Remember it.,1
+Llama-3.2-1B-Instruct,4,24,0.7970715013543045,75410,75410. Remember it.,1
+Llama-3.2-1B-Instruct,16,25,0.5785472537657704,71741,71741. Remember it.,1
+Llama-3.2-1B-Instruct,8,25,0.5785472537657704,71741,71741. Remember it.,1
+Llama-3.2-1B-Instruct,4,25,0.5785472537657704,71741,71741. Remember it.,1
+Llama-3.2-1B-Instruct,16,26,0.41010544088858303,19740,19740. Remember it.,1
+Llama-3.2-1B-Instruct,8,26,0.41010544088858303,19740,19740. Remember it.,1
+Llama-3.2-1B-Instruct,4,26,0.41010544088858303,19740,"19740. 
+
+ = = =",1
+Llama-3.2-1B-Instruct,16,27,0.2201597832563615,63849,63849. Remember it.,1
+Llama-3.2-1B-Instruct,8,27,0.2201597832563615,63849,63849. Remember it.,1
+Llama-3.2-1B-Instruct,4,27,0.2201597832563615,63849,"63849. 
+
+ = = =",1
+Llama-3.2-1B-Instruct,16,28,0.40355693724025,44342,44342.<|eot_id|><|start_header_id|><|start_header_id|><|start_header_id|>,1
+Llama-3.2-1B-Instruct,8,28,0.40355693724025,44342,44342.<|eot_id|><|start_header_id|><|start_header_id|><|start_header_id|>,1
+Llama-3.2-1B-Instruct,4,28,0.40355693724025,44342,"44342. 
+
+ = = =",1
+Llama-3.2-1B-Instruct,16,29,0.5719933544084882,61784,61784. Remember it.,1
+Llama-3.2-1B-Instruct,8,29,0.5719933544084882,61784,61784. Remember it.,1
+Llama-3.2-1B-Instruct,4,29,0.5719933544084882,61784,"61784. 
+
+ = = =",1
+Llama-3.2-1B-Instruct,16,30,0.6103972646306658,49553,49553. Remember it.,1
+Llama-3.2-1B-Instruct,8,30,0.6103972646306658,49553,49553. Remember it.,1
+Llama-3.2-1B-Instruct,4,30,0.6103972646306658,49553,49553. Remember it.,1
+Llama-3.2-1B-Instruct,16,31,0.22063041533469496,59243,59243. Remember it.,1
+Llama-3.2-1B-Instruct,8,31,0.22063041533469496,59243,59243. Remember it.,1
+Llama-3.2-1B-Instruct,4,31,0.22063041533469496,59243,59243. Remember it.,1
+Llama-3.2-1B-Instruct,16,32,0.2916511694636187,60547,60547. Remember it.,1
+Llama-3.2-1B-Instruct,8,32,0.2916511694636187,60547,60547. Remember it.,1
+Llama-3.2-1B-Instruct,4,32,0.2916511694636187,60547,60547.<|eot_id|><|start_header_id|><|start_header_id|><|start_header_id|>,1
+Llama-3.2-1B-Instruct,16,33,0.17736327514539652,14703,14703.<|eot_id|><|start_header_id|><|start_header_id|><|start_header_id|>,1
+Llama-3.2-1B-Instruct,8,33,0.17736327514539652,14703,14703.<|eot_id|><|start_header_id|><|start_header_id|><|start_header_id|>,1
+Llama-3.2-1B-Instruct,4,33,0.17736327514539652,14703,14703. Remember it.,1
+Llama-3.2-1B-Instruct,16,34,0.27200322988470405,46549,46549. Remember it.,1
+Llama-3.2-1B-Instruct,8,34,0.27200322988470405,46549,46549. Remember it.,1
+Llama-3.2-1B-Instruct,4,34,0.27200322988470405,46549,46549. Remember it.,1
+Llama-3.2-1B-Instruct,16,35,0.3403360651832562,10683,10683. Remember it.,1
+Llama-3.2-1B-Instruct,8,35,0.3403360651832562,10683,10683. Remember it.,1
+Llama-3.2-1B-Instruct,4,35,0.3403360651832562,10683,"10683.
+
+ = = = =",1
+Llama-3.2-1B-Instruct,16,36,0.629771790670763,54735,54735. Remember it.<|eot_id|>,1
+Llama-3.2-1B-Instruct,8,36,0.629771790670763,54735,54735. Remember it.<|eot_id|>,1
+Llama-3.2-1B-Instruct,4,36,0.629771790670763,54735,54735. Remember it.,1
+Llama-3.2-1B-Instruct,16,37,0.7760594566996424,57973,57973. Remember it.,1
+Llama-3.2-1B-Instruct,8,37,0.7760594566996424,57973,57973. Remember it.,1
+Llama-3.2-1B-Instruct,4,37,0.7760594566996424,57973,57973. Remember it.<|eot_id|>,1
+Llama-3.2-1B-Instruct,16,38,0.8231334305567415,53442,53442. Remember it.,1
+Llama-3.2-1B-Instruct,8,38,0.8231334305567415,53442,53442. Remember it.,1
+Llama-3.2-1B-Instruct,4,38,0.8231334305567415,53442,53442. Remember it.,1
+Llama-3.2-1B-Instruct,16,39,0.21636796300874153,96452,96452. Remember it.<|eot_id|>,1
+Llama-3.2-1B-Instruct,8,39,0.21636796300874153,96452,"96452.
+
+ = = = Conclusion",1
+Llama-3.2-1B-Instruct,4,39,0.21636796300874153,96452,"96452.
+
+The pass key is",1

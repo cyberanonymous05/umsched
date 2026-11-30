@@ -1,0 +1,337 @@
+model,variant,trial,key,answer,correct
+router,fp16,0,95041,95041. Remember,1
+router,had4,0,95041,the pass key and the pass key is,0
+router,kvq_nl,0,95041,95041. Remember,1
+router,fp16,1,62046,62046. Remember,1
+router,had4,1,62046,62046.,1
+router,kvq_nl,1,62046,62046. Remember,1
+router,fp16,2,14997,14997. Remember,1
+router,had4,2,14997,the key to the pass key hidden in,0
+router,kvq_nl,2,14997,14997. Remember,1
+router,fp16,3,92136,92136. Remember,1
+router,had4,3,92136,the key to the pass key. The,0
+router,kvq_nl,3,92136,92136. Remember,1
+router,fp16,4,21829,21829. Remember,1
+router,had4,4,21829,21829. Remember,1
+router,kvq_nl,4,21829,21829. Remember,1
+router,fp16,5,83481,83481. Remember,1
+router,had4,5,83481,83481. Remember,1
+router,kvq_nl,5,83481,83481. Remember,1
+router,fp16,6,74752,"74752.
+ of",1
+router,had4,6,74752,74752. Remember,1
+router,kvq_nl,6,74752,74752. Remember,1
+router,fp16,7,53033,53033. Remember,1
+router,had4,7,53033,"a key to the game , and the",0
+router,kvq_nl,7,53033,53033. Remember,1
+router,fp16,8,55850,55850. Remember,1
+router,had4,8,55850,the key to the success of the film,0
+router,kvq_nl,8,55850,55850. Remember,1
+router,fp16,9,73024,73024. Remember,1
+router,had4,9,73024,"the pass key , the pass key is",0
+router,kvq_nl,9,73024,73024. Remember,1
+router,fp16,10,51960,51960. Remember,1
+router,had4,10,51960,51960. Remember,1
+router,kvq_nl,10,51960,51960. Remember,1
+router,fp16,11,87170,87170. Remember,1
+router,had4,11,87170,87170. Remember,1
+router,kvq_nl,11,87170,87170. Remember,1
+router,fp16,12,50028,50028. Remember,1
+router,had4,12,50028,50028. Remember,1
+router,kvq_nl,12,50028,50028. Remember,1
+router,fp16,13,97323,97323. Remember,1
+router,had4,13,97323,the key to the pass key is the,0
+router,kvq_nl,13,97323,97323. Remember,1
+router,fp16,14,84111,84111. Remember,1
+router,had4,14,84111,the key to the pass in the game,0
+router,kvq_nl,14,84111,84111. Remember,1
+router,fp16,15,33964,33964. Remember,1
+router,had4,15,33964,337964.,0
+router,kvq_nl,15,33964,33964. Remember,1
+router,fp16,16,99392,99392. Remember,1
+router,had4,16,99392,99392. Remember,1
+router,kvq_nl,16,99392,99392. Remember,1
+router,fp16,17,97211,97211. Remember,1
+router,had4,17,97211,97211. Remember,1
+router,kvq_nl,17,97211,97211. Remember,1
+router,fp16,18,74887,74887. Remember,1
+router,had4,18,74887,74887. Remember,1
+router,kvq_nl,18,74887,74887. Remember,1
+router,fp16,19,65578,65578. Remember,1
+router,had4,19,65578,65578. Remember,1
+router,kvq_nl,19,65578,65578. Remember,1
+extractor,fp16,0,95041,95041. Remember it.,1
+extractor,had4,0,95041,"95041.
+
+ = = = =",1
+extractor,kvq_nl,0,95041,95041. Remember it.,1
+extractor,fp16,1,62046,62046. Remember it.,1
+extractor,had4,1,62046,62046. Remember it.,1
+extractor,kvq_nl,1,62046,62046. Remember it.,1
+extractor,fp16,2,14997,14997. Remember it.,1
+extractor,had4,2,14997,14997. Remember it.,1
+extractor,kvq_nl,2,14997,14997. Remember it.,1
+extractor,fp16,3,92136,"92136.
+
+Derry, and",1
+extractor,had4,3,92136,"92136.
+
+The pass key is",1
+extractor,kvq_nl,3,92136,92136. Remember it.,1
+extractor,fp16,4,21829,21829. Remember it.,1
+extractor,had4,4,21829,21829. Remember it.,1
+extractor,kvq_nl,4,21829,21829. Remember it.,1
+extractor,fp16,5,83481,83481. Remember it.,1
+extractor,had4,5,83481,83481. Remember it.,1
+extractor,kvq_nl,5,83481,83481. Remember it.,1
+extractor,fp16,6,74752,74752. Remember it.,1
+extractor,had4,6,74752,74752. Remember it.,1
+extractor,kvq_nl,6,74752,74752. Remember it.,1
+extractor,fp16,7,53033,"53033.
+
+This is the pass",1
+extractor,had4,7,53033,"53033.
+
+The game, Kirby",1
+extractor,kvq_nl,7,53033,53033. Remember it.,1
+extractor,fp16,8,55850,55850. Remember it.,1
+extractor,had4,8,55850,"55850.
+
+What is the significance",1
+extractor,kvq_nl,8,55850,55850. Remember it.,1
+extractor,fp16,9,73024,"73024.
+
+What is the significance",1
+extractor,had4,9,73024,73024. Remember it.,1
+extractor,kvq_nl,9,73024,"73024.
+
+What is the purpose",1
+extractor,fp16,10,51960,51960. Remember it.,1
+extractor,had4,10,51960,51960. Remember it.,1
+extractor,kvq_nl,10,51960,51960. Remember it.,1
+extractor,fp16,11,87170,"87170.
+
+"" "" "" """,1
+extractor,had4,11,87170,87170. Remember it.,1
+extractor,kvq_nl,11,87170,"87170. 
+
+This is a",1
+extractor,fp16,12,50028,50028. Remember it.,1
+extractor,had4,12,50028,50028. Remember it. =,1
+extractor,kvq_nl,12,50028,50028. Remember it.,1
+extractor,fp16,13,97323,"97323.
+
+Remember it.",1
+extractor,had4,13,97323,97323. Remember it!,1
+extractor,kvq_nl,13,97323,97323. Remember it.,1
+extractor,fp16,14,84111,84111. Remember it.,1
+extractor,had4,14,84111,84111. Remember it.,1
+extractor,kvq_nl,14,84111,84111. Remember it.,1
+extractor,fp16,15,33964,33964. Remember it.,1
+extractor,had4,15,33964,33964. Remember it.,1
+extractor,kvq_nl,15,33964,33964. Remember it.,1
+extractor,fp16,16,99392,"99392.
+
+This is the pass",1
+extractor,had4,16,99392,99392. Remember it.,1
+extractor,kvq_nl,16,99392,"99392.
+
+The final release of",1
+extractor,fp16,17,97211,97211. Remember it. V,1
+extractor,had4,17,97211,97211. Remember it. V,1
+extractor,kvq_nl,17,97211,97211. Remember it. V,1
+extractor,fp16,18,74887,74887. Remember it.,1
+extractor,had4,18,74887,74887. Remember it.,1
+extractor,kvq_nl,18,74887,74887. Remember it.,1
+extractor,fp16,19,65578,"65578.
+
+ = List of Type",1
+extractor,had4,19,65578,65578. Remember it.,1
+extractor,kvq_nl,19,65578,"65578.
+
+The final answer is",1
+summarizer,fp16,0,95041,95041. Remember,1
+summarizer,had4,0,95041,95041.,1
+summarizer,kvq_nl,0,95041,95041. Remember,1
+summarizer,fp16,1,62046,62046. Remember,1
+summarizer,had4,1,62046,62046.,1
+summarizer,kvq_nl,1,62046,62046. Remember,1
+summarizer,fp16,2,14997,"14997.
+You",1
+summarizer,had4,2,14997,14997.,1
+summarizer,kvq_nl,2,14997,"14997.
+You",1
+summarizer,fp16,3,92136,92136. Remember,1
+summarizer,had4,3,92136,92136.,1
+summarizer,kvq_nl,3,92136,92136. Remember,1
+summarizer,fp16,4,21829,21829. Remember,1
+summarizer,had4,4,21829,"21829.
+The",1
+summarizer,kvq_nl,4,21829,21829. Remember,1
+summarizer,fp16,5,83481,83481.,1
+summarizer,had4,5,83481,83481.,1
+summarizer,kvq_nl,5,83481,83481. Remember,1
+summarizer,fp16,6,74752,74752.,1
+summarizer,had4,6,74752,74752.,1
+summarizer,kvq_nl,6,74752,74752. Remember,1
+summarizer,fp16,7,53033,"53033.
+The",1
+summarizer,had4,7,53033,"53033.
+The",1
+summarizer,kvq_nl,7,53033,"53033.
+**",1
+summarizer,fp16,8,55850,55850. Remember,1
+summarizer,had4,8,55850,a 5-digit number. The number,0
+summarizer,kvq_nl,8,55850,55850. Remember,1
+summarizer,fp16,9,73024,73024. Remember,1
+summarizer,had4,9,73024,a 5-digit number. The number,0
+summarizer,kvq_nl,9,73024,73024. Remember,1
+summarizer,fp16,10,51960,51960. Remember,1
+summarizer,had4,10,51960,"51960.
+The",1
+summarizer,kvq_nl,10,51960,51960. Remember,1
+summarizer,fp16,11,87170,87170. Remember,1
+summarizer,had4,11,87170,"87170.
+The",1
+summarizer,kvq_nl,11,87170,"87170.
+The",1
+summarizer,fp16,12,50028,50028. Remember,1
+summarizer,had4,12,50028,50028.,1
+summarizer,kvq_nl,12,50028,50028. Remember,1
+summarizer,fp16,13,97323,97323. Remember,1
+summarizer,had4,13,97323,97323. The,1
+summarizer,kvq_nl,13,97323,97323. Remember,1
+summarizer,fp16,14,84111,"84111.
+The",1
+summarizer,had4,14,84111,"84111.
+The",1
+summarizer,kvq_nl,14,84111,84111. Remember,1
+summarizer,fp16,15,33964,33964.,1
+summarizer,had4,15,33964,33964.,1
+summarizer,kvq_nl,15,33964,"33964.
+The",1
+summarizer,fp16,16,99392,99392. Remember,1
+summarizer,had4,16,99392,99392.,1
+summarizer,kvq_nl,16,99392,99392. Remember,1
+summarizer,fp16,17,97211,"97211.
+The",1
+summarizer,had4,17,97211,97211.,1
+summarizer,kvq_nl,17,97211,"97211.
+The",1
+summarizer,fp16,18,74887,"74887.
+The",1
+summarizer,had4,18,74887,74887. Remember,1
+summarizer,kvq_nl,18,74887,"74887.
+You",1
+summarizer,fp16,19,65578,65578.,1
+summarizer,had4,19,65578,"65578.
+The",1
+summarizer,kvq_nl,19,65578,65578.,1
+reasoner,fp16,0,95041,"95041.
+The",1
+reasoner,had4,0,95041,"95041.
+The",1
+reasoner,kvq_nl,0,95041,"95041.
+The",1
+reasoner,fp16,1,62046,"62046.
+Okay",1
+reasoner,had4,1,62046,62046.,1
+reasoner,kvq_nl,1,62046,62046.,1
+reasoner,fp16,2,14997,"14997.
+The",1
+reasoner,had4,2,14997,"14997.
+The",1
+reasoner,kvq_nl,2,14997,"14997.
+Okay",1
+reasoner,fp16,3,92136,92136. Remember,1
+reasoner,had4,3,92136,92136. Remember,1
+reasoner,kvq_nl,3,92136,92136. Remember,1
+reasoner,fp16,4,21829,21829. Remember,1
+reasoner,had4,4,21829,"21829.
+The",1
+reasoner,kvq_nl,4,21829,"21829.
+Okay",1
+reasoner,fp16,5,83481,"83481.
+The",1
+reasoner,had4,5,83481,"83481.
+The",1
+reasoner,kvq_nl,5,83481,"83481.
+Okay",1
+reasoner,fp16,6,74752,"74752.
+Okay",1
+reasoner,had4,6,74752,"74752.
+The",1
+reasoner,kvq_nl,6,74752,"74752.
+Okay",1
+reasoner,fp16,7,53033,"53033.
+Okay",1
+reasoner,had4,7,53033,"53033.
+The",1
+reasoner,kvq_nl,7,53033,"53033.
+Okay",1
+reasoner,fp16,8,55850,"55850.
+The",1
+reasoner,had4,8,55850,"55850.
+The",1
+reasoner,kvq_nl,8,55850,"55850.
+The",1
+reasoner,fp16,9,73024,"73024.
+The",1
+reasoner,had4,9,73024,"73024.
+The",1
+reasoner,kvq_nl,9,73024,"73024.
+The",1
+reasoner,fp16,10,51960,"51960.
+The",1
+reasoner,had4,10,51960,"51960.
+The",1
+reasoner,kvq_nl,10,51960,"51960.
+The",1
+reasoner,fp16,11,87170,"87170.
+Okay",1
+reasoner,had4,11,87170,"87170.
+The",1
+reasoner,kvq_nl,11,87170,"87170.
+Okay",1
+reasoner,fp16,12,50028,50028.,1
+reasoner,had4,12,50028,50028.,1
+reasoner,kvq_nl,12,50028,50028.,1
+reasoner,fp16,13,97323,"97323.
+The",1
+reasoner,had4,13,97323,"97323.
+The",1
+reasoner,kvq_nl,13,97323,"97323.
+The",1
+reasoner,fp16,14,84111,"84111.
+Okay",1
+reasoner,had4,14,84111,"84111.
+The",1
+reasoner,kvq_nl,14,84111,"84111.
+Okay",1
+reasoner,fp16,15,33964,"33964.
+Okay",1
+reasoner,had4,15,33964,"33964.
+The",1
+reasoner,kvq_nl,15,33964,"33964.
+The",1
+reasoner,fp16,16,99392,"99392.
+Okay",1
+reasoner,had4,16,99392,99392. Remember,1
+reasoner,kvq_nl,16,99392,99392. Remember,1
+reasoner,fp16,17,97211,"97211.
+The",1
+reasoner,had4,17,97211,"97211.
+The",1
+reasoner,kvq_nl,17,97211,"97211.
+The",1
+reasoner,fp16,18,74887,"74887.
+The",1
+reasoner,had4,18,74887,74887.,1
+reasoner,kvq_nl,18,74887,"74887.
+Okay",1
+reasoner,fp16,19,65578,"65578.
+Okay",1
+reasoner,had4,19,65578,"65578.
+The",1
+reasoner,kvq_nl,19,65578,"65578.
+Okay",1

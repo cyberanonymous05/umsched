@@ -1,0 +1,92 @@
+Loading weights:   0%|          | 0/362 [00:00<?, ?it/s]Loading weights: 100%|██████████| 362/362 [00:00<00:00, 12928.19it/s]
+granite-3.3-2b-instruct nll ctx=2048 w=0 16b=3.078 8b=3.078 4b=3.013
+granite-3.3-2b-instruct nll ctx=2048 w=1 16b=1.954 8b=1.959 4b=1.955
+granite-3.3-2b-instruct nll ctx=2048 w=2 16b=2.363 8b=2.355 4b=2.389
+granite-3.3-2b-instruct nll ctx=2048 w=3 16b=1.681 8b=1.690 4b=1.599
+granite-3.3-2b-instruct nll ctx=2048 w=4 16b=2.153 8b=2.163 4b=2.164
+granite-3.3-2b-instruct nll ctx=2048 w=5 16b=1.169 8b=1.165 4b=1.183
+granite-3.3-2b-instruct nll ctx=2048 w=6 16b=2.436 8b=2.419 4b=2.386
+granite-3.3-2b-instruct nll ctx=2048 w=7 16b=1.290 8b=1.287 4b=1.218
+granite-3.3-2b-instruct nll ctx=2048 w=8 16b=1.693 8b=1.682 4b=1.842
+granite-3.3-2b-instruct nll ctx=2048 w=9 16b=2.088 8b=2.080 4b=2.296
+granite-3.3-2b-instruct nll ctx=2048 w=10 16b=2.440 8b=2.420 4b=2.391
+granite-3.3-2b-instruct nll ctx=2048 w=11 16b=1.797 8b=1.796 4b=1.834
+granite-3.3-2b-instruct nll ctx=2048 w=12 16b=1.715 8b=1.713 4b=1.701
+granite-3.3-2b-instruct nll ctx=2048 w=13 16b=2.545 8b=2.548 4b=2.686
+granite-3.3-2b-instruct nll ctx=2048 w=14 16b=1.657 8b=1.666 4b=1.690
+granite-3.3-2b-instruct nll ctx=2048 w=15 16b=2.026 8b=2.022 4b=2.053
+granite-3.3-2b-instruct nll ctx=2048 w=16 16b=2.098 8b=2.101 4b=2.185
+granite-3.3-2b-instruct nll ctx=2048 w=17 16b=1.451 8b=1.466 4b=1.489
+granite-3.3-2b-instruct nll ctx=2048 w=18 16b=2.075 8b=2.082 4b=2.144
+granite-3.3-2b-instruct nll ctx=2048 w=19 16b=2.352 8b=2.360 4b=2.420
+granite-3.3-2b-instruct nll ctx=8192 w=0 16b=2.391 8b=2.390 4b=2.737
+granite-3.3-2b-instruct nll ctx=8192 w=1 16b=1.145 8b=1.144 4b=1.195
+granite-3.3-2b-instruct nll ctx=8192 w=2 16b=2.138 8b=2.135 4b=2.157
+granite-3.3-2b-instruct nll ctx=8192 w=3 16b=2.817 8b=2.833 4b=2.700
+granite-3.3-2b-instruct nll ctx=8192 w=4 16b=1.000 8b=1.004 4b=1.064
+granite-3.3-2b-instruct nll ctx=8192 w=5 16b=1.186 8b=1.183 4b=1.161
+granite-3.3-2b-instruct nll ctx=8192 w=6 16b=1.986 8b=1.980 4b=2.077
+granite-3.3-2b-instruct nll ctx=8192 w=7 16b=1.574 8b=1.571 4b=1.636
+granite-3.3-2b-instruct nll ctx=8192 w=8 16b=1.633 8b=1.613 4b=1.579
+granite-3.3-2b-instruct nll ctx=8192 w=9 16b=1.843 8b=1.838 4b=1.833
+granite-3.3-2b-instruct nll ctx=8192 w=10 16b=1.592 8b=1.593 4b=1.623
+granite-3.3-2b-instruct nll ctx=8192 w=11 16b=0.342 8b=0.325 4b=0.439
+granite-3.3-2b-instruct nll ctx=8192 w=12 16b=1.305 8b=1.309 4b=1.372
+granite-3.3-2b-instruct nll ctx=8192 w=13 16b=1.522 8b=1.531 4b=1.655
+granite-3.3-2b-instruct nll ctx=8192 w=14 16b=1.907 8b=1.902 4b=1.944
+granite-3.3-2b-instruct nll ctx=8192 w=15 16b=2.314 8b=2.311 4b=2.441
+granite-3.3-2b-instruct nll ctx=8192 w=16 16b=1.149 8b=1.135 4b=1.269
+granite-3.3-2b-instruct nll ctx=8192 w=17 16b=1.168 8b=1.162 4b=1.225
+granite-3.3-2b-instruct nll ctx=8192 w=18 16b=1.806 8b=1.812 4b=1.964
+granite-3.3-2b-instruct nll ctx=8192 w=19 16b=2.300 8b=2.297 4b=2.378
+== granite-3.3-2b-instruct nll done at 227s
+granite-3.3-2b-instruct mmlu q=0
+granite-3.3-2b-instruct mmlu q=50
+granite-3.3-2b-instruct mmlu q=100
+granite-3.3-2b-instruct mmlu q=150
+granite-3.3-2b-instruct mmlu q=200
+granite-3.3-2b-instruct mmlu q=250
+== granite-3.3-2b-instruct mmlu done at 325s
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+granite-3.3-2b-instruct passkey t=0 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=1 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=2 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=3 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=4 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=5 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=6 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=7 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=8 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=9 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=10 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=11 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=12 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=13 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=14 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=15 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=16 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=17 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=18 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=19 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=20 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=21 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=22 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=23 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=24 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=25 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=26 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=27 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=28 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=29 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=30 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=31 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=32 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=33 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=34 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=35 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=36 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=37 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=38 16b=1 8b=1 4b=1
+granite-3.3-2b-instruct passkey t=39 16b=1 8b=1 4b=1
+== granite-3.3-2b-instruct passkey done at 477s
+ALLDONE

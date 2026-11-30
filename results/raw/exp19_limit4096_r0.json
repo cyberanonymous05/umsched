@@ -1,0 +1,1 @@
+{"max_recommended": 4294967296, "ok": false, "error": "RuntimeError: [METAL] Command buffer execution failed: Insufficient Memory (00000008:kIOGPUCommandBufferCallbackErrorOutOfMemory).", "wired_max_gib": 6.034881591796875}

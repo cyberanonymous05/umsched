@@ -1,0 +1,45 @@
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp04_suite_prec_router_1791189547.csv
+ctx=  2048 bits=16 mean_nll=3.1628 ppl=23.638
+ctx=  2048 bits= 8 mean_nll=3.1769 ppl=23.973
+ctx=  2048 bits= 4 mean_nll=6.1485 ppl=468.008
+ctx=  8192 bits=16 mean_nll=2.8555 ppl=17.383
+ctx=  8192 bits= 8 mean_nll=2.8613 ppl=17.484
+ctx=  8192 bits= 4 mean_nll=7.1109 ppl=1225.234
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp04_suite_win2048_router_1791189859.csv
+ctx=  8192 bits=16 mean_nll=3.4365 ppl=31.079
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp04_suite_win4096_router_1791189914.csv
+ctx=  8192 bits=16 mean_nll=3.4020 ppl=30.025
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp04_suite_prec_extractor_1791189978.csv
+ctx=  2048 bits=16 mean_nll=2.6799 ppl=14.583
+ctx=  2048 bits= 8 mean_nll=2.6801 ppl=14.587
+ctx=  2048 bits= 4 mean_nll=2.8263 ppl=16.883
+ctx=  8192 bits=16 mean_nll=2.3318 ppl=10.296
+ctx=  8192 bits= 8 mean_nll=2.3325 ppl=10.304
+ctx=  8192 bits= 4 mean_nll=2.5258 ppl=12.500
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp04_suite_win2048_extractor_1791194069.csv
+ctx=  8192 bits=16 mean_nll=2.3318 ppl=10.296
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp04_suite_win4096_extractor_1791194113.csv
+ctx=  8192 bits=16 mean_nll=2.3318 ppl=10.296
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp04_suite_prec_summarizer_1791194156.csv
+ctx=  2048 bits=16 mean_nll=3.0315 ppl=20.728
+ctx=  2048 bits= 8 mean_nll=3.0396 ppl=20.898
+ctx=  2048 bits= 4 mean_nll=6.6797 ppl=796.052
+ctx=  8192 bits=16 mean_nll=2.7229 ppl=15.224
+ctx=  8192 bits= 8 mean_nll=2.7301 ppl=15.335
+ctx=  8192 bits= 4 mean_nll=6.3387 ppl=566.086
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp04_suite_win2048_summarizer_1791194649.csv
+ctx=  8192 bits=16 mean_nll=2.8078 ppl=16.573
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp04_suite_win4096_summarizer_1791194712.csv
+ctx=  8192 bits=16 mean_nll=2.9346 ppl=18.813
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp04_suite_prec_reasoner_1791194780.csv
+ctx=  2048 bits=16 mean_nll=2.5001 ppl=12.184
+ctx=  2048 bits= 8 mean_nll=2.4930 ppl=12.098
+ctx=  2048 bits= 4 mean_nll=3.0091 ppl=20.269
+ctx=  8192 bits=16 mean_nll=2.4190 ppl=11.234
+ctx=  8192 bits= 8 mean_nll=2.4229 ppl=11.278
+ctx=  8192 bits= 4 mean_nll=2.6988 ppl=14.861
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp04_suite_win2048_reasoner_1791195600.csv
+ctx=  8192 bits=16 mean_nll=2.3852 ppl=10.862
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp04_suite_win4096_reasoner_1791195747.csv
+ctx=  8192 bits=16 mean_nll=2.4351 ppl=11.417
+QUALITY SUITE DONE

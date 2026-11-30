@@ -1,0 +1,87 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  91%|█████████ | 282/311 [00:00<00:00, 2813.96it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 2759.80it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+Qwen3-0.6B diag: mean max/median key-channel ratio 15.1
+== Qwen3-0.6B diag done
+Qwen3-0.6B nll ctx=2048 w=0 k4v8=+2.269 k8v4=-0.007 sink16=+2.289 kchan=+0.006 (base4 +2.514)
+Qwen3-0.6B nll ctx=2048 w=1 k4v8=+2.409 k8v4=-0.033 sink16=+2.457 kchan=-0.036 (base4 +2.372)
+Qwen3-0.6B nll ctx=2048 w=2 k4v8=+2.862 k8v4=+0.008 sink16=+2.942 kchan=+0.015 (base4 +2.952)
+Qwen3-0.6B nll ctx=2048 w=3 k4v8=+1.805 k8v4=+0.020 sink16=+1.949 kchan=-0.025 (base4 +1.863)
+Qwen3-0.6B nll ctx=2048 w=4 k4v8=+2.353 k8v4=+0.018 sink16=+2.104 kchan=+0.023 (base4 +2.267)
+Qwen3-0.6B nll ctx=2048 w=5 k4v8=+2.744 k8v4=-0.027 sink16=+2.797 kchan=-0.019 (base4 +2.770)
+Qwen3-0.6B nll ctx=2048 w=6 k4v8=+2.458 k8v4=+0.028 sink16=+2.318 kchan=+0.014 (base4 +2.465)
+Qwen3-0.6B nll ctx=2048 w=7 k4v8=+2.291 k8v4=+0.032 sink16=+2.334 kchan=-0.000 (base4 +2.438)
+Qwen3-0.6B nll ctx=2048 w=8 k4v8=+2.904 k8v4=-0.004 sink16=+3.018 kchan=+0.025 (base4 +3.232)
+Qwen3-0.6B nll ctx=2048 w=9 k4v8=+2.427 k8v4=-0.036 sink16=+2.385 kchan=+0.007 (base4 +2.549)
+Qwen3-0.6B nll ctx=2048 w=10 k4v8=+2.957 k8v4=+0.006 sink16=+2.753 kchan=-0.010 (base4 +3.025)
+Qwen3-0.6B nll ctx=2048 w=11 k4v8=+2.807 k8v4=+0.120 sink16=+2.640 kchan=+0.063 (base4 +2.817)
+Qwen3-0.6B nll ctx=2048 w=12 k4v8=+2.741 k8v4=-0.009 sink16=+2.642 kchan=+0.005 (base4 +2.543)
+Qwen3-0.6B nll ctx=2048 w=13 k4v8=+2.314 k8v4=+0.052 sink16=+2.346 kchan=+0.020 (base4 +2.411)
+Qwen3-0.6B nll ctx=2048 w=14 k4v8=+3.479 k8v4=+0.051 sink16=+3.402 kchan=-0.003 (base4 +3.300)
+Qwen3-0.6B nll ctx=2048 w=15 k4v8=+2.641 k8v4=+0.010 sink16=+2.931 kchan=-0.018 (base4 +2.520)
+Qwen3-0.6B nll ctx=2048 w=16 k4v8=+2.403 k8v4=+0.047 sink16=+2.413 kchan=+0.027 (base4 +2.532)
+Qwen3-0.6B nll ctx=2048 w=17 k4v8=+3.327 k8v4=-0.025 sink16=+3.304 kchan=-0.031 (base4 +3.253)
+Qwen3-0.6B nll ctx=2048 w=18 k4v8=+3.239 k8v4=+0.012 sink16=+3.043 kchan=-0.004 (base4 +3.179)
+Qwen3-0.6B nll ctx=2048 w=19 k4v8=+2.029 k8v4=+0.005 sink16=+2.162 kchan=+0.001 (base4 +2.100)
+Qwen3-0.6B nll ctx=8192 w=0 k4v8=+4.110 k8v4=-0.044 sink16=+3.903 kchan=-0.039 (base4 +4.196)
+Qwen3-0.6B nll ctx=8192 w=1 k4v8=+3.910 k8v4=+0.001 sink16=+4.182 kchan=-0.013 (base4 +3.953)
+Qwen3-0.6B nll ctx=8192 w=2 k4v8=+3.579 k8v4=-0.076 sink16=+3.321 kchan=-0.069 (base4 +3.421)
+Qwen3-0.6B nll ctx=8192 w=3 k4v8=+4.082 k8v4=-0.004 sink16=+4.311 kchan=-0.014 (base4 +4.128)
+Qwen3-0.6B nll ctx=8192 w=4 k4v8=+5.163 k8v4=-0.017 sink16=+4.996 kchan=-0.042 (base4 +4.942)
+Qwen3-0.6B nll ctx=8192 w=5 k4v8=+3.193 k8v4=-0.032 sink16=+3.264 kchan=-0.023 (base4 +3.270)
+Qwen3-0.6B nll ctx=8192 w=6 k4v8=+4.388 k8v4=+0.009 sink16=+4.219 kchan=+0.017 (base4 +3.841)
+Qwen3-0.6B nll ctx=8192 w=7 k4v8=+4.894 k8v4=-0.006 sink16=+4.554 kchan=-0.026 (base4 +5.077)
+Qwen3-0.6B nll ctx=8192 w=8 k4v8=+4.297 k8v4=-0.013 sink16=+4.100 kchan=-0.010 (base4 +4.392)
+Qwen3-0.6B nll ctx=8192 w=9 k4v8=+3.727 k8v4=+0.002 sink16=+4.174 kchan=+0.001 (base4 +3.935)
+Qwen3-0.6B nll ctx=8192 w=10 k4v8=+4.680 k8v4=+0.049 sink16=+4.635 kchan=+0.013 (base4 +4.724)
+Qwen3-0.6B nll ctx=8192 w=11 k4v8=+4.207 k8v4=-0.032 sink16=+4.371 kchan=-0.035 (base4 +4.113)
+Qwen3-0.6B nll ctx=8192 w=12 k4v8=+3.155 k8v4=-0.020 sink16=+3.084 kchan=-0.008 (base4 +2.900)
+Qwen3-0.6B nll ctx=8192 w=13 k4v8=+4.338 k8v4=+0.009 sink16=+4.062 kchan=-0.027 (base4 +4.292)
+Qwen3-0.6B nll ctx=8192 w=14 k4v8=+4.054 k8v4=-0.036 sink16=+4.219 kchan=+0.010 (base4 +4.180)
+Qwen3-0.6B nll ctx=8192 w=15 k4v8=+4.217 k8v4=+0.010 sink16=+4.363 kchan=-0.033 (base4 +4.357)
+Qwen3-0.6B nll ctx=8192 w=16 k4v8=+4.627 k8v4=+0.012 sink16=+4.364 kchan=+0.088 (base4 +4.863)
+Qwen3-0.6B nll ctx=8192 w=17 k4v8=+4.891 k8v4=+0.034 sink16=+4.743 kchan=+0.035 (base4 +4.897)
+Qwen3-0.6B nll ctx=8192 w=18 k4v8=+5.003 k8v4=+0.023 sink16=+4.410 kchan=-0.002 (base4 +4.673)
+Qwen3-0.6B nll ctx=8192 w=19 k4v8=+4.629 k8v4=+0.021 sink16=+4.522 kchan=-0.016 (base4 +4.233)
+== Qwen3-0.6B nll done
+Qwen3-0.6B passkey t=0 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=1 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=2 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=3 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=4 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=5 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=6 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=7 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=8 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=9 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=10 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=11 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=12 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=13 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=14 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=15 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=16 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=17 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=18 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=19 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=20 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=21 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=22 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=23 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=24 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=25 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=26 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=27 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=28 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=29 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=30 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=31 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=32 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=33 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=34 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=35 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=36 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=37 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=38 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen3-0.6B passkey t=39 k4v8=0 k8v4=1 sink16=0 kchan=1
+== Qwen3-0.6B passkey done
+ALLDONE

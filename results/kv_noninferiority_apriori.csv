@@ -1,0 +1,5 @@
+model,n,diff,lo90,hi90,lost,gained,noninferior
+extractor,600,-0.0017,-0.0087,0.0064,4,3,True
+reasoner,600,0.0,-0.0054,0.0054,2,2,True
+router,600,-0.0017,-0.0179,0.0148,16,15,True
+summarizer,600,-0.0067,-0.0121,0.0027,6,2,True

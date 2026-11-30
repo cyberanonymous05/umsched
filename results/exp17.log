@@ -1,0 +1,97 @@
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+router 0 fp16=+0.000 uniform4=+3.921 chan4=-0.013
+router 1 fp16=+0.000 uniform4=+4.453 chan4=-0.017
+router 2 fp16=+0.000 uniform4=+3.768 chan4=-0.010
+router 3 fp16=+0.000 uniform4=+3.599 chan4=+0.035
+router 4 fp16=+0.000 uniform4=+5.893 chan4=+0.030
+router 5 fp16=+0.000 uniform4=+3.408 chan4=-0.078
+router 6 fp16=+0.000 uniform4=+4.539 chan4=+0.106
+router 7 fp16=+0.000 uniform4=+5.111 chan4=-0.018
+router 8 fp16=+0.000 uniform4=+4.209 chan4=+0.045
+router 9 fp16=+0.000 uniform4=+4.041 chan4=+0.078
+router 10 fp16=+0.000 uniform4=+4.268 chan4=+0.055
+router 11 fp16=+0.000 uniform4=+4.881 chan4=-0.027
+router 12 fp16=+0.000 uniform4=+3.075 chan4=+0.072
+router 13 fp16=+0.000 uniform4=+3.830 chan4=+0.034
+router 14 fp16=+0.000 uniform4=+4.254 chan4=+0.037
+router 15 fp16=+0.000 uniform4=+4.139 chan4=+0.033
+router 16 fp16=+0.000 uniform4=+4.124 chan4=-0.006
+router 17 fp16=+0.000 uniform4=+4.934 chan4=+0.034
+router 18 fp16=+0.000 uniform4=+4.308 chan4=+0.010
+router 19 fp16=+0.000 uniform4=+4.352 chan4=+0.046
+router fp16 {'steady_gib': 0.902, 'peak_gib': 1.469, 'prefill_s': 1.198, 'decode_ms': 0.631}
+router uniform4 {'steady_gib': 0.246, 'peak_gib': 2.026, 'prefill_s': 2.855, 'decode_ms': 1.114}
+router chan4 {'steady_gib': 0.387, 'peak_gib': 0.992, 'prefill_s': 1.232, 'decode_ms': 0.508}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (288937 > 131072). Running this sequence through the model will result in indexing errors
+extractor 0 fp16=+0.000 uniform4=+0.142 chan4=-0.013
+extractor 1 fp16=+0.000 uniform4=+0.273 chan4=+0.052
+extractor 2 fp16=+0.000 uniform4=+0.409 chan4=+0.043
+extractor 3 fp16=+0.000 uniform4=+0.040 chan4=+0.022
+extractor 4 fp16=+0.000 uniform4=+0.228 chan4=+0.072
+extractor 5 fp16=+0.000 uniform4=+0.143 chan4=-0.011
+extractor 6 fp16=+0.000 uniform4=+0.100 chan4=+0.054
+extractor 7 fp16=+0.000 uniform4=+0.313 chan4=+0.086
+extractor 8 fp16=+0.000 uniform4=+0.212 chan4=+0.100
+extractor 9 fp16=+0.000 uniform4=-0.006 chan4=-0.062
+extractor 10 fp16=+0.000 uniform4=+0.158 chan4=+0.042
+extractor 11 fp16=+0.000 uniform4=+0.190 chan4=+0.019
+extractor 12 fp16=+0.000 uniform4=+0.190 chan4=+0.014
+extractor 13 fp16=+0.000 uniform4=+0.295 chan4=+0.068
+extractor 14 fp16=+0.000 uniform4=+0.266 chan4=+0.079
+extractor 15 fp16=+0.000 uniform4=+0.127 chan4=+0.031
+extractor 16 fp16=+0.000 uniform4=+0.236 chan4=+0.066
+extractor 17 fp16=+0.000 uniform4=+0.204 chan4=+0.086
+extractor 18 fp16=+0.000 uniform4=+0.274 chan4=+0.057
+extractor 19 fp16=+0.000 uniform4=+0.084 chan4=+0.037
+extractor fp16 {'steady_gib': 0.279, 'peak_gib': 0.801, 'prefill_s': 1.512, 'decode_ms': 0.727}
+extractor uniform4 {'steady_gib': 0.084, 'peak_gib': 3.387, 'prefill_s': 3.307, 'decode_ms': 0.86}
+extractor chan4 {'steady_gib': 0.12, 'peak_gib': 0.75, 'prefill_s': 1.527, 'decode_ms': 0.42}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+summarizer 0 fp16=+0.000 uniform4=+3.759 chan4=-0.002
+summarizer 1 fp16=+0.000 uniform4=+2.927 chan4=+0.017
+summarizer 2 fp16=+0.000 uniform4=+3.573 chan4=-0.012
+summarizer 3 fp16=+0.000 uniform4=+3.672 chan4=-0.044
+summarizer 4 fp16=+0.000 uniform4=+4.290 chan4=+0.007
+summarizer 5 fp16=+0.000 uniform4=+3.158 chan4=+0.052
+summarizer 6 fp16=+0.000 uniform4=+3.537 chan4=-0.008
+summarizer 7 fp16=+0.000 uniform4=+3.621 chan4=+0.021
+summarizer 8 fp16=+0.000 uniform4=+4.202 chan4=-0.047
+summarizer 9 fp16=+0.000 uniform4=+3.796 chan4=-0.044
+summarizer 10 fp16=+0.000 uniform4=+4.069 chan4=+0.012
+summarizer 11 fp16=+0.000 uniform4=+3.663 chan4=+0.080
+summarizer 12 fp16=+0.000 uniform4=+2.825 chan4=+0.027
+summarizer 13 fp16=+0.000 uniform4=+3.016 chan4=+0.024
+summarizer 14 fp16=+0.000 uniform4=+3.830 chan4=-0.048
+summarizer 15 fp16=+0.000 uniform4=+4.091 chan4=+0.061
+summarizer 16 fp16=+0.000 uniform4=+3.558 chan4=-0.088
+summarizer 17 fp16=+0.000 uniform4=+3.669 chan4=-0.060
+summarizer 18 fp16=+0.000 uniform4=+3.847 chan4=+0.069
+summarizer 19 fp16=+0.000 uniform4=+3.214 chan4=+0.040
+summarizer fp16 {'steady_gib': 0.926, 'peak_gib': 1.43, 'prefill_s': 2.315, 'decode_ms': 0.745}
+summarizer uniform4 {'steady_gib': 0.253, 'peak_gib': 1.606, 'prefill_s': 3.974, 'decode_ms': 1.081}
+summarizer chan4 {'steady_gib': 0.362, 'peak_gib': 0.995, 'prefill_s': 2.382, 'decode_ms': 0.521}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+reasoner 0 fp16=+0.000 uniform4=+0.220 chan4=-0.058
+reasoner 1 fp16=+0.000 uniform4=+0.106 chan4=-0.000
+reasoner 2 fp16=+0.000 uniform4=+0.304 chan4=-0.039
+reasoner 3 fp16=+0.000 uniform4=+0.087 chan4=-0.011
+reasoner 4 fp16=+0.000 uniform4=+0.123 chan4=+0.006
+reasoner 5 fp16=+0.000 uniform4=+0.272 chan4=-0.030
+reasoner 6 fp16=+0.000 uniform4=+0.415 chan4=+0.021
+reasoner 7 fp16=+0.000 uniform4=+0.188 chan4=+0.001
+reasoner 8 fp16=+0.000 uniform4=+0.283 chan4=+0.003
+reasoner 9 fp16=+0.000 uniform4=+0.489 chan4=+0.046
+reasoner 10 fp16=+0.000 uniform4=+0.135 chan4=+0.012
+reasoner 11 fp16=+0.000 uniform4=+0.314 chan4=-0.016
+reasoner 12 fp16=+0.000 uniform4=+0.287 chan4=-0.018
+reasoner 13 fp16=+0.000 uniform4=+0.406 chan4=-0.007
+reasoner 14 fp16=+0.000 uniform4=+0.442 chan4=+0.030
+reasoner 15 fp16=+0.000 uniform4=+0.164 chan4=-0.037
+reasoner 16 fp16=+0.000 uniform4=+0.551 chan4=-0.011
+reasoner 17 fp16=+0.000 uniform4=+0.175 chan4=+0.035
+reasoner 18 fp16=+0.000 uniform4=+0.254 chan4=+0.002
+reasoner 19 fp16=+0.000 uniform4=+0.379 chan4=-0.010
+reasoner fp16 {'steady_gib': 1.125, 'peak_gib': 1.617, 'prefill_s': 5.973, 'decode_ms': 0.997}
+reasoner uniform4 {'steady_gib': 0.327, 'peak_gib': 2.671, 'prefill_s': 10.539, 'decode_ms': 1.462}
+reasoner chan4 {'steady_gib': 0.472, 'peak_gib': 1.055, 'prefill_s': 6.116, 'decode_ms': 0.64}
+OUT

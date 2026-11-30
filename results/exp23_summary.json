@@ -1,0 +1,237 @@
+{
+ "errors": [
+  {
+   "model": "gemma2_2b",
+   "ctx": 512,
+   "bits": 8,
+   "error": "TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:\n    1. expand_dim"
+  },
+  {
+   "model": "gemma2_2b",
+   "ctx": 768,
+   "bits": 8,
+   "error": "TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:\n    1. expand_dim"
+  },
+  {
+   "model": "gemma2_2b",
+   "ctx": 1024,
+   "bits": 8,
+   "error": "TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:\n    1. expand_dim"
+  },
+  {
+   "model": "gemma2_2b",
+   "ctx": 1536,
+   "bits": 8,
+   "error": "TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:\n    1. expand_dim"
+  },
+  {
+   "model": "gemma2_2b",
+   "ctx": 2048,
+   "bits": 8,
+   "error": "TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:\n    1. expand_dim"
+  },
+  {
+   "model": "gemma2_2b",
+   "ctx": 3072,
+   "bits": 8,
+   "error": "TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:\n    1. expand_dim"
+  },
+  {
+   "model": "gemma2_2b",
+   "ctx": 4096,
+   "bits": 8,
+   "error": "TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:\n    1. expand_dim"
+  },
+  {
+   "model": "gemma2_2b",
+   "ctx": 6144,
+   "bits": 8,
+   "error": "TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:\n    1. expand_dim"
+  },
+  {
+   "model": "gemma2_2b",
+   "ctx": 8192,
+   "bits": 8,
+   "error": "TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:\n    1. expand_dim"
+  },
+  {
+   "model": "gemma2_2b",
+   "ctx": 10240,
+   "bits": 8,
+   "error": "TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:\n    1. expand_dim"
+  },
+  {
+   "model": "gemma2_2b",
+   "ctx": 12288,
+   "bits": 8,
+   "error": "TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:\n    1. expand_dim"
+  },
+  {
+   "model": "gemma2_2b",
+   "ctx": 14336,
+   "bits": 8,
+   "error": "TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:\n    1. expand_dim"
+  },
+  {
+   "model": "gemma2_2b",
+   "ctx": 16384,
+   "bits": 8,
+   "error": "TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:\n    1. expand_dim"
+  }
+ ],
+ "fit": {
+  "extractor|8": {
+   "deg": 2,
+   "coef": [
+    0.31250665767837243,
+    0.3187437854774307,
+    -0.003633597996862554
+   ],
+   "n_held": 12,
+   "median_abs": 0.21007390263885778,
+   "max_abs": 0.5157155033684617,
+   "max_under": 0.5157155033684617,
+   "peak_16k": 4.640641514211893
+  },
+  "extractor|16": {
+   "deg": 1,
+   "coef": [
+    0.6185933155475294,
+    0.028512165444845725
+   ],
+   "n_held": 12,
+   "median_abs": 0.03777834311023659,
+   "max_abs": 0.08263565399447226,
+   "max_under": 0.04246141287801819,
+   "peak_16k": 1.0975964590907097,
+   "october_coef_median_abs_upto4k": 0.08148208895137643
+  },
+  "gemma2_2b|16": {
+   "deg": 2,
+   "coef": [
+    0.544670958278111,
+    0.09026231452537625,
+    0.003357312833420002
+   ],
+   "n_held": 12,
+   "median_abs": 0.02888073816450132,
+   "max_abs": 0.09037271006201508,
+   "max_under": 0.058739316824338195,
+   "peak_16k": 2.9028187338262796
+  },
+  "qwen25_1p5b|8": {
+   "deg": 2,
+   "coef": [
+    0.4350046303505464,
+    0.14921734069742756,
+    -0.0029921015279295686
+   ],
+   "n_held": 12,
+   "median_abs": 0.12192795926296313,
+   "max_abs": 0.1920144797089578,
+   "max_under": 0.1920144797089578,
+   "peak_16k": 2.05601504817605
+  },
+  "qwen25_1p5b|16": {
+   "deg": 2,
+   "coef": [
+    0.5601809267465616,
+    0.05665557046289809,
+    -0.001431709672849776
+   ],
+   "n_held": 12,
+   "median_abs": 0.032182101126037865,
+   "max_abs": 0.11037560703191607,
+   "max_under": 0.03496720159203848,
+   "peak_16k": 1.108459547162056
+  },
+  "reasoner|8": {
+   "deg": 2,
+   "coef": [
+    0.29145227296721216,
+    0.3267939076416503,
+    -0.0003548247814869617
+   ],
+   "n_held": 12,
+   "median_abs": 0.029738885637593304,
+   "max_abs": 0.3050050231335404,
+   "max_under": 0.04711655445394669,
+   "peak_16k": 5.5467300824820995
+  },
+  "reasoner|16": {
+   "deg": 1,
+   "coef": [
+    0.5354927516585785,
+    0.13099797154416867
+   ],
+   "n_held": 12,
+   "median_abs": 0.03346143478583974,
+   "max_abs": 0.05519949147479597,
+   "max_under": 0.05519949147479597,
+   "peak_16k": 2.6875000186264515,
+   "october_coef_median_abs_upto4k": 0.06537215716174383
+  },
+  "router|8": {
+   "deg": 2,
+   "coef": [
+    0.41066547694946787,
+    0.21057766742504586,
+    0.0013809131419355333
+   ],
+   "n_held": 12,
+   "median_abs": 0.02397893081154684,
+   "max_abs": 0.2295361453321556,
+   "max_under": 0.09920395897334766,
+   "peak_16k": 4.23709112778306
+  },
+  "router|16": {
+   "deg": 1,
+   "coef": [
+    0.5464954364732089,
+    0.10707720421549845
+   ],
+   "n_held": 12,
+   "median_abs": 0.05011323566412923,
+   "max_abs": 0.08451647767453507,
+   "max_under": 0.0690563744805005,
+   "peak_16k": 2.285217337310314,
+   "october_coef_median_abs_upto4k": 0.06177232952228051
+  },
+  "summarizer|8": {
+   "deg": 1,
+   "coef": [
+    0.5158000266607613,
+    0.16739980401235058
+   ],
+   "n_held": 12,
+   "median_abs": 0.07523761155893438,
+   "max_abs": 0.23101616311532402,
+   "max_under": 0.23101616311532402,
+   "peak_16k": 3.3196564354002476
+  },
+  "summarizer|16": {
+   "deg": 1,
+   "coef": [
+    0.6108232485515189,
+    0.09660721739731676
+   ],
+   "n_held": 12,
+   "median_abs": 0.018152197655791347,
+   "max_abs": 0.12275721528961969,
+   "max_under": 0.026983362539920286,
+   "peak_16k": 2.1836548149585724,
+   "october_coef_median_abs_upto4k": 0.03564522243095347
+  }
+ },
+ "P3": true,
+ "P4": true,
+ "P5": true,
+ "models": [
+  "extractor",
+  "gemma2_2b",
+  "qwen25_1p5b",
+  "reasoner",
+  "router",
+  "summarizer"
+ ]
+}

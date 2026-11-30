@@ -1,0 +1,22 @@
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 2464.98it/s]
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 2234.78it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (288937 > 131072). Running this sequence through the model will result in indexing errors
+[b0_c2048] n=2 err=0 ttft_ms=[1311.7598749995523, 1271.3032499996189] abort=False  avail_gib=2.49
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 5102.56it/s]
+Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 4488.29it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (288937 > 131072). Running this sequence through the model will result in indexing errors
+[b0_c8192] n=2 err=0 ttft_ms=[6150.771124999665, 5992.309875000501] abort=False  avail_gib=2.70
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 5151.30it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 3901.07it/s]
+
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (288937 > 131072). Running this sequence through the model will result in indexing errors
+[b0_c16384] n=2 err=0 ttft_ms=[14948.942250000982, 15617.184167000232] abort=False  avail_gib=3.13
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp01_gate0_1791136768

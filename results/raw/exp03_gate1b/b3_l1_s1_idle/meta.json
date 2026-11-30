@@ -1,0 +1,41 @@
+{
+ "cell": "b3_l1_s1_idle",
+ "policy": "idle",
+ "ballast_gib": 3.0,
+ "ctx": 0,
+ "load": 1.0,
+ "seed": 1,
+ "models": [
+  "router",
+  "extractor",
+  "summarizer",
+  "reasoner"
+ ],
+ "n_requests": 85,
+ "dur": 90.0,
+ "bursty": false,
+ "trace": "azure_conv",
+ "avail_before_ballast": 11890212864,
+ "swap_before": 0,
+ "env": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "mlx": "0.32.3",
+  "mlx_lm": "0.32.0",
+  "ram_bytes": 17179869184,
+  "device": {
+   "device_name": "Apple M5",
+   "max_recommended_working_set_size": 12713115648,
+   "memory_size": 17179869184,
+   "architecture": "applegpu_g17g",
+   "max_buffer_length": 9534832640,
+   "resource_limit": 499000
+  },
+  "thermal": "nominal"
+ },
+ "thermal_start": "nominal",
+ "victim_gib": 2.0,
+ "thermal_end": "nominal",
+ "aborted": false,
+ "abort_reason": ""
+}

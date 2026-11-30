@@ -1,0 +1,3 @@
+FAIL
+   ballast best_baseline  base_slo   our_slo      diff  n_seeds  p_seed  p_pooled_superseded    win
+0      4.0      fixedkv8  0.693318  0.547435 -0.145884        5  0.0625             0.001953  False

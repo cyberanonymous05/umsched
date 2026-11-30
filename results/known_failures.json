@@ -1,0 +1,43 @@
+[
+  {
+    "experiment": "exp01_cliff_uncensored",
+    "ballast_gib": 7,
+    "ctx": 16384,
+    "target": "reasoner",
+    "failure": "kernel_panic_watchdog_timeout",
+    "evidence": "/Library/Logs/DiagnosticReports/Retired/panic-full-2026-10-05-105030.0002.panic (watchdogd no checkins for 91 s; wired ~14.9 GiB of 16 GiB); machine rebooted, boot time 2026-10-05 00:52:28 IST",
+    "caveat": "Induced with 7 GiB of mlock-wired ballast, which cannot be compressed or swapped; a physically smaller device is not guaranteed to behave identically.",
+    "wired_gib_at_panic": 14.89,
+    "panic_type": "watchdog timeout (no checkins from watchdogd ~91 s)"
+  },
+  {
+    "experiment": "exp01_recipe_kv8_s2048",
+    "ballast_gib": 5,
+    "ctx": 16384,
+    "target": "reasoner",
+    "kv_bits": 8,
+    "prefill_step": 2048,
+    "failure": "kernel_panic_reboot",
+    "evidence": "machine rebooted at 2026-10-05 23:02:00 IST during the recipe hardware stage; panic report /Library/Logs/DiagnosticReports/Retired/panic-full-2026-10-06-113322.0002.panic (timestamp is report-processing time); only the 8K cell of this configuration had finished",
+    "caveat": "Self-inflicted by experiment design: exp08 had already shown 8-bit KV with chunk 2048 peaks at 5.55 GiB above weights for a 16K prompt vs 2.69 GiB for 16-bit, i.e. +2.9 GiB of extra wired memory on top of a ballast level whose 16-bit run already reached 14.1 GiB wired.",
+    "wired_gib_at_panic": 14.89,
+    "panic_type": "watchdog timeout (no checkins from watchdogd ~91 s)"
+  },
+  {
+    "experiment": "exp11_rho_sweep",
+    "cell": "m1_c32768_b6.3",
+    "ballast_gib": 6.3,
+    "ctx": 32768,
+    "models": [
+      "router"
+    ],
+    "target": "router",
+    "kv_bits": 16,
+    "rho_predicted": 0.839,
+    "failure": "kernel_panic_reboot",
+    "wired_gib_at_panic": 14.88,
+    "panic_type": "watchdog timeout (no checkins from watchdogd 93 s)",
+    "evidence": "panic-full-2026-10-06-200329.0002.panic; reboot 2026-10-06 19:32:07, about 4 minutes after the sweep started, during its first cell; no cell data was written",
+    "caveat": "Caused by my own safety model: the gate was on demand/capacity (predicted rho 0.84, well inside the survived envelope) but the real invariant is WIRED memory, which the wired ballast itself dominates. A single small model with a 32K context plus 6.3 GiB of wired ballast reaches the same wired level as four models with 16K."
+  }
+]

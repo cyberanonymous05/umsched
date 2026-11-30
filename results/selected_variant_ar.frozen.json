@@ -1,0 +1,64 @@
+{
+ "selected": "ar_b3.6_x10",
+ "params": {
+  "budget_gib": 3.6,
+  "exit_s": 10.0
+ },
+ "tuning_run": "exp03_studyB_tune",
+ "tuning_table": [
+  {
+   "config": "ar_b2.8_x10",
+   "n": 3,
+   "dslo": -0.067,
+   "reduction": -0.1271,
+   "slo": 0.843,
+   "c_on_p95": 1.0538,
+   "qualifies": false
+  },
+  {
+   "config": "ar_b2.8_x30",
+   "n": 3,
+   "dslo": -0.1165,
+   "reduction": -0.0166,
+   "slo": 0.7934,
+   "c_on_p95": 0.9497,
+   "qualifies": false
+  },
+  {
+   "config": "ar_b3.2_x10",
+   "n": 3,
+   "dslo": -0.063,
+   "reduction": -0.0879,
+   "slo": 0.8469,
+   "c_on_p95": 1.016,
+   "qualifies": false
+  },
+  {
+   "config": "ar_b3.2_x30",
+   "n": 3,
+   "dslo": -0.0608,
+   "reduction": -0.0546,
+   "slo": 0.8492,
+   "c_on_p95": 0.9846,
+   "qualifies": false
+  },
+  {
+   "config": "ar_b3.6_x10",
+   "n": 3,
+   "dslo": -0.0454,
+   "reduction": -0.2362,
+   "slo": 0.8645,
+   "c_on_p95": 1.1546,
+   "qualifies": true
+  },
+  {
+   "config": "ar_b3.6_x30",
+   "n": 3,
+   "dslo": -0.0866,
+   "reduction": -0.1593,
+   "slo": 0.8233,
+   "c_on_p95": 1.0818,
+   "qualifies": false
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "cell": "b3_l1_s32_unmanaged",
+ "policy": "unmanaged",
+ "ballast_gib": 3.0,
+ "ctx": 0,
+ "load": 1.0,
+ "seed": 32,
+ "models": [
+  "router",
+  "extractor",
+  "summarizer",
+  "reasoner"
+ ],
+ "n_requests": 45,
+ "dur": 120.0,
+ "bursty": false,
+ "trace": "azure_conv",
+ "avail_before_ballast": 13536231424,
+ "swap_before": 2471952384,
+ "env": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "mlx": "0.32.3",
+  "mlx_lm": "0.32.0",
+  "ram_bytes": 17179869184,
+  "device": {
+   "device_name": "Apple M5",
+   "max_recommended_working_set_size": 12713115648,
+   "memory_size": 17179869184,
+   "architecture": "applegpu_g17g",
+   "max_buffer_length": 9534832640,
+   "resource_limit": 499000
+  },
+  "thermal": "nominal"
+ },
+ "thermal_start": "nominal",
+ "victim_gib": 0.0,
+ "policy_repr": "<umsched.policies.Unmanaged object at 0x11a1bef10>",
+ "load_info": {
+  "summarizer": {
+   "load_s": 1.3961378329986474,
+   "active_gb": 0.9015369489789009
+  },
+  "router": {
+   "load_s": 1.4800405419991876,
+   "active_gb": 0.3123474195599556
+  },
+  "reasoner": {
+   "load_s": 1.5502392499984126,
+   "active_gb": 2.109160430729389
+  },
+  "extractor": {
+   "load_s": 1.5936191660002805,
+   "active_gb": 0.647497184574604
+  }
+ },
+ "load_ok": true,
+ "load_error": "",
+ "avail_after_load": 4604510208,
+ "mono0": 29213.358994208,
+ "unix0": 1791209559.950667,
+ "thermal_end": "nominal",
+ "aborted": false,
+ "abort_reason": ""
+}

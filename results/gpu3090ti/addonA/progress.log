@@ -1,0 +1,7 @@
+[2026-11-27 20:24:25] preflight (addon A)
+[2026-11-27 20:24:25] preflight OK: GPU 0 NVIDIA GeForce RTX 3090 Ti, 580.178.04, 153 GB free, 47 C, kit /root/gpu3090_kit
+[2026-11-27 20:24:36] preflight (addon A)
+[2026-11-27 20:24:36] preflight OK: GPU 0 NVIDIA GeForce RTX 3090 Ti, 580.178.04, 153 GB free, 47 C, kit /root/gpu3090_kit
+[2026-11-27 20:24:37] A1 a1_quality (about 5-15 min)
+[2026-11-27 20:32:15] A1 a1_variants (about 5-15 min)
+[2026-11-27 20:42:28] summarizing

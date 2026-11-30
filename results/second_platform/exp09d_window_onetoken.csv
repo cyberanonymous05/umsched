@@ -1,0 +1,6 @@
+model,window_idx,cond,nll
+extractor,0,window_onetoken,1.224844753742218
+extractor,4,window_onetoken,2.259592652320862
+extractor,8,window_onetoken,2.602143704891205
+extractor,12,window_onetoken,1.917605996131897
+extractor,16,window_onetoken,2.8070665299892426

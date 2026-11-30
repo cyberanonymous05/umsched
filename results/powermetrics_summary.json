@@ -1,0 +1,50 @@
+{
+ "samples": 702,
+ "idle": {
+  "n": 90,
+  "cpu_mw": 204.07777777777778,
+  "gpu_mw": 58.166666666666664,
+  "ane_mw": 0.0,
+  "combined_mw": 262.15555555555557,
+  "energy_j": 23.594,
+  "thermal": [
+   "Nominal"
+  ]
+ },
+ "unmanaged": {
+  "n": 240,
+  "cpu_mw": 1107.4416666666666,
+  "gpu_mw": 3748.016666666667,
+  "ane_mw": 0.0,
+  "combined_mw": 4855.275,
+  "energy_j": 1174.9765499999999,
+  "thermal": [
+   "Nominal"
+  ]
+ },
+ "edf_cap2": {
+  "n": 240,
+  "cpu_mw": 1164.3833333333334,
+  "gpu_mw": 3790.675,
+  "ane_mw": 0.0,
+  "combined_mw": 4954.983333333334,
+  "energy_j": 1199.1059666666667,
+  "thermal": [
+   "Nominal"
+  ]
+ },
+ "idle2": {
+  "n": 89,
+  "cpu_mw": 67.40449438202248,
+  "gpu_mw": 26.03370786516854,
+  "ane_mw": 0.0,
+  "combined_mw": 93.49438202247191,
+  "energy_j": 8.414494382022472,
+  "thermal": [
+   "Nominal"
+  ]
+ },
+ "E1_within_20pct": true,
+ "E2_gpu_above_idle_2W": true,
+ "E3_thermal_nominal": true
+}

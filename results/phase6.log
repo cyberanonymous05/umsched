@@ -1,0 +1,44 @@
+phase6 start Mon Oct  5 18:12:37 IST 2026
+router     ctx= 2048 bits=16 rep=0 peak-weights=0.84GB ttft=0.22s
+router     ctx= 2048 bits=16 rep=1 peak-weights=0.84GB ttft=0.21s
+router     ctx= 2048 bits= 8 rep=0 peak-weights=0.84GB ttft=0.21s
+router     ctx= 2048 bits= 8 rep=1 peak-weights=0.84GB ttft=0.20s
+router     ctx= 8192 bits=16 rep=0 peak-weights=1.47GB ttft=1.23s
+router     ctx= 8192 bits=16 rep=1 peak-weights=1.47GB ttft=1.24s
+router     ctx= 8192 bits= 8 rep=0 peak-weights=2.27GB ttft=2.87s
+router     ctx= 8192 bits= 8 rep=1 peak-weights=2.27GB ttft=2.95s
+extractor  ctx= 2048 bits=16 rep=0 peak-weights=0.55GB ttft=0.34s
+extractor  ctx= 2048 bits=16 rep=1 peak-weights=0.77GB ttft=0.33s
+extractor  ctx= 2048 bits= 8 rep=0 peak-weights=0.77GB ttft=0.33s
+extractor  ctx= 2048 bits= 8 rep=1 peak-weights=0.77GB ttft=0.34s
+extractor  ctx= 8192 bits=16 rep=0 peak-weights=0.80GB ttft=1.53s
+extractor  ctx= 8192 bits=16 rep=1 peak-weights=0.80GB ttft=1.54s
+extractor  ctx= 8192 bits= 8 rep=0 peak-weights=2.66GB ttft=3.43s
+extractor  ctx= 8192 bits= 8 rep=1 peak-weights=2.66GB ttft=3.40s
+summarizer ctx= 2048 bits=16 rep=0 peak-weights=0.87GB ttft=0.53s
+summarizer ctx= 2048 bits=16 rep=1 peak-weights=0.87GB ttft=0.52s
+summarizer ctx= 2048 bits= 8 rep=0 peak-weights=0.87GB ttft=0.52s
+summarizer ctx= 2048 bits= 8 rep=1 peak-weights=0.87GB ttft=0.53s
+summarizer ctx= 8192 bits=16 rep=0 peak-weights=1.43GB ttft=2.55s
+summarizer ctx= 8192 bits=16 rep=1 peak-weights=1.43GB ttft=2.56s
+summarizer ctx= 8192 bits= 8 rep=0 peak-weights=1.79GB ttft=4.14s
+summarizer ctx= 8192 bits= 8 rep=1 peak-weights=1.79GB ttft=4.13s
+reasoner   ctx= 2048 bits=16 rep=0 peak-weights=0.87GB ttft=1.34s
+reasoner   ctx= 2048 bits=16 rep=1 peak-weights=0.87GB ttft=1.33s
+reasoner   ctx= 2048 bits= 8 rep=0 peak-weights=0.87GB ttft=1.34s
+reasoner   ctx= 2048 bits= 8 rep=1 peak-weights=0.87GB ttft=1.34s
+reasoner   ctx= 8192 bits=16 rep=0 peak-weights=1.62GB ttft=6.42s
+reasoner   ctx= 8192 bits=16 rep=1 peak-weights=1.62GB ttft=6.45s
+reasoner   ctx= 8192 bits= 8 rep=0 peak-weights=2.97GB ttft=10.65s
+reasoner   ctx= 8192 bits= 8 rep=1 peak-weights=2.97GB ttft=10.66s
+OUT /Users/USER/Desktop/quantum hypothesis/results/exp06_kv_memory.csv
+router     acc16=0.410 acc8=0.423 diff=+0.013 discordant=5/9 p=0.424
+router     acc16=0.410 acc4=0.323 diff=-0.087 discordant=60/34 p=0.010
+extractor  acc16=0.427 acc8=0.423 diff=-0.003 discordant=1/0 p=1.000
+extractor  acc16=0.427 acc4=0.403 diff=-0.023 discordant=29/22 p=0.401
+summarizer acc16=0.530 acc8=0.543 diff=+0.013 discordant=1/5 p=0.219
+summarizer acc16=0.530 acc4=0.473 diff=-0.057 discordant=43/26 p=0.053
+reasoner   acc16=0.633 acc8=0.630 diff=-0.003 discordant=4/3 p=1.000
+reasoner   acc16=0.633 acc4=0.627 diff=-0.007 discordant=11/9 p=0.824
+OUT /Users/USER/Desktop/quantum hypothesis/results/exp07_mmlu_summary.csv
+phase6 done Mon Oct  5 18:27:10 IST 2026

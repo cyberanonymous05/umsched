@@ -1,0 +1,34 @@
+default device: Device(cpu, 0)
+nq=16 nkv=8 D=128 mlx.core.bfloat16 keys=  300 L= 300 mask=None   cache_is_slice=True  max|shim-stock|=0
+nq=16 nkv=8 D=128 mlx.core.bfloat16 keys=  300 L= 300 mask=causal cache_is_slice=True  max|shim-stock|=0
+nq=16 nkv=8 D=128 mlx.core.bfloat16 keys= 4095 L=2047 mask=None   cache_is_slice=True  max|shim-stock|=0
+nq=16 nkv=8 D=128 mlx.core.bfloat16 keys= 4095 L=2047 mask=causal cache_is_slice=True  max|shim-stock|=0
+nq=16 nkv=8 D=128 mlx.core.bfloat16 keys= 4096 L=   1 mask=None   cache_is_slice=False max|shim-stock|=0
+nq=16 nkv=8 D=128 mlx.core.bfloat16 keys= 4096 L=   1 mask=causal cache_is_slice=False max|shim-stock|=0
+nq=16 nkv=8 D=128 mlx.core.bfloat16 keys= 1007 L=   7 mask=None   cache_is_slice=True  max|shim-stock|=0
+nq=16 nkv=8 D=128 mlx.core.bfloat16 keys= 1007 L=   7 mask=causal cache_is_slice=True  max|shim-stock|=0
+nq=32 nkv=8 D= 64 mlx.core.float16 keys=  300 L= 300 mask=None   cache_is_slice=True  max|shim-stock|=0
+nq=32 nkv=8 D= 64 mlx.core.float16 keys=  300 L= 300 mask=causal cache_is_slice=True  max|shim-stock|=0
+nq=32 nkv=8 D= 64 mlx.core.float16 keys= 4095 L=2047 mask=None   cache_is_slice=True  max|shim-stock|=0
+nq=32 nkv=8 D= 64 mlx.core.float16 keys= 4095 L=2047 mask=causal cache_is_slice=True  max|shim-stock|=0
+nq=32 nkv=8 D= 64 mlx.core.float16 keys= 4096 L=   1 mask=None   cache_is_slice=False max|shim-stock|=0
+nq=32 nkv=8 D= 64 mlx.core.float16 keys= 4096 L=   1 mask=causal cache_is_slice=False max|shim-stock|=0
+nq=32 nkv=8 D= 64 mlx.core.float16 keys= 1007 L=   7 mask=None   cache_is_slice=True  max|shim-stock|=0
+nq=32 nkv=8 D= 64 mlx.core.float16 keys= 1007 L=   7 mask=causal cache_is_slice=True  max|shim-stock|=0
+nq=32 nkv=8 D=128 mlx.core.bfloat16 keys=  300 L= 300 mask=None   cache_is_slice=True  max|shim-stock|=0
+nq=32 nkv=8 D=128 mlx.core.bfloat16 keys=  300 L= 300 mask=causal cache_is_slice=True  max|shim-stock|=0
+nq=32 nkv=8 D=128 mlx.core.bfloat16 keys= 4095 L=2047 mask=None   cache_is_slice=True  max|shim-stock|=0
+nq=32 nkv=8 D=128 mlx.core.bfloat16 keys= 4095 L=2047 mask=causal cache_is_slice=True  max|shim-stock|=0
+nq=32 nkv=8 D=128 mlx.core.bfloat16 keys= 4096 L=   1 mask=None   cache_is_slice=False max|shim-stock|=0
+nq=32 nkv=8 D=128 mlx.core.bfloat16 keys= 4096 L=   1 mask=causal cache_is_slice=False max|shim-stock|=0
+nq=32 nkv=8 D=128 mlx.core.bfloat16 keys= 1007 L=   7 mask=None   cache_is_slice=True  max|shim-stock|=0
+nq=32 nkv=8 D=128 mlx.core.bfloat16 keys= 1007 L=   7 mask=causal cache_is_slice=True  max|shim-stock|=0
+nq= 8 nkv=8 D=128 mlx.core.bfloat16 keys=  300 L= 300 mask=None   cache_is_slice=True  max|shim-stock|=0
+nq= 8 nkv=8 D=128 mlx.core.bfloat16 keys=  300 L= 300 mask=causal cache_is_slice=True  max|shim-stock|=0
+nq= 8 nkv=8 D=128 mlx.core.bfloat16 keys= 4095 L=2047 mask=None   cache_is_slice=True  max|shim-stock|=0
+nq= 8 nkv=8 D=128 mlx.core.bfloat16 keys= 4095 L=2047 mask=causal cache_is_slice=True  max|shim-stock|=0
+nq= 8 nkv=8 D=128 mlx.core.bfloat16 keys= 4096 L=   1 mask=None   cache_is_slice=False max|shim-stock|=0
+nq= 8 nkv=8 D=128 mlx.core.bfloat16 keys= 4096 L=   1 mask=causal cache_is_slice=False max|shim-stock|=0
+nq= 8 nkv=8 D=128 mlx.core.bfloat16 keys= 1007 L=   7 mask=None   cache_is_slice=True  max|shim-stock|=0
+nq= 8 nkv=8 D=128 mlx.core.bfloat16 keys= 1007 L=   7 mask=causal cache_is_slice=True  max|shim-stock|=0
+32 cases, worst max abs difference 0

@@ -1,0 +1,20 @@
+{
+ "n_cells": 25,
+ "rho_min": 0.4746404862380033,
+ "rho_max_observed": 1.2835422480151897,
+ "failures": [
+  {
+   "cell": "b7_c16384",
+   "rho": 1.2835422480151897
+  },
+  {
+   "cell": "b5_c16384",
+   "rho": 0.9254637276992663
+  }
+ ],
+ "cliff": "none_in_slowdown",
+ "rho_star": null,
+ "kappa": 0.0,
+ "fail_rho": 0.9254637276992663,
+ "max_ratio": 1.0607196661950176
+}

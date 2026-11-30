@@ -1,0 +1,14 @@
+mlx 0.32.5 default device Device(gpu, 0)
+nq=16 nkv=8 D=128 mlx.core.bfloat16 keys= 4095 L=2047 mask=causal cache_is_slice=True  max|cuda_shim - cpu_stock|=0.00586 (max|ref|=0.227)
+nq=16 nkv=8 D=128 mlx.core.bfloat16 keys= 4095 L=2047 mask=None   cache_is_slice=True  max|cuda_shim - cpu_stock|=0.00342 (max|ref|=0.175)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/gpu3090_kit/code/kit_tasks/t3b_selfcheck.py", line 57, in <module>
+    main()
+  File "/root/gpu3090_kit/code/kit_tasks/t3b_selfcheck.py", line 40, in main
+    got, _ = attend(mx.gpu, t3b.quantized_sdpa_cuda, q, k0, v0, k1, v1, mask)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/gpu3090_kit/code/kit_tasks/t3b_selfcheck.py", line 22, in attend
+    mx.eval(out)
+RuntimeError: Failed to load compiled qmm_naive_tt_aligned_bfloat16_m64_b8_g64_affine kernel: .

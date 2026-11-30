@@ -1,0 +1,5 @@
+router     acc16=0.437 acc8=0.435 diff=-0.002 discordant=16/15 p=1.000
+extractor  acc16=0.422 acc8=0.420 diff=-0.002 discordant=4/3 p=1.000
+summarizer acc16=0.563 acc8=0.557 diff=-0.007 discordant=6/2 p=0.289
+reasoner   acc16=0.687 acc8=0.687 diff=+0.000 discordant=2/2 p=1.000
+OUT /Users/USER/Desktop/quantum hypothesis/results/exp07_mmlu_summary_apriori.csv

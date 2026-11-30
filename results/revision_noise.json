@@ -1,0 +1,44 @@
+{
+ "calibration": {
+  "decode_rep_to_rep": {
+   "n": 16,
+   "median_pct": 0.77,
+   "p90_pct": 6.64,
+   "max_pct": 16.96
+  },
+  "prefill_rep_to_rep": {
+   "n": 16,
+   "median_pct": 0.53,
+   "p90_pct": 2.41,
+   "max_pct": 4.91
+  }
+ },
+ "per_request": {
+  "n_solo_no_pressure": 3091,
+  "cells": 234,
+  "median_ratio": 0.9723,
+  "iqr_pct_of_median": 3.8,
+  "median_within_cell_iqr_pct": 2.61,
+  "pooled_median_cell_bootstrap_ci": [
+   0.9708,
+   0.9742
+  ],
+  "note": "the per-request spread is about twice the 2% pressure effect, so a single decode cannot resolve it; the effect is a shift in the population median, estimated within experiment families (where the isolated baseline cancels) with a cell-clustered interval"
+ },
+ "equivalence_margins": {
+  "press_warn": {
+   "ci90": [
+    1.413,
+    2.655
+   ],
+   "smallest_symmetric_margin_pct": 2.65
+  },
+  "press_crit": {
+   "ci90": [
+    -2.009,
+    2.058
+   ],
+   "smallest_symmetric_margin_pct": 2.06
+  }
+ }
+}

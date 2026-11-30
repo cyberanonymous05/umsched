@@ -1,0 +1,198 @@
+mlx 0.32.3 mlx-lm 0.32.0 device Device(gpu, 0) on Linux-6.8.0-147-generic-x86_64-with-glibc2.35
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+router     ctx= 1024 bits=16 step=2048 rep=0 peak-w=0.459 steady=0.137 ttft=0.71s
+router     ctx= 1024 bits=16 step=2048 rep=1 peak-w=0.459 steady=0.137 ttft=0.03s
+router     ctx= 1024 bits=16 step=1024 rep=0 peak-w=0.459 steady=0.138 ttft=0.03s
+router     ctx= 1024 bits=16 step=1024 rep=1 peak-w=0.459 steady=0.137 ttft=0.03s
+router     ctx= 1024 bits=16 step= 512 rep=0 peak-w=0.284 steady=0.137 ttft=0.09s
+router     ctx= 1024 bits=16 step= 512 rep=1 peak-w=0.284 steady=0.137 ttft=0.04s
+router     ctx= 1024 bits=16 step= 256 rep=0 peak-w=0.214 steady=0.137 ttft=0.16s
+router     ctx= 1024 bits=16 step= 256 rep=1 peak-w=0.214 steady=0.137 ttft=0.05s
+router     ctx= 2048 bits=16 step=2048 rep=0 peak-w=0.918 steady=0.246 ttft=0.13s
+router     ctx= 2048 bits=16 step=2048 rep=1 peak-w=0.918 steady=0.246 ttft=0.06s
+router     ctx= 2048 bits=16 step=1024 rep=0 peak-w=0.569 steady=0.246 ttft=0.11s
+router     ctx= 2048 bits=16 step=1024 rep=1 peak-w=0.569 steady=0.246 ttft=0.06s
+router     ctx= 2048 bits=16 step= 512 rep=0 peak-w=0.428 steady=0.246 ttft=0.15s
+router     ctx= 2048 bits=16 step= 512 rep=1 peak-w=0.428 steady=0.247 ttft=0.07s
+router     ctx= 2048 bits=16 step= 256 rep=0 peak-w=0.359 steady=0.246 ttft=0.23s
+router     ctx= 2048 bits=16 step= 256 rep=1 peak-w=0.359 steady=0.246 ttft=0.11s
+router     ctx= 4096 bits=16 step=2048 rep=0 peak-w=1.137 steady=0.465 ttft=0.23s
+router     ctx= 4096 bits=16 step=2048 rep=1 peak-w=1.137 steady=0.465 ttft=0.13s
+router     ctx= 4096 bits=16 step=1024 rep=0 peak-w=0.856 steady=0.465 ttft=0.22s
+router     ctx= 4096 bits=16 step=1024 rep=1 peak-w=0.856 steady=0.465 ttft=0.14s
+router     ctx= 4096 bits=16 step= 512 rep=0 peak-w=0.717 steady=0.465 ttft=0.30s
+router     ctx= 4096 bits=16 step= 512 rep=1 peak-w=0.717 steady=0.465 ttft=0.17s
+router     ctx= 4096 bits=16 step= 256 rep=0 peak-w=0.648 steady=0.465 ttft=0.50s
+router     ctx= 4096 bits=16 step= 256 rep=1 peak-w=0.648 steady=0.465 ttft=0.27s
+router     ctx= 8192 bits=16 step=2048 rep=0 peak-w=1.711 steady=0.903 ttft=0.46s
+router     ctx= 8192 bits=16 step=2048 rep=1 peak-w=1.711 steady=0.903 ttft=0.35s
+router     ctx= 8192 bits=16 step=1024 rep=0 peak-w=1.434 steady=0.903 ttft=0.52s
+router     ctx= 8192 bits=16 step=1024 rep=1 peak-w=1.434 steady=0.903 ttft=0.40s
+router     ctx= 8192 bits=16 step= 512 rep=0 peak-w=1.295 steady=0.903 ttft=0.70s
+router     ctx= 8192 bits=16 step= 512 rep=1 peak-w=1.295 steady=0.903 ttft=0.48s
+router     ctx= 8192 bits=16 step= 256 rep=0 peak-w=1.226 steady=0.903 ttft=1.25s
+router     ctx= 8192 bits=16 step= 256 rep=1 peak-w=1.226 steady=0.903 ttft=0.81s
+router     ctx=12288 bits=16 step=2048 rep=0 peak-w=2.289 steady=1.340 ttft=0.78s
+router     ctx=12288 bits=16 step=2048 rep=1 peak-w=2.289 steady=1.340 ttft=0.66s
+router     ctx=12288 bits=16 step=1024 rep=0 peak-w=2.012 steady=1.340 ttft=0.88s
+router     ctx=12288 bits=16 step=1024 rep=1 peak-w=2.012 steady=1.340 ttft=0.76s
+router     ctx=12288 bits=16 step= 512 rep=0 peak-w=1.873 steady=1.340 ttft=1.16s
+router     ctx=12288 bits=16 step= 512 rep=1 peak-w=1.873 steady=1.341 ttft=0.92s
+router     ctx=12288 bits=16 step= 256 rep=0 peak-w=1.804 steady=1.340 ttft=2.11s
+router     ctx=12288 bits=16 step= 256 rep=1 peak-w=1.804 steady=1.340 ttft=1.62s
+router     ctx=16384 bits=16 step=2048 rep=0 peak-w=2.789 steady=1.778 ttft=1.18s
+router     ctx=16384 bits=16 step=2048 rep=1 peak-w=2.789 steady=1.778 ttft=1.05s
+router     ctx=16384 bits=16 step=1024 rep=0 peak-w=2.590 steady=1.778 ttft=1.36s
+router     ctx=16384 bits=16 step=1024 rep=1 peak-w=2.590 steady=1.778 ttft=1.22s
+router     ctx=16384 bits=16 step= 512 rep=0 peak-w=2.452 steady=1.778 ttft=1.82s
+router     ctx=16384 bits=16 step= 512 rep=1 peak-w=2.452 steady=1.778 ttft=1.54s
+router     ctx=16384 bits=16 step= 256 rep=0 peak-w=2.382 steady=1.778 ttft=3.25s
+router     ctx=16384 bits=16 step= 256 rep=1 peak-w=2.382 steady=1.778 ttft=2.81s
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (288937 > 131072). Running this sequence through the model will result in indexing errors
+extractor  ctx= 1024 bits=16 step=2048 rep=0 peak-w=0.489 steady=0.039 ttft=0.26s
+extractor  ctx= 1024 bits=16 step=2048 rep=1 peak-w=0.607 steady=0.039 ttft=0.04s
+extractor  ctx= 1024 bits=16 step=1024 rep=0 peak-w=0.732 steady=0.039 ttft=0.05s
+extractor  ctx= 1024 bits=16 step=1024 rep=1 peak-w=0.732 steady=0.039 ttft=0.05s
+extractor  ctx= 1024 bits=16 step= 512 rep=0 peak-w=0.400 steady=0.039 ttft=0.10s
+extractor  ctx= 1024 bits=16 step= 512 rep=1 peak-w=0.428 steady=0.039 ttft=0.05s
+extractor  ctx= 1024 bits=16 step= 256 rep=0 peak-w=0.205 steady=0.039 ttft=0.17s
+extractor  ctx= 1024 bits=16 step= 256 rep=1 peak-w=0.214 steady=0.039 ttft=0.05s
+extractor  ctx= 2048 bits=16 step=2048 rep=0 peak-w=1.343 steady=0.070 ttft=0.17s
+extractor  ctx= 2048 bits=16 step=2048 rep=1 peak-w=1.343 steady=0.070 ttft=0.09s
+extractor  ctx= 2048 bits=16 step=1024 rep=0 peak-w=0.652 steady=0.070 ttft=0.14s
+extractor  ctx= 2048 bits=16 step=1024 rep=1 peak-w=0.855 steady=0.070 ttft=0.10s
+extractor  ctx= 2048 bits=16 step= 512 rep=0 peak-w=0.428 steady=0.071 ttft=0.17s
+extractor  ctx= 2048 bits=16 step= 512 rep=1 peak-w=0.428 steady=0.070 ttft=0.09s
+extractor  ctx= 2048 bits=16 step= 256 rep=0 peak-w=0.236 steady=0.070 ttft=0.24s
+extractor  ctx= 2048 bits=16 step= 256 rep=1 peak-w=0.236 steady=0.070 ttft=0.11s
+extractor  ctx= 4096 bits=16 step=2048 rep=0 peak-w=1.301 steady=0.133 ttft=0.29s
+extractor  ctx= 4096 bits=16 step=2048 rep=1 peak-w=1.301 steady=0.133 ttft=0.20s
+extractor  ctx= 4096 bits=16 step=1024 rep=0 peak-w=0.855 steady=0.133 ttft=0.27s
+extractor  ctx= 4096 bits=16 step=1024 rep=1 peak-w=0.855 steady=0.133 ttft=0.19s
+extractor  ctx= 4096 bits=16 step= 512 rep=0 peak-w=0.472 steady=0.133 ttft=0.32s
+extractor  ctx= 4096 bits=16 step= 512 rep=1 peak-w=0.472 steady=0.133 ttft=0.19s
+extractor  ctx= 4096 bits=16 step= 256 rep=0 peak-w=0.334 steady=0.133 ttft=0.46s
+extractor  ctx= 4096 bits=16 step= 256 rep=1 peak-w=0.334 steady=0.133 ttft=0.23s
+extractor  ctx= 8192 bits=16 step=2048 rep=0 peak-w=1.301 steady=0.258 ttft=0.54s
+extractor  ctx= 8192 bits=16 step=2048 rep=1 peak-w=1.301 steady=0.258 ttft=0.41s
+extractor  ctx= 8192 bits=16 step=1024 rep=0 peak-w=0.945 steady=0.258 ttft=0.56s
+extractor  ctx= 8192 bits=16 step=1024 rep=1 peak-w=0.945 steady=0.258 ttft=0.42s
+extractor  ctx= 8192 bits=16 step= 512 rep=0 peak-w=0.668 steady=0.258 ttft=0.65s
+extractor  ctx= 8192 bits=16 step= 512 rep=1 peak-w=0.668 steady=0.258 ttft=0.42s
+extractor  ctx= 8192 bits=16 step= 256 rep=0 peak-w=0.535 steady=0.258 ttft=0.96s
+extractor  ctx= 8192 bits=16 step= 256 rep=1 peak-w=0.535 steady=0.258 ttft=0.50s
+extractor  ctx=12288 bits=16 step=2048 rep=0 peak-w=1.410 steady=0.383 ttft=0.81s
+extractor  ctx=12288 bits=16 step=2048 rep=1 peak-w=1.410 steady=0.383 ttft=0.68s
+extractor  ctx=12288 bits=16 step=1024 rep=0 peak-w=1.140 steady=0.383 ttft=0.84s
+extractor  ctx=12288 bits=16 step=1024 rep=1 peak-w=1.140 steady=0.383 ttft=0.70s
+extractor  ctx=12288 bits=16 step= 512 rep=0 peak-w=0.868 steady=0.383 ttft=0.95s
+extractor  ctx=12288 bits=16 step= 512 rep=1 peak-w=0.868 steady=0.383 ttft=0.70s
+extractor  ctx=12288 bits=16 step= 256 rep=0 peak-w=0.738 steady=0.383 ttft=1.29s
+extractor  ctx=12288 bits=16 step= 256 rep=1 peak-w=0.738 steady=0.383 ttft=0.83s
+extractor  ctx=16384 bits=16 step=2048 rep=0 peak-w=1.590 steady=0.508 ttft=1.11s
+extractor  ctx=16384 bits=16 step=2048 rep=1 peak-w=1.590 steady=0.508 ttft=0.98s
+extractor  ctx=16384 bits=16 step=1024 rep=0 peak-w=1.336 steady=0.508 ttft=1.16s
+extractor  ctx=16384 bits=16 step=1024 rep=1 peak-w=1.336 steady=0.508 ttft=1.04s
+extractor  ctx=16384 bits=16 step= 512 rep=0 peak-w=1.071 steady=0.508 ttft=1.27s
+extractor  ctx=16384 bits=16 step= 512 rep=1 peak-w=1.071 steady=0.508 ttft=1.03s
+extractor  ctx=16384 bits=16 step= 256 rep=0 peak-w=0.942 steady=0.508 ttft=1.73s
+extractor  ctx=16384 bits=16 step= 256 rep=1 peak-w=0.942 steady=0.508 ttft=1.24s
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+summarizer ctx= 1024 bits=16 step=2048 rep=0 peak-w=0.684 steady=0.137 ttft=0.08s
+summarizer ctx= 1024 bits=16 step=2048 rep=1 peak-w=0.684 steady=0.137 ttft=0.08s
+summarizer ctx= 1024 bits=16 step=1024 rep=0 peak-w=0.684 steady=0.137 ttft=0.08s
+summarizer ctx= 1024 bits=16 step=1024 rep=1 peak-w=0.684 steady=0.137 ttft=0.08s
+summarizer ctx= 1024 bits=16 step= 512 rep=0 peak-w=0.381 steady=0.137 ttft=0.08s
+summarizer ctx= 1024 bits=16 step= 512 rep=1 peak-w=0.381 steady=0.137 ttft=0.08s
+summarizer ctx= 1024 bits=16 step= 256 rep=0 peak-w=0.258 steady=0.137 ttft=0.09s
+summarizer ctx= 1024 bits=16 step= 256 rep=1 peak-w=0.258 steady=0.137 ttft=0.09s
+summarizer ctx= 2048 bits=16 step=2048 rep=0 peak-w=1.359 steady=0.246 ttft=0.15s
+summarizer ctx= 2048 bits=16 step=2048 rep=1 peak-w=1.359 steady=0.246 ttft=0.15s
+summarizer ctx= 2048 bits=16 step=1024 rep=0 peak-w=0.758 steady=0.246 ttft=0.15s
+summarizer ctx= 2048 bits=16 step=1024 rep=1 peak-w=0.758 steady=0.246 ttft=0.15s
+summarizer ctx= 2048 bits=16 step= 512 rep=0 peak-w=0.516 steady=0.247 ttft=0.16s
+summarizer ctx= 2048 bits=16 step= 512 rep=1 peak-w=0.516 steady=0.246 ttft=0.16s
+summarizer ctx= 2048 bits=16 step= 256 rep=0 peak-w=0.402 steady=0.246 ttft=0.19s
+summarizer ctx= 2048 bits=16 step= 256 rep=1 peak-w=0.402 steady=0.246 ttft=0.19s
+summarizer ctx= 4096 bits=16 step=2048 rep=0 peak-w=1.367 steady=0.465 ttft=0.29s
+summarizer ctx= 4096 bits=16 step=2048 rep=1 peak-w=1.367 steady=0.465 ttft=0.29s
+summarizer ctx= 4096 bits=16 step=1024 rep=0 peak-w=1.031 steady=0.465 ttft=0.32s
+summarizer ctx= 4096 bits=16 step=1024 rep=1 peak-w=1.031 steady=0.465 ttft=0.32s
+summarizer ctx= 4096 bits=16 step= 512 rep=0 peak-w=0.805 steady=0.465 ttft=0.34s
+summarizer ctx= 4096 bits=16 step= 512 rep=1 peak-w=0.805 steady=0.465 ttft=0.34s
+summarizer ctx= 4096 bits=16 step= 256 rep=0 peak-w=0.691 steady=0.465 ttft=0.43s
+summarizer ctx= 4096 bits=16 step= 256 rep=1 peak-w=0.691 steady=0.465 ttft=0.43s
+summarizer ctx= 8192 bits=16 step=2048 rep=0 peak-w=1.867 steady=0.902 ttft=0.66s
+summarizer ctx= 8192 bits=16 step=2048 rep=1 peak-w=1.867 steady=0.903 ttft=0.66s
+summarizer ctx= 8192 bits=16 step=1024 rep=0 peak-w=1.609 steady=0.902 ttft=0.73s
+summarizer ctx= 8192 bits=16 step=1024 rep=1 peak-w=1.609 steady=0.903 ttft=0.73s
+summarizer ctx= 8192 bits=16 step= 512 rep=0 peak-w=1.383 steady=0.902 ttft=0.81s
+summarizer ctx= 8192 bits=16 step= 512 rep=1 peak-w=1.383 steady=0.902 ttft=0.81s
+summarizer ctx= 8192 bits=16 step= 256 rep=0 peak-w=1.270 steady=0.902 ttft=1.13s
+summarizer ctx= 8192 bits=16 step= 256 rep=1 peak-w=1.270 steady=0.902 ttft=1.13s
+summarizer ctx=12288 bits=16 step=2048 rep=0 peak-w=2.430 steady=1.340 ttft=1.12s
+summarizer ctx=12288 bits=16 step=2048 rep=1 peak-w=2.430 steady=1.340 ttft=1.12s
+summarizer ctx=12288 bits=16 step=1024 rep=0 peak-w=2.188 steady=1.340 ttft=1.26s
+summarizer ctx=12288 bits=16 step=1024 rep=1 peak-w=2.188 steady=1.340 ttft=1.27s
+summarizer ctx=12288 bits=16 step= 512 rep=0 peak-w=1.961 steady=1.340 ttft=1.43s
+summarizer ctx=12288 bits=16 step= 512 rep=1 peak-w=1.961 steady=1.340 ttft=1.43s
+summarizer ctx=12288 bits=16 step= 256 rep=0 peak-w=1.848 steady=1.340 ttft=2.11s
+summarizer ctx=12288 bits=16 step= 256 rep=1 peak-w=1.848 steady=1.340 ttft=2.14s
+summarizer ctx=16384 bits=16 step=2048 rep=0 peak-w=2.984 steady=1.778 ttft=1.66s
+summarizer ctx=16384 bits=16 step=2048 rep=1 peak-w=2.984 steady=1.777 ttft=1.65s
+summarizer ctx=16384 bits=16 step=1024 rep=0 peak-w=2.695 steady=1.777 ttft=1.89s
+summarizer ctx=16384 bits=16 step=1024 rep=1 peak-w=2.695 steady=1.777 ttft=1.90s
+summarizer ctx=16384 bits=16 step= 512 rep=0 peak-w=2.539 steady=1.777 ttft=2.22s
+summarizer ctx=16384 bits=16 step= 512 rep=1 peak-w=2.539 steady=1.777 ttft=2.22s
+summarizer ctx=16384 bits=16 step= 256 rep=0 peak-w=2.426 steady=1.778 ttft=3.45s
+summarizer ctx=16384 bits=16 step= 256 rep=1 peak-w=2.426 steady=1.777 ttft=3.44s
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+reasoner   ctx= 1024 bits=16 step=2048 rep=0 peak-w=0.984 steady=0.176 ttft=0.25s
+reasoner   ctx= 1024 bits=16 step=2048 rep=1 peak-w=0.984 steady=0.176 ttft=0.17s
+reasoner   ctx= 1024 bits=16 step=1024 rep=0 peak-w=0.984 steady=0.176 ttft=0.17s
+reasoner   ctx= 1024 bits=16 step=1024 rep=1 peak-w=0.984 steady=0.176 ttft=0.17s
+reasoner   ctx= 1024 bits=16 step= 512 rep=0 peak-w=0.573 steady=0.176 ttft=0.23s
+reasoner   ctx= 1024 bits=16 step= 512 rep=1 peak-w=0.573 steady=0.176 ttft=0.17s
+reasoner   ctx= 1024 bits=16 step= 256 rep=0 peak-w=0.347 steady=0.176 ttft=0.35s
+reasoner   ctx= 1024 bits=16 step= 256 rep=1 peak-w=0.347 steady=0.176 ttft=0.19s
+reasoner   ctx= 2048 bits=16 step=2048 rep=0 peak-w=1.433 steady=0.316 ttft=0.41s
+reasoner   ctx= 2048 bits=16 step=2048 rep=1 peak-w=1.433 steady=0.316 ttft=0.33s
+reasoner   ctx= 2048 bits=16 step=1024 rep=0 peak-w=1.068 steady=0.316 ttft=0.40s
+reasoner   ctx= 2048 bits=16 step=1024 rep=1 peak-w=1.068 steady=0.316 ttft=0.34s
+reasoner   ctx= 2048 bits=16 step= 512 rep=0 peak-w=0.695 steady=0.316 ttft=0.43s
+reasoner   ctx= 2048 bits=16 step= 512 rep=1 peak-w=0.695 steady=0.316 ttft=0.34s
+reasoner   ctx= 2048 bits=16 step= 256 rep=0 peak-w=0.522 steady=0.316 ttft=0.55s
+reasoner   ctx= 2048 bits=16 step= 256 rep=1 peak-w=0.522 steady=0.316 ttft=0.39s
+reasoner   ctx= 4096 bits=16 step=2048 rep=0 peak-w=1.625 steady=0.598 ttft=0.79s
+reasoner   ctx= 4096 bits=16 step=2048 rep=1 peak-w=1.625 steady=0.598 ttft=0.68s
+reasoner   ctx= 4096 bits=16 step=1024 rep=0 peak-w=1.389 steady=0.598 ttft=0.79s
+reasoner   ctx= 4096 bits=16 step=1024 rep=1 peak-w=1.389 steady=0.598 ttft=0.71s
+reasoner   ctx= 4096 bits=16 step= 512 rep=0 peak-w=1.044 steady=0.598 ttft=0.89s
+reasoner   ctx= 4096 bits=16 step= 512 rep=1 peak-w=1.044 steady=0.598 ttft=0.74s
+reasoner   ctx= 4096 bits=16 step= 256 rep=0 peak-w=0.873 steady=0.598 ttft=1.13s
+reasoner   ctx= 4096 bits=16 step= 256 rep=1 peak-w=0.873 steady=0.598 ttft=0.86s
+reasoner   ctx= 8192 bits=16 step=2048 rep=0 peak-w=2.275 steady=1.160 ttft=1.66s
+reasoner   ctx= 8192 bits=16 step=2048 rep=1 peak-w=2.275 steady=1.160 ttft=1.53s
+reasoner   ctx= 8192 bits=16 step=1024 rep=0 peak-w=2.040 steady=1.160 ttft=1.77s
+reasoner   ctx= 8192 bits=16 step=1024 rep=1 peak-w=2.040 steady=1.160 ttft=1.63s
+reasoner   ctx= 8192 bits=16 step= 512 rep=0 peak-w=1.747 steady=1.160 ttft=1.99s
+reasoner   ctx= 8192 bits=16 step= 512 rep=1 peak-w=1.747 steady=1.160 ttft=1.73s
+reasoner   ctx= 8192 bits=16 step= 256 rep=0 peak-w=1.576 steady=1.160 ttft=2.57s
+reasoner   ctx= 8192 bits=16 step= 256 rep=1 peak-w=1.576 steady=1.160 ttft=2.08s
+reasoner   ctx=12288 bits=16 step=2048 rep=0 peak-w=2.812 steady=1.723 ttft=2.67s
+reasoner   ctx=12288 bits=16 step=2048 rep=1 peak-w=2.812 steady=1.723 ttft=2.53s
+reasoner   ctx=12288 bits=16 step=1024 rep=0 peak-w=2.660 steady=1.723 ttft=2.91s
+reasoner   ctx=12288 bits=16 step=1024 rep=1 peak-w=2.660 steady=1.723 ttft=2.76s
+reasoner   ctx=12288 bits=16 step= 512 rep=0 peak-w=2.450 steady=1.723 ttft=3.28s
+reasoner   ctx=12288 bits=16 step= 512 rep=1 peak-w=2.450 steady=1.723 ttft=3.02s
+reasoner   ctx=12288 bits=16 step= 256 rep=0 peak-w=2.280 steady=1.723 ttft=4.17s
+reasoner   ctx=12288 bits=16 step= 256 rep=1 peak-w=2.280 steady=1.723 ttft=3.61s
+reasoner   ctx=16384 bits=16 step=2048 rep=0 peak-w=3.447 steady=2.285 ttft=3.86s
+reasoner   ctx=16384 bits=16 step=2048 rep=1 peak-w=3.447 steady=2.285 ttft=3.72s
+reasoner   ctx=16384 bits=16 step=1024 rep=0 peak-w=3.306 steady=2.285 ttft=4.28s
+reasoner   ctx=16384 bits=16 step=1024 rep=1 peak-w=3.306 steady=2.285 ttft=4.11s
+reasoner   ctx=16384 bits=16 step= 512 rep=0 peak-w=3.153 steady=2.286 ttft=4.86s
+reasoner   ctx=16384 bits=16 step= 512 rep=1 peak-w=3.153 steady=2.285 ttft=4.58s
+reasoner   ctx=16384 bits=16 step= 256 rep=0 peak-w=2.983 steady=2.285 ttft=6.23s
+reasoner   ctx=16384 bits=16 step= 256 rep=1 peak-w=2.983 steady=2.285 ttft=5.65s
+ALLDONE /root/gpu3090_kit/out/t2_peaks_pinned.csv

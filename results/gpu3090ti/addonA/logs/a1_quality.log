@@ -1,0 +1,88 @@
+addon A: LongRoPE fix installed, results -> /root/gpu3090_kit/gpu3090_addon_phi8k/out/t1
+[transformers] This model config has set a `rope_parameters['original_max_position_embeddings']` field, to be used together with `max_position_embeddings` to determine a scaling factor. Please set the `factor` field of `rope_parameters`with this ratio instead -- we recommend the use of this field over `original_max_position_embeddings`, as it is compatible with most model architectures.
+Loading weights:   0%|          | 0/194 [00:00<?, ?it/s]Loading weights: 100%|██████████| 194/194 [00:00<00:00, 2074.53it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (287070 > 131072). Running this sequence through the model will result in indexing errors
+Phi-4-mini-instruct nll ctx=2048 w=0 16b=2.838 8b=2.835 4b=2.890
+Phi-4-mini-instruct nll ctx=2048 w=1 16b=1.961 8b=1.961 4b=1.991
+Phi-4-mini-instruct nll ctx=2048 w=2 16b=2.544 8b=2.555 4b=2.591
+Phi-4-mini-instruct nll ctx=2048 w=3 16b=2.263 8b=2.259 4b=2.264
+Phi-4-mini-instruct nll ctx=2048 w=4 16b=1.811 8b=1.796 4b=1.820
+Phi-4-mini-instruct nll ctx=2048 w=5 16b=1.584 8b=1.593 4b=1.603
+Phi-4-mini-instruct nll ctx=2048 w=6 16b=1.622 8b=1.627 4b=1.617
+Phi-4-mini-instruct nll ctx=2048 w=7 16b=1.826 8b=1.829 4b=1.900
+Phi-4-mini-instruct nll ctx=2048 w=8 16b=1.733 8b=1.717 4b=1.716
+Phi-4-mini-instruct nll ctx=2048 w=9 16b=2.186 8b=2.170 4b=2.164
+Phi-4-mini-instruct nll ctx=2048 w=10 16b=2.286 8b=2.300 4b=2.283
+Phi-4-mini-instruct nll ctx=2048 w=11 16b=2.962 8b=2.966 4b=2.985
+Phi-4-mini-instruct nll ctx=2048 w=12 16b=2.123 8b=2.133 4b=2.161
+Phi-4-mini-instruct nll ctx=2048 w=13 16b=2.689 8b=2.679 4b=2.712
+Phi-4-mini-instruct nll ctx=2048 w=14 16b=2.074 8b=2.083 4b=2.077
+Phi-4-mini-instruct nll ctx=2048 w=15 16b=2.399 8b=2.396 4b=2.447
+Phi-4-mini-instruct nll ctx=2048 w=16 16b=2.244 8b=2.247 4b=2.286
+Phi-4-mini-instruct nll ctx=2048 w=17 16b=1.538 8b=1.543 4b=1.551
+Phi-4-mini-instruct nll ctx=2048 w=18 16b=2.169 8b=2.165 4b=2.226
+Phi-4-mini-instruct nll ctx=2048 w=19 16b=2.507 8b=2.513 4b=2.495
+Phi-4-mini-instruct nll ctx=8192 w=0 16b=0.857 8b=0.847 4b=0.934
+Phi-4-mini-instruct nll ctx=8192 w=1 16b=2.039 8b=2.027 4b=2.185
+Phi-4-mini-instruct nll ctx=8192 w=2 16b=2.170 8b=2.175 4b=2.222
+Phi-4-mini-instruct nll ctx=8192 w=3 16b=1.468 8b=1.483 4b=1.507
+Phi-4-mini-instruct nll ctx=8192 w=4 16b=1.368 8b=1.360 4b=1.401
+Phi-4-mini-instruct nll ctx=8192 w=5 16b=1.700 8b=1.703 4b=1.756
+Phi-4-mini-instruct nll ctx=8192 w=6 16b=2.069 8b=2.066 4b=2.075
+Phi-4-mini-instruct nll ctx=8192 w=7 16b=2.482 8b=2.478 4b=2.552
+Phi-4-mini-instruct nll ctx=8192 w=8 16b=1.883 8b=1.870 4b=1.956
+Phi-4-mini-instruct nll ctx=8192 w=9 16b=1.751 8b=1.742 4b=1.798
+Phi-4-mini-instruct nll ctx=8192 w=10 16b=1.988 8b=1.999 4b=2.061
+Phi-4-mini-instruct nll ctx=8192 w=11 16b=1.942 8b=1.935 4b=2.051
+Phi-4-mini-instruct nll ctx=8192 w=12 16b=2.342 8b=2.350 4b=2.258
+Phi-4-mini-instruct nll ctx=8192 w=13 16b=2.249 8b=2.258 4b=2.266
+Phi-4-mini-instruct nll ctx=8192 w=14 16b=2.194 8b=2.199 4b=2.264
+Phi-4-mini-instruct nll ctx=8192 w=15 16b=2.431 8b=2.452 4b=2.534
+Phi-4-mini-instruct nll ctx=8192 w=16 16b=2.243 8b=2.239 4b=2.228
+Phi-4-mini-instruct nll ctx=8192 w=17 16b=2.338 8b=2.340 4b=2.439
+Phi-4-mini-instruct nll ctx=8192 w=18 16b=1.710 8b=1.702 4b=1.714
+Phi-4-mini-instruct nll ctx=8192 w=19 16b=2.795 8b=2.774 4b=2.810
+== Phi-4-mini-instruct nll done at 248s
+Phi-4-mini-instruct passkey t=0 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=1 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=2 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=3 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=4 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=5 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=6 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=7 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=8 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=9 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=10 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=11 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=12 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=13 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=14 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=15 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=16 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=17 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=18 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=19 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=20 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=21 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=22 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=23 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=24 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=25 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=26 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=27 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=28 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=29 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=30 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=31 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=32 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=33 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=34 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=35 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=36 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=37 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=38 16b=1 8b=1 4b=1
+Phi-4-mini-instruct passkey t=39 16b=1 8b=1 4b=1
+== Phi-4-mini-instruct passkey done at 440s
+ALLDONE
+fix stats quality {'long_applied': 61, 'short_unchanged': 60, 'not_longrope': 0}

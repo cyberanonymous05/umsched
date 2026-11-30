@@ -1,0 +1,1 @@
+scripts/pipeline_revision6.sh: line 23:  5669 Terminated: 15          $PY scripts/power_thermal_logger.py results/exp26_power.csv 5

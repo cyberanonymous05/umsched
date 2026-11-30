@@ -1,0 +1,92 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 12199.46it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=0 16b=1.862 8b=1.883 4b=8.472
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=1 16b=2.526 8b=2.541 4b=9.381
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=2 16b=2.418 8b=2.464 4b=8.487
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=3 16b=1.892 8b=1.887 4b=8.855
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=4 16b=2.329 8b=2.362 4b=9.251
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=5 16b=1.007 8b=1.012 4b=6.808
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=6 16b=3.298 8b=3.300 4b=7.946
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=7 16b=1.518 8b=1.523 4b=8.427
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=8 16b=2.558 8b=2.533 4b=9.474
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=9 16b=2.465 8b=2.467 4b=8.280
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=10 16b=2.772 8b=2.760 4b=9.327
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=11 16b=2.157 8b=2.172 4b=9.555
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=12 16b=2.512 8b=2.512 4b=8.492
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=13 16b=2.360 8b=2.382 4b=7.964
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=14 16b=1.967 8b=1.967 4b=7.593
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=15 16b=1.761 8b=1.793 4b=9.431
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=16 16b=2.404 8b=2.400 4b=8.679
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=17 16b=1.893 8b=1.972 4b=9.219
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=18 16b=1.583 8b=1.586 4b=8.812
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=19 16b=2.826 8b=2.811 4b=10.357
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=0 16b=1.466 8b=1.487 4b=9.257
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=1 16b=1.076 8b=1.098 4b=8.729
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=2 16b=2.656 8b=2.658 4b=9.517
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=3 16b=2.835 8b=2.849 4b=9.327
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=4 16b=1.115 8b=1.106 4b=12.157
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=5 16b=1.915 8b=1.944 4b=10.717
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=6 16b=2.443 8b=2.466 4b=9.210
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=7 16b=1.709 8b=1.656 4b=8.616
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=8 16b=1.889 8b=1.927 4b=10.991
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=9 16b=1.759 8b=1.775 4b=10.487
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=10 16b=2.042 8b=2.063 4b=9.435
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=11 16b=2.119 8b=2.108 4b=9.885
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=12 16b=2.002 8b=2.003 4b=9.143
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=13 16b=2.667 8b=2.653 4b=11.290
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=14 16b=1.663 8b=1.657 4b=10.655
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=15 16b=2.433 8b=2.410 4b=8.481
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=16 16b=1.503 8b=1.497 4b=9.304
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=17 16b=1.728 8b=1.712 4b=11.787
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=18 16b=2.337 8b=2.334 4b=10.977
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=19 16b=2.019 8b=2.014 4b=9.218
+== Qwen2.5-1.5B-Instruct nll done at 151s
+Qwen2.5-1.5B-Instruct mmlu q=0
+Qwen2.5-1.5B-Instruct mmlu q=50
+Qwen2.5-1.5B-Instruct mmlu q=100
+Qwen2.5-1.5B-Instruct mmlu q=150
+Qwen2.5-1.5B-Instruct mmlu q=200
+Qwen2.5-1.5B-Instruct mmlu q=250
+== Qwen2.5-1.5B-Instruct mmlu done at 203s
+Qwen2.5-1.5B-Instruct passkey t=0 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=1 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=2 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=3 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=4 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=5 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=6 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=7 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=8 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=9 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=10 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=11 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=12 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=13 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=14 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=15 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=16 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=17 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=18 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=19 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=20 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=21 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=22 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=23 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=24 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=25 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=26 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=27 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=28 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=29 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=30 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=31 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=32 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=33 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=34 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=35 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=36 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=37 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=38 16b=1 8b=1 4b=0
+Qwen2.5-1.5B-Instruct passkey t=39 16b=1 8b=1 4b=0
+== Qwen2.5-1.5B-Instruct passkey done at 293s
+ALLDONE

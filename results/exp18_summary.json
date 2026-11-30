@@ -1,0 +1,131 @@
+{
+ "median_ttft_s": {
+  "extractor": {
+   "B_warm": 0.318,
+   "B2_warm": 0.347,
+   "I_after_idle": 0.33,
+   "P1_first_after_pressure": 2.776,
+   "P2_second": 0.44
+  },
+  "reasoner": {
+   "B_warm": 1.281,
+   "B2_warm": 1.276,
+   "I_after_idle": 1.275,
+   "P1_first_after_pressure": 9.099,
+   "P2_second": 1.291
+  },
+  "router": {
+   "B_warm": 0.203,
+   "B2_warm": 0.241,
+   "I_after_idle": 0.258,
+   "P1_first_after_pressure": 2.557,
+   "P2_second": 0.291
+  },
+  "summarizer": {
+   "B_warm": 0.509,
+   "B2_warm": 0.518,
+   "I_after_idle": 0.507,
+   "P1_first_after_pressure": 4.531,
+   "P2_second": 0.643
+  }
+ },
+ "extractor": {
+  "I_over_B": 1.0160120287154988,
+  "P1_over_B": 8.544788970669273,
+  "P2_over_B": 1.3534757305959053,
+  "P1_range": [
+   2.7377143330086255,
+   2.8450343330041505
+  ]
+ },
+ "reasoner": {
+  "I_over_B": 0.9972437121347576,
+  "P1_over_B": 7.116610023989717,
+  "P2_over_B": 1.009764533680633,
+  "P1_range": [
+   5.013899375000619,
+   9.317119291008567
+  ]
+ },
+ "router": {
+  "I_over_B": 1.193974082602839,
+  "P1_over_B": 11.838911262437994,
+  "P2_over_B": 1.347901457077242,
+  "P1_range": [
+   2.214063374995021,
+   2.812006542008021
+  ]
+ },
+ "summarizer": {
+  "I_over_B": 0.9901428659836674,
+  "P1_over_B": 8.840875601872607,
+  "P2_over_B": 1.2546408987469386,
+  "P1_range": [
+   4.323741625004914,
+   5.173940792010399
+  ]
+ },
+ "swap_before_gib": [
+  1.89,
+  2.62,
+  2.54
+ ],
+ "swap_during_gib": [
+  8.47,
+  8.87,
+  8.56
+ ],
+ "wired_max_gib": [
+  8.7,
+  8.67,
+  7.86
+ ],
+ "rss_before": [
+  {
+   "router": 0.27,
+   "extractor": 0.37,
+   "summarizer": 0.26,
+   "reasoner": 0.27
+  },
+  {
+   "router": 0.23,
+   "extractor": 0.72,
+   "summarizer": 1.08,
+   "reasoner": 2.22
+  },
+  {
+   "router": 0.3,
+   "extractor": 0.78,
+   "summarizer": 1.01,
+   "reasoner": 1.41
+  }
+ ],
+ "rss_after_pressure": [
+  {
+   "router": 0.07,
+   "extractor": 0.14,
+   "summarizer": 0.06,
+   "reasoner": 0.1
+  },
+  {
+   "router": 0.08,
+   "extractor": 0.12,
+   "summarizer": 0.07,
+   "reasoner": 0.11
+  },
+  {
+   "router": 0.11,
+   "extractor": 0.16,
+   "summarizer": 0.11,
+   "reasoner": 0.13
+  }
+ ],
+ "aborted": [
+  false,
+  false,
+  false
+ ],
+ "F1": true,
+ "F2": false,
+ "F3": false
+}

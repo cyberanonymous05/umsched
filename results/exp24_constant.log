@@ -1,0 +1,19 @@
+iter 25 201s
+iter 50 404s
+iter 75 611s
+iter 100 818s
+iter 125 1024s
+iter 150 1229s
+iter 175 1434s
+iter 200 1635s
+iter 225 1836s
+iter 250 2037s
+iter 275 2241s
+iter 300 2444s
+iter 325 2648s
+iter 350 2855s
+iter 375 3063s
+iter 400 3271s
+iter 425 3479s
+OUT
+guard ok, peak wired 7.97 GiB, exit 0

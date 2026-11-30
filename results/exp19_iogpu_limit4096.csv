@@ -1,0 +1,4 @@
+max_recommended,ok,error,wired_max_gib,label,rep,sysctl_mb,wired_increase_gib,tokens,seconds,mlx_peak_gib
+4294967296,False,RuntimeError: [METAL] Command buffer execution failed: Insufficient Memory (00000008:kIOGPUCommandBufferCallbackErrorOutOfMemory).,6.034881591796875,limit4096,0,4096,3.6266937255859375,,,
+4294967296,True,,6.0265045166015625,limit4096,1,4096,3.617279052734375,32.0,6.93968333301018,3.7262869253754616
+4294967296,True,,6.04547119140625,limit4096,2,4096,3.6365509033203125,32.0,6.959491582994815,3.7262869253754616

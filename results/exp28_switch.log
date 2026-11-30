@@ -1,0 +1,4 @@
+READY switch run started
+SWITCH seen
+OUT switch flip 1795610312.980286 rows 276 errors 0
+guard ok, peak wired 7.58 GiB, exit 0

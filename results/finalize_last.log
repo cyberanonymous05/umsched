@@ -1,0 +1,247 @@
+>> .venv/bin/python analysis/policy_summary.py results/raw/exp03_heldout_hw
+             pressure_aware        5  0.354  16551.926   76.317  0.058  0.000     8    0   27615.8      0
+             pressure_aware_tuned  5  0.385  15966.476   76.706  0.034  0.000     9    0   39666.4      0
+             static_partition      5  0.561  24485.451   75.583  0.000  0.000     0    0   33490.2      0
+             unmanaged             5  0.563  24471.048   75.651  0.000  0.000     0    0   38367.8      0
+             window4096            5  0.565  24511.091   75.670  0.000  0.016     0    0   36518.4      0
+-> results/raw/exp03_heldout_hw/cells.csv
+>> .venv/bin/python analysis/policy_summary.py results/raw/exp03_heldout_hw_b5
+                                   n    slo        p95  goodput  quant  trunc  shed  err  swapouts  abort
+ballast load policy                                                                                      
+5.0     1.0  edf_cap2              5  0.594  11220.935   57.869  0.000    0.0     0    0  103774.6      0
+             pressure_aware_tuned  5  0.707  10298.145   58.043  0.038    0.0     1    0   93563.8      0
+-> results/raw/exp03_heldout_hw_b5/cells.csv
+>> .venv/bin/python analysis/policy_summary.py results/raw/exp03_heldout_hw_fixwin
+ballast load policy                                                                                  
+4.0     1.0  static_partition  5  0.822  10823.542   57.734    0.0  0.008     0    0   83772.8      0
+             window4096        5  0.827  10944.879   57.728    0.0  0.016     0    0   85756.0      0
+        1.5  static_partition  5  0.546  26182.513   75.452    0.0  0.000     0    0  110346.4      0
+             window4096        5  0.569  25653.865   75.616    0.0  0.016     0    0  108709.6      0
+-> results/raw/exp03_heldout_hw_fixwin/cells.csv
+>> .venv/bin/python analysis/policy_summary.py results/raw/exp03_explore_b4
+             lod_3.6               5  0.743   8472.615   54.734  0.000    0.0     0    0   11854.4      0
+             pa_wired              5  0.621   4430.785   51.665  0.000    0.0     2    0  126831.0      1
+             pa_wired_14           5  0.775   5204.303   55.669  0.004    0.0     2    0  114604.4      0
+             pressure_aware_tuned  5  0.772   5059.817   55.655  0.019    0.0     2    0   50618.2      0
+             unmanaged             5  0.817   6090.184   55.075  0.000    0.0     0    0   69666.4      0
+-> results/raw/exp03_explore_b4/cells.csv
+>> .venv/bin/python analysis/policy_summary.py results/raw/exp03_explore_b5
+                          n    slo       p95  goodput  quant  trunc  shed  err    swapouts  abort
+ballast load policy                                                                              
+5.0     1.0  pa_wired     3  0.781  4612.567   53.381    0.0    0.0     2    0  165473.667      0
+             pa_wired_14  3  0.768  4919.346   53.907    0.0    0.0     2    0  167514.333      0
+-> results/raw/exp03_explore_b5/cells.csv
+>> .venv/bin/python analysis/policy_summary.py results/raw/exp03_gate1b
+             unmanaged  1  0.882  2642.348   61.759    0.0    0.0     0    0       0.0      0
+3.0     1.0  idle       1  0.000       NaN    0.000    0.0    0.0     0    0       0.0      0
+             unmanaged  1  0.882  2611.047   61.748    0.0    0.0     0    0  109323.0      0
+5.0     1.0  idle       1  0.000       NaN    0.000    0.0    0.0     0    0       0.0      0
+             unmanaged  1  0.894  2556.722   61.745    0.0    0.0     0    0  168428.0      0
+-> results/raw/exp03_gate1b/cells.csv
+>> .venv/bin/python analysis/merge_fixwin.py
+pressure_aware          5    5
+pressure_aware_tuned    5    5
+static_partition        5    5
+unmanaged               5    5
+window4096              5    5
+-> /Users/USER/Desktop/quantum hypothesis/results/raw/exp03_heldout_hw_merged
+>> .venv/bin/python analysis/make_tables.py results/raw/exp03_heldout_hw
+GATE 2: FAIL
+   ballast best_baseline  base_slo   our_slo      diff  n_seeds  p_seed  p_pooled_superseded    win
+0      4.0      fixedkv8  0.693318  0.547435 -0.145884        5  0.0625             0.001953  False
+>> .venv/bin/python analysis/plot_policies.py results/raw/exp03_heldout_hw
+figures written to results/raw/exp03_heldout_hw
+>> .venv/bin/python analysis/victim_pareto.py results/raw/exp03_heldout_hw
+     4.0   1.5       pressure_aware  5 0.3538  2.4589 0.0834 0.0012   27615.8 16551.9263
+     4.0   1.5 pressure_aware_tuned  5 0.3851  3.0620 0.0890 0.0007   39666.4 15966.4759
+     4.0   1.5     static_partition  5 0.5614  3.4599 0.0352 0.0009   33490.2 24485.4510
+     4.0   1.5            unmanaged  5 0.5635  3.9526 0.0434 0.0006   38367.8 24471.0477
+     4.0   1.5           window4096  5 0.5649  3.1420 0.0314 0.0006   36518.4 24511.0914
+-> results/raw/exp03_heldout_hw/victim_pareto.csv
+>> .venv/bin/python analysis/make_tables.py results/raw/exp03_heldout_hw_merged
+GATE 2: FAIL
+   ballast best_baseline  base_slo   our_slo      diff  n_seeds  p_seed  p_pooled_superseded    win
+0      4.0    window4096  0.697797  0.547435 -0.150362        5  0.0625             0.001953  False
+>> .venv/bin/python analysis/plot_policies.py results/raw/exp03_heldout_hw_merged
+figures written to results/raw/exp03_heldout_hw_merged
+>> .venv/bin/python analysis/victim_pareto.py results/raw/exp03_heldout_hw_merged
+     4.0   1.5       pressure_aware  5 0.3538  2.4589 0.0834 0.0012   27615.8 16551.9263
+     4.0   1.5 pressure_aware_tuned  5 0.3851  3.0620 0.0890 0.0007   39666.4 15966.4759
+     4.0   1.5     static_partition  5 0.5461  4.0484 0.4403 0.0017  110346.4 26182.5130
+     4.0   1.5            unmanaged  5 0.5635  3.9526 0.0434 0.0006   38367.8 24471.0477
+     4.0   1.5           window4096  5 0.5689  3.8475 0.7022 0.0014  108709.6 25653.8646
+-> results/raw/exp03_heldout_hw_merged/victim_pareto.csv
+>> .venv/bin/python analysis/make_tables.py results/raw/exp03_explore_b4
+GATE 2: FAIL
+   ballast best_baseline  base_slo   our_slo      diff  n_seeds  p_seed  p_pooled_superseded    win
+0      4.0     unmanaged  0.817079  0.771697 -0.045382        5  0.1875                  NaN  False
+>> .venv/bin/python analysis/plot_policies.py results/raw/exp03_explore_b4
+figures written to results/raw/exp03_explore_b4
+>> .venv/bin/python analysis/victim_pareto.py results/raw/exp03_explore_b4
+     4.0   1.0              lod_3.6  5 0.7425  0.4865 0.3030 0.0004   11854.4  8472.6146
+     4.0   1.0             pa_wired  5 0.6210  5.4391 1.4118 0.0029  126831.0  4430.7847
+     4.0   1.0          pa_wired_14  5 0.7752  3.2768 0.9617 0.0020  114604.4  5204.3028
+     4.0   1.0 pressure_aware_tuned  5 0.7717  3.0315 0.0533 0.0010   50618.2  5059.8170
+     4.0   1.0            unmanaged  5 0.8171  3.1951 0.0523 0.0011   69666.4  6090.1835
+-> results/raw/exp03_explore_b4/victim_pareto.csv
+>> .venv/bin/python analysis/policy_summary.py results/raw/exp03_studyB_tune
+             ar_b3.2_x10  3  0.847  2944.323   45.304    0.0    0.0     0    0   60689.000      0
+             ar_b3.2_x30  3  0.849  2860.389   45.298    0.0    0.0     0    0   54221.000      0
+             ar_b3.6_x10  3  0.865  2770.585   45.306    0.0    0.0     0    0  121735.333      0
+             ar_b3.6_x30  3  0.823  2657.088   45.301    0.0    0.0     0    0   78619.667      0
+             unmanaged    3  0.910  2210.587   45.299    0.0    0.0     0    0  136514.667      0
+-> results/raw/exp03_studyB_tune/cells.csv
+>> .venv/bin/python analysis/policy_summary.py results/raw/exp03_studyB_heldout
+        1.000000 ar_tuned      8  0.841  3824.140   37.169    0.0    0.0     0    0   91650.000      0
+                 ar_tuned_kv8  8  0.868  3688.484   37.167    1.0    0.0     0    0   62821.500      0
+                 idle          4  0.000       NaN    0.000    0.0    0.0     0    0     195.000      0
+                 lod_3.6       8  0.853  4038.467   37.071    0.0    0.0     0    0   52482.000      0
+                 unmanaged     8  0.939  3655.737   37.168    0.0    0.0     0    0  132338.375      0
+-> results/raw/exp03_studyB_heldout/cells.csv
+>> .venv/bin/python analysis/studyB_report.py results/raw/exp03_studyB_heldout
+               n    slo  slo_on  slo_off  c_on_p50  c_on_p95  c_off_p50  c_fail    swapouts  shed  aborted
+policy                                                                                                    
+ar_tuned      16  0.850   0.748    0.898     0.853     1.145      0.835       0   88641.188     0        0
+ar_tuned_kv8  16  0.866   0.788    0.902     0.840     1.036      0.836       0   67869.125     0        0
+idle           4  0.000     NaN      NaN     0.767     0.795      0.765       0     195.000     0        0
+lod_3.6       16  0.868   0.871    0.861     0.845     1.035      0.836       0   50696.188     0        0
+unmanaged     16  0.950   0.930    0.956     0.839     0.974      0.838       0  165725.750     0        0
+{
+ "a": {
+  "n_seeds": 8,
+  "mean_rel_reduction": -0.17711405783738268,
+  "p": 0.015625,
+  "ar_c_on_p95": 1.145237955233938,
+  "unm_c_on_p95": 0.9739717280811533,
+  "ok": false
+ },
+ "b": {
+  "n_seeds": 8,
+  "mean_dslo": -0.10060028459245526,
+  "ci_lo": -0.13293808570516685,
+  "ci_hi": -0.0697803352521141,
+  "ok": false
+ },
+ "c": {
+  "n_seeds": 8,
+  "dslo_vs_lod": -0.018000088161813213,
+  "ar_red": -0.17711405783738268,
+  "lod_red": -0.06670723472359921,
+  "ok": false
+ },
+ "verdict": "H-B NOT SUPPORTED (failed: a,b,c)"
+}
+{'ar_tuned_kv8': {'mean_rel_reduction': -0.06890264101104196, 'mean_dslo': -0.08467384671529933}}
+-> results/raw/exp03_studyB_heldout/fig_studyB.png
+>> .venv/bin/python analysis/footprint_predictor.py
+ learned (this study)  extractor  988       0.046    0.139  0.000      0.105
+ learned (this study) summarizer  984       0.065    0.165  0.005      0.087
+ learned (this study)   reasoner  517       0.050    0.218  0.003      0.100
+ learned (this study)    bits=16 4111       0.019    0.142  0.001      0.086
+ learned (this study)     bits=8  666       0.018    0.161 -0.011      0.095
+-> /Users/USER/Desktop/quantum hypothesis/results/fig_footprint_predictor.png
+>> .venv/bin/python analysis/plot_gate1.py
+         6.0  2048  1262.01 22.79   24.79  2.09  2
+         6.0  8192  6012.51 29.94   35.15  3.21  4
+         6.0 16384 16768.75 41.11  123.59  4.44  2
+         7.0  2048  1259.49 22.83   26.09  2.96  2
+         7.0  8192  6014.79 30.15   36.07  3.85  4
+-> /Users/USER/Desktop/quantum hypothesis/results/fig_gate1.png
+>> .venv/bin/python analysis/fit_overcommit.py exp01_gate1_degraded_* exp01_esc_b3_* exp01_esc_b4_* exp01_esc_b5_* exp01_cliff_uncensored_*
+ "cliff": "none_in_slowdown",
+ "rho_star": null,
+ "kappa": 0.0,
+ "fail_rho": 0.9254637276992663,
+ "max_ratio": 1.0607196661950176
+}
+>> .venv/bin/python analysis/quality_table.py
+  reasoner 8192 window4096 20  0.016 -0.057 0.084         False
+    router 8192 window2048 40  0.581  0.473 0.693         False
+    router 8192 window4096 40  0.547  0.449 0.649         False
+summarizer 8192 window2048 20  0.085 -0.012 0.200         False
+summarizer 8192 window4096 20  0.212  0.097 0.337         False
+-> /Users/USER/Desktop/quantum hypothesis/results/quality_table.csv
+>> .venv/bin/python analysis/sim_summary.py results/sim_heldout_conv_r0.45.csv
+        edf_cap2         15     0.0613                 15                 0 0.0078
+      window4096         15    -0.0085                  1                14 0.0156
+static_partition         15    -0.0085                  1                14 0.0156
+  load_on_demand         15     0.1886                 15                 0 0.0078
+  pressure_aware         15     0.0879                 12                 0 0.0078
+-> results/sim_heldout_conv_r0.45_fig.png
+>> .venv/bin/python analysis/sim_summary.py results/sim_heldout_code_r0.45.csv
+        edf_cap2         15    -0.0090                  6                 9 0.0625
+      window4096         15    -0.0262                  4                11 0.0625
+static_partition         15    -0.0316                  3                12 0.0625
+  load_on_demand         15     0.0303                 12                 3 0.1875
+  pressure_aware         15     0.0202                 14                 1 0.1250
+-> results/sim_heldout_code_r0.45_fig.png
+>> .venv/bin/python analysis/sim_summary.py results/sim_explore_conv_r0.45.csv
+  unmanaged         15    -0.0223                  1                14 0.0156
+   fixedkv8         15     0.0226                 13                 2 0.1094
+   edf_cap2         15     0.0366                 12                 3 0.0156
+   pa_wired         15     0.0458                 12                 0 0.0156
+pa_wired_14         15     0.0926                 15                 0 0.0078
+-> results/sim_explore_conv_r0.45_fig.png
+>> .venv/bin/python analysis/pooled_shielding.py
+  press_warn   +0.0485  [+0.0141, +0.0851]   -> x1.050
+  press_crit   -0.1283  [-0.2860, +0.0356]   -> x0.880
+  swap_k       +0.0097  [+0.0072, +0.0123]   -> x1.010
+  avail_short  -0.0937  [-0.1344, -0.0586]   -> x0.911
+-> /Users/USER/Desktop/quantum hypothesis/results/pooled_shielding.csv
+-> /Users/USER/Desktop/quantum hypothesis/results/pooled_shielding_summary.json
+>> .venv/bin/python analysis/kv_noninferiority.py
+         chunk 256     router     8 300  0.0200 -0.0151  0.0524    14      20         True
+         chunk 256 summarizer     8 300  0.0100 -0.0179  0.0357     9      12         True
+chunk 256, 8-bit: non-inferior at -0.02 in 4/4 models; lowest one-sided 95% bound -0.018
+default chunk 2048, 4-bit: non-inferior at -0.02 in 0/4 models; lowest one-sided 95% bound -0.138
+default chunk 2048, 8-bit: non-inferior at -0.02 in 4/4 models; lowest one-sided 95% bound -0.017
+-> /Users/USER/Desktop/quantum hypothesis/results/kv_noninferiority.csv
+>> .venv/bin/python analysis/window_rootcause.py
+Qwen3-0.6B    gap control (original positions) excess over sink +0.023 [+0.011, +0.034]; fixed window minus gap -0.011 [-0.028, +0.007]
+Qwen3-0.6B    stock excess over sink +0.512 [+0.376, +0.652] -> fixed +0.011 [-0.005, +0.030]; removed 98%; fixed vs full +0.042; rerun reproduces stock to 0.0000
+Qwen3-1.7B    gap control (original positions) excess over sink -0.002 [-0.019, +0.016]; fixed window minus gap -0.078 [-0.113, -0.046]
+Qwen3-1.7B    stock excess over sink +0.147 [+0.015, +0.278] -> fixed -0.080 [-0.111, -0.048]; removed 154%; fixed vs full -0.013; rerun reproduces stock to 0.0000
+one-token prefill (Llama-3.2-1B, windows [0, 4, 8, 12, 16]): max |one-token - fixed| 0.0012; one-token - gap +0.147 (fixed - gap on the same windows +0.147)
+-> results/exp09b_summary.csv
+>> .venv/bin/python analysis/gate_validation.py
+single-target cells: 32 (ballast 0-7 GiB, contexts [np.int64(2048), np.int64(8192), np.int64(16384)])
+prediction error (predicted - observed peak wired, before the 1 GiB margin): median +0.20 GiB, range -0.44 to +1.73; under-predicted in 15/32 cells; under-prediction never beyond 0.44 GiB, inside the 1 GiB margin: True
+gate at 13 GiB: refuses 20/32 cells that ran without a panic (observed peak wired of the refused: 11.54-14.85 GiB); admits every cell whose observed peak was below 11.54 GiB: True
+panic configurations: exp01_cliff_uncensored predicted 16.03 (+margin 17.03) observed 14.89 refused=True; exp01_recipe_kv8_s2048 predicted 17.02 (+margin 18.02) observed 14.89 refused=True; exp11_rho_sweep predicted 9.02 (+margin 10.02) observed 14.88 refused=True
+-> /Users/USER/Desktop/quantum hypothesis/results/gate_validation.csv
+>> .venv/bin/python analysis/llamacpp_summary.py
+Llama-3.2-1B: KV 264 -> 140 MiB (-46.9%); GPU above weights -36.8% (512), -22.4% (2048); TTFT x1.03/x1.01; decode x1.07/x0.95; FA-off compute 563 -> 2250 MiB = 4.26 B/score; q8 V without FA refused: True; idle wired / GPU buffers 0.96-1.00
+Qwen3-0.6B: KV 924 -> 491 MiB (-46.9%); GPU above weights -44.2% (512), -42.2% (2048); TTFT x1.10/x1.05; decode x0.77/x0.77; FA-off compute 303 -> 1210 MiB = 4.58 B/score; q8 V without FA refused: True; idle wired / GPU buffers 0.92-1.01
+-> results/exp13_summary.json
+-> results/exp13_table_rows.tex
+>> .venv/bin/python scripts/record_device_info.py
+ "mlx": "0.32.3",
+ "mlx_lm": "0.32.0",
+ "macos": "27.0.1",
+ "build": "26A434",
+ "llama_cpp": "version: 0.6.0 (build 11429, commit d81235049)"
+}
+>> .venv/bin/python analysis/paper_figures.py
+wrote kv_prefill.pdf
+wrote window_artifact.pdf
+wrote footprint.pdf
+wrote heldout_policies.pdf
+wrote sim_crash.pdf
+wrote studyB.pdf
+>> .venv/bin/python analysis/paper_numbers.py
+  _source_: `results/calibration.json`
+
+## Gate 1: shielding and abrupt failure (Sec. IV)
+
+
+... wrote /Users/USER/Desktop/quantum hypothesis/results/PAPER_NUMBERS.md (107 lines)
+>> .venv/bin/python analysis/final_report.py
+wrote results/SUMMARY.md
+>> bash scripts/build_paper.sh
+synced LLAMACPP-ROWS
+== Output written on main.pdf (13 pages, 582597 bytes).
+== errors / undefined refs / citations (should be empty):
+== overfull boxes not inherited from the template (should be empty):
+== TBD markers left for the authors: 16
+== abstract words: 244 (IEEE Access: 150-250)
+finalize done

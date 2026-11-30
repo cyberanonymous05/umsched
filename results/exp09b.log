@@ -1,0 +1,87 @@
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 2367.73it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+router     w= 0 window=2.514 window_fixed=2.416
+router     w= 1 window=2.439 window_fixed=1.498
+router     w= 2 window=4.109 window_fixed=3.659
+router     w= 3 window=4.221 window_fixed=4.021
+router     w= 4 window=2.824 window_fixed=2.103
+router     w= 5 window=3.936 window_fixed=3.162
+router     w= 6 window=3.940 window_fixed=3.001
+router     w= 7 window=2.532 window_fixed=2.093
+router     w= 8 window=3.320 window_fixed=2.845
+router     w= 9 window=3.550 window_fixed=2.749
+router     w=10 window=3.885 window_fixed=2.685
+router     w=11 window=3.088 window_fixed=2.748
+router     w=12 window=3.079 window_fixed=3.028
+router     w=13 window=4.096 window_fixed=3.874
+router     w=14 window=3.441 window_fixed=2.912
+router     w=15 window=3.535 window_fixed=3.191
+router     w=16 window=3.158 window_fixed=3.117
+router     w=17 window=2.785 window_fixed=2.595
+router     w=18 window=3.904 window_fixed=3.467
+router     w=19 window=3.716 window_fixed=2.900
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 1454.92it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (288937 > 131072). Running this sequence through the model will result in indexing errors
+extractor  w= 0 window=3.031 window_fixed=1.226
+extractor  w= 1 window=3.915 window_fixed=2.182
+extractor  w= 2 window=4.079 window_fixed=2.297
+extractor  w= 3 window=4.356 window_fixed=3.312
+extractor  w= 4 window=4.849 window_fixed=2.258
+extractor  w= 5 window=3.681 window_fixed=1.948
+extractor  w= 6 window=4.517 window_fixed=3.448
+extractor  w= 7 window=4.778 window_fixed=2.753
+extractor  w= 8 window=3.589 window_fixed=2.601
+extractor  w= 9 window=4.596 window_fixed=2.972
+extractor  w=10 window=4.906 window_fixed=3.403
+extractor  w=11 window=4.144 window_fixed=1.890
+extractor  w=12 window=3.186 window_fixed=1.917
+extractor  w=13 window=4.619 window_fixed=3.735
+extractor  w=14 window=5.359 window_fixed=3.656
+extractor  w=15 window=3.930 window_fixed=2.963
+extractor  w=16 window=3.747 window_fixed=2.808
+extractor  w=17 window=3.549 window_fixed=2.511
+extractor  w=18 window=4.226 window_fixed=3.151
+extractor  w=19 window=3.490 window_fixed=2.413
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+summarizer w= 0 window=2.133 window_fixed=2.044
+summarizer w= 1 window=2.176 window_fixed=1.568
+summarizer w= 2 window=4.120 window_fixed=3.447
+summarizer w= 3 window=3.489 window_fixed=3.340
+summarizer w= 4 window=2.320 window_fixed=2.078
+summarizer w= 5 window=3.117 window_fixed=2.934
+summarizer w= 6 window=3.524 window_fixed=3.211
+summarizer w= 7 window=2.480 window_fixed=2.187
+summarizer w= 8 window=2.550 window_fixed=2.642
+summarizer w= 9 window=2.721 window_fixed=2.513
+summarizer w=10 window=3.069 window_fixed=2.265
+summarizer w=11 window=3.076 window_fixed=2.805
+summarizer w=12 window=2.691 window_fixed=3.076
+summarizer w=13 window=3.586 window_fixed=3.532
+summarizer w=14 window=2.509 window_fixed=2.426
+summarizer w=15 window=3.309 window_fixed=3.136
+summarizer w=16 window=2.541 window_fixed=2.255
+summarizer w=17 window=2.563 window_fixed=2.489
+summarizer w=18 window=3.052 window_fixed=3.102
+summarizer w=19 window=3.421 window_fixed=2.868
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+reasoner   w= 0 window=2.189 window_fixed=2.451
+reasoner   w= 1 window=1.393 window_fixed=1.222
+reasoner   w= 2 window=3.033 window_fixed=3.082
+reasoner   w= 3 window=3.142 window_fixed=3.284
+reasoner   w= 4 window=1.764 window_fixed=1.612
+reasoner   w= 5 window=2.760 window_fixed=2.519
+reasoner   w= 6 window=2.857 window_fixed=2.894
+reasoner   w= 7 window=1.731 window_fixed=1.782
+reasoner   w= 8 window=2.212 window_fixed=2.288
+reasoner   w= 9 window=2.218 window_fixed=2.158
+reasoner   w=10 window=2.493 window_fixed=2.256
+reasoner   w=11 window=2.639 window_fixed=2.769
+reasoner   w=12 window=2.567 window_fixed=2.829
+reasoner   w=13 window=3.350 window_fixed=3.323
+reasoner   w=14 window=2.184 window_fixed=2.073
+reasoner   w=15 window=2.858 window_fixed=3.024
+reasoner   w=16 window=2.040 window_fixed=1.808
+reasoner   w=17 window=2.093 window_fixed=2.116
+reasoner   w=18 window=2.614 window_fixed=2.604
+reasoner   w=19 window=2.643 window_fixed=2.315
+OUT /Users/USER/Desktop/quantum hypothesis/results/exp09b_window_rootcause.csv

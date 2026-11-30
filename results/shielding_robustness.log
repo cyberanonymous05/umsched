@@ -1,0 +1,167 @@
+requests 11953, solo 3599 in 247 cells (post hoc, Amendment 18)
+
+S1_dose_response_wired:
+{
+ "bins": {
+  "<8": {
+   "n": 2694,
+   "cells": 212,
+   "median": 0.9709,
+   "lo": 0.9687,
+   "hi": 0.9728,
+   "vs_lowest_pct": 0.0
+  },
+  "8-10": {
+   "n": 763,
+   "cells": 203,
+   "median": 0.9824,
+   "lo": 0.9798,
+   "hi": 0.9847,
+   "vs_lowest_pct": 1.18
+  },
+  "10-12": {
+   "n": 119,
+   "cells": 83,
+   "median": 0.9899,
+   "lo": 0.9836,
+   "hi": 0.9945,
+   "vs_lowest_pct": 1.96
+  },
+  "12-13": {
+   "n": 13,
+   "cells": 9,
+   "median": 0.9871,
+   "lo": 0.9787,
+   "hi": 1.0008,
+   "vs_lowest_pct": 1.67
+  },
+  "13-14": {
+   "n": 8,
+   "cells": 5,
+   "median": 0.9922,
+   "lo": 0.9791,
+   "hi": 0.9953,
+   "vs_lowest_pct": 2.19
+  },
+  ">=14": {
+   "n": 2,
+   "cells": 2
+  }
+ },
+ "max_abs_diff_vs_lowest_pct": 2.19,
+ "P1_pass": true
+}
+
+S2_cell_fixed_effects:
+{
+ "requests": 2312,
+ "cells": 142,
+ "terms": {
+  "fg": {
+   "pct": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "press_warn": {
+   "pct": 1.795,
+   "lo": 1.166,
+   "hi": 2.557
+  },
+  "press_crit": {
+   "pct": -0.847,
+   "lo": -3.413,
+   "hi": 2.62
+  },
+  "swap_k": {
+   "pct": 0.065,
+   "lo": 0.03,
+   "hi": 0.099
+  }
+ },
+ "P2_pass": true
+}
+
+S3_stratified_permutation:
+{
+ "strata": 103,
+ "requests": 2837,
+ "observed_pct": 2.298,
+ "p_one_sided": 0.0001,
+ "permutations": 10000,
+ "P3_pass": true
+}
+
+S4_tail_p95:
+{
+ "requests": 2837,
+ "cells": 221,
+ "n_pressure": 462,
+ "n_normal": 2375,
+ "p95_ratio_pressure_over_normal": 1.0718,
+ "lo": 1.045,
+ "hi": 1.0986,
+ "P4_pass": true
+}
+
+S5_equivalence:
+{
+ "margin_pct": 5.0,
+ "families": 13,
+ "requests": 3498,
+ "terms": {
+  "press_warn": {
+   "est_pct": 2.033,
+   "ci95": [
+    1.323,
+    2.793
+   ],
+   "ci90": [
+    1.469,
+    2.699
+   ],
+   "equivalent_within_pct": true
+  },
+  "press_crit": {
+   "est_pct": -0.148,
+   "ci95": [
+    -2.291,
+    2.811
+   ],
+   "ci90": [
+    -2.036,
+    1.907
+   ],
+   "equivalent_within_pct": true
+  }
+ },
+ "P5_pass": true
+}
+
+S6_high_wired_cells:
+{
+ "cells_total": 247,
+ "highest_wired_in_a_completed_cell": 14.814,
+ "by_threshold": {
+  ">=13": {
+   "cells": 13,
+   "requests": 489,
+   "median_ratio": 2.5874,
+   "max_wired": 14.814
+  },
+  ">=14": {
+   "cells": 2,
+   "requests": 4,
+   "median_ratio": 0.9977,
+   "max_wired": 14.814
+  },
+  ">=14.5": {
+   "cells": 1,
+   "requests": 2,
+   "median_ratio": 1.0177,
+   "max_wired": 14.814
+  }
+ },
+ "note": "cells that kernel-panicked have no rows here; the three panics (14.88-14.89 GiB) are in results/known_failures.json"
+}
+
+-> results/shielding_robustness.json

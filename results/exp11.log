@@ -1,0 +1,63 @@
+baseline available 11.51 GiB; 31 cells, predicted rho 0.54-1.02 (cap 1.05)
+   {'mix': 'm1', 'models': ['router'], 'target': 'router', 'ctx': 32768, 'rho_target': 0.85, 'ballast': 6.3, 'demand_gib': 4.37, 'rho_pred': 0.839}
+   {'mix': 'm3', 'models': ['router', 'extractor', 'summarizer'], 'target': 'summarizer', 'ctx': 16384, 'rho_target': 0.7, 'ballast': 5.5, 'demand_gib': 4.15, 'rho_pred': 0.69}
+   {'mix': 'm4', 'models': ['router', 'extractor', 'summarizer', 'reasoner'], 'target': 'reasoner', 'ctx': 4096, 'rho_target': 0.85, 'ballast': 5.5, 'demand_gib': 5.03, 'rho_pred': 0.838}
+   {'mix': 'm4', 'models': ['router', 'extractor', 'summarizer', 'reasoner'], 'target': 'reasoner', 'ctx': 4096, 'rho_target': 0.55, 'ballast': 2.3, 'demand_gib': 5.03, 'rho_pred': 0.547}
+   {'mix': 'm2', 'models': ['router', 'extractor'], 'target': 'extractor', 'ctx': 32768, 'rho_target': 0.55, 'ballast': 6.8, 'demand_gib': 2.55, 'rho_pred': 0.542}
+   {'mix': 'm1', 'models': ['router'], 'target': 'router', 'ctx': 16384, 'rho_target': 0.55, 'ballast': 6.7, 'demand_gib': 2.62, 'rho_pred': 0.545}
+   {'mix': 'm3', 'models': ['router', 'extractor', 'summarizer'], 'target': 'summarizer', 'ctx': 8192, 'rho_target': 0.55, 'ballast': 5.5, 'demand_gib': 3.27, 'rho_pred': 0.544}
+   {'mix': 'm4', 'models': ['router', 'extractor', 'summarizer', 'reasoner'], 'target': 'reasoner', 'ctx': 16384, 'rho_target': 1.02, 'ballast': 4.9, 'demand_gib': 6.72, 'rho_pred': 1.017}
+   {'mix': 'm4', 'models': ['router', 'extractor', 'summarizer', 'reasoner'], 'target': 'reasoner', 'ctx': 8192, 'rho_target': 0.95, 'ballast': 5.6, 'demand_gib': 5.6, 'rho_pred': 0.947}
+   {'mix': 'm4', 'models': ['router', 'extractor', 'summarizer', 'reasoner'], 'target': 'reasoner', 'ctx': 2048, 'rho_target': 0.85, 'ballast': 5.9, 'demand_gib': 4.75, 'rho_pred': 0.847}
+   {'mix': 'm4', 'models': ['router', 'extractor', 'summarizer', 'reasoner'], 'target': 'reasoner', 'ctx': 4096, 'rho_target': 1.02, 'ballast': 6.5, 'demand_gib': 5.03, 'rho_pred': 1.005}
+   {'mix': 'm4', 'models': ['router', 'extractor', 'summarizer', 'reasoner'], 'target': 'reasoner', 'ctx': 8192, 'rho_target': 1.02, 'ballast': 6.0, 'demand_gib': 5.6, 'rho_pred': 1.016}
+   {'mix': 'm4', 'models': ['router', 'extractor', 'summarizer', 'reasoner'], 'target': 'reasoner', 'ctx': 8192, 'rho_target': 0.55, 'ballast': 1.3, 'demand_gib': 5.6, 'rho_pred': 0.548}
+   {'mix': 'm1', 'models': ['router'], 'target': 'router', 'ctx': 32768, 'rho_target': 0.7, 'ballast': 5.2, 'demand_gib': 4.37, 'rho_pred': 0.693}
+   {'mix': 'm4', 'models': ['router', 'extractor', 'summarizer', 'reasoner'], 'target': 'reasoner', 'ctx': 4096, 'rho_target': 0.95, 'ballast': 6.2, 'demand_gib': 5.03, 'rho_pred': 0.948}
+   {'mix': 'm1', 'models': ['router'], 'target': 'router', 'ctx': 32768, 'rho_target': 0.95, 'ballast': 6.9, 'demand_gib': 4.37, 'rho_pred': 0.948}
+   {'mix': 'm4', 'models': ['router', 'extractor', 'summarizer', 'reasoner'], 'target': 'reasoner', 'ctx': 16384, 'rho_target': 0.85, 'ballast': 3.6, 'demand_gib': 6.72, 'rho_pred': 0.85}
+   {'mix': 'm3', 'models': ['router', 'extractor', 'summarizer'], 'target': 'summarizer', 'ctx': 4096, 'rho_target': 0.55, 'ballast': 6.3, 'demand_gib': 2.83, 'rho_pred': 0.544}
+   {'mix': 'm4', 'models': ['router', 'extractor', 'summarizer', 'reasoner'], 'target': 'reasoner', 'ctx': 4096, 'rho_target': 0.7, 'ballast': 4.3, 'demand_gib': 5.03, 'rho_pred': 0.698}
+   {'mix': 'm3', 'models': ['router', 'extractor', 'summarizer'], 'target': 'summarizer', 'ctx': 16384, 'rho_target': 0.85, 'ballast': 6.6, 'demand_gib': 4.15, 'rho_pred': 0.844}
+   {'mix': 'm4', 'models': ['router', 'extractor', 'summarizer', 'reasoner'], 'target': 'reasoner', 'ctx': 8192, 'rho_target': 0.7, 'ballast': 3.5, 'demand_gib': 5.6, 'rho_pred': 0.699}
+   {'mix': 'm3', 'models': ['router', 'extractor', 'summarizer'], 'target': 'summarizer', 'ctx': 16384, 'rho_target': 0.55, 'ballast': 3.9, 'demand_gib': 4.15, 'rho_pred': 0.545}
+   {'mix': 'm4', 'models': ['router', 'extractor', 'summarizer', 'reasoner'], 'target': 'reasoner', 'ctx': 16384, 'rho_target': 0.95, 'ballast': 4.4, 'demand_gib': 6.72, 'rho_pred': 0.945}
+   {'mix': 'm4', 'models': ['router', 'extractor', 'summarizer', 'reasoner'], 'target': 'reasoner', 'ctx': 2048, 'rho_target': 0.95, 'ballast': 6.5, 'demand_gib': 4.75, 'rho_pred': 0.949}
+   {'mix': 'm4', 'models': ['router', 'extractor', 'summarizer', 'reasoner'], 'target': 'reasoner', 'ctx': 2048, 'rho_target': 1.02, 'ballast': 6.8, 'demand_gib': 4.75, 'rho_pred': 1.009}
+   {'mix': 'm3', 'models': ['router', 'extractor', 'summarizer'], 'target': 'summarizer', 'ctx': 8192, 'rho_target': 0.7, 'ballast': 6.8, 'demand_gib': 3.27, 'rho_pred': 0.694}
+   {'mix': 'm1', 'models': ['router'], 'target': 'router', 'ctx': 32768, 'rho_target': 0.55, 'ballast': 3.5, 'demand_gib': 4.37, 'rho_pred': 0.546}
+   {'mix': 'm4', 'models': ['router', 'extractor', 'summarizer', 'reasoner'], 'target': 'reasoner', 'ctx': 2048, 'rho_target': 0.7, 'ballast': 4.7, 'demand_gib': 4.75, 'rho_pred': 0.698}
+   {'mix': 'm4', 'models': ['router', 'extractor', 'summarizer', 'reasoner'], 'target': 'reasoner', 'ctx': 8192, 'rho_target': 0.85, 'ballast': 4.9, 'demand_gib': 5.6, 'rho_pred': 0.847}
+   {'mix': 'm4', 'models': ['router', 'extractor', 'summarizer', 'reasoner'], 'target': 'reasoner', 'ctx': 2048, 'rho_target': 0.55, 'ballast': 2.8, 'demand_gib': 4.75, 'rho_pred': 0.546}
+   {'mix': 'm4', 'models': ['router', 'extractor', 'summarizer', 'reasoner'], 'target': 'reasoner', 'ctx': 16384, 'rho_target': 0.7, 'ballast': 1.9, 'demand_gib': 6.72, 'rho_pred': 0.699}
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 3894.43it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+Exception in thread Thread-1 (_loop):
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.15_1/Frameworks/Python.framework/Versions/3.11/lib/python3.11/threading.py", line 1045, in _bootstrap_inner
+    self.run()
+  File "/opt/homebrew/Cellar/python@3.11/3.11.15_1/Frameworks/Python.framework/Versions/3.11/lib/python3.11/threading.py", line 982, in run
+    self._target(*self._args, **self._kwargs)
+  File "/Users/USER/Desktop/quantum hypothesis/umsched/sysmon.py", line 144, in _loop
+    s = take_sample()
+        ^^^^^^^^^^^^^
+  File "/Users/USER/Desktop/quantum hypothesis/umsched/sysmon.py", line 107, in take_sample
+    pressure=pressure_level(), free=v.get("free", 0), inactive=v.get("inactive", 0),
+             ^^^^^^^^^^^^^^^^
+  File "/Users/USER/Desktop/quantum hypothesis/umsched/sysmon.py", line 60, in pressure_level
+    return int(_run(["sysctl", "-n", "kern.memorystatus_vm_pressure_level"]).strip())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/USER/Desktop/quantum hypothesis/umsched/sysmon.py", line 32, in _run
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=5).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.15_1/Frameworks/Python.framework/Versions/3.11/lib/python3.11/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.15_1/Frameworks/Python.framework/Versions/3.11/lib/python3.11/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.15_1/Frameworks/Python.framework/Versions/3.11/lib/python3.11/subprocess.py", line 2116, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/opt/homebrew/Cellar/python@3.11/3.11.15_1/Frameworks/Python.framework/Versions/3.11/lib/python3.11/subprocess.py", line 1253, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['sysctl', '-n', 'kern.memorystatus_vm_pressure_level']' timed out after 5 seconds

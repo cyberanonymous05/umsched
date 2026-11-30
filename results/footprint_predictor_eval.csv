@@ -1,0 +1,15 @@
+predictor,subset,n,median_abs,p95_abs,bias,under_p95
+analytic (controller),ALL,4777,0.101,0.391,0.027,0.157
+analytic (controller),router,2288,0.101,0.38,0.012,0.157
+analytic (controller),extractor,988,0.049,0.41,0.075,0.089
+analytic (controller),summarizer,984,0.073,0.311,0.003,0.154
+analytic (controller),reasoner,517,0.06,0.301,0.05,0.109
+analytic (controller),bits=16,4111,0.101,0.39,0.037,0.105
+analytic (controller),bits=8,666,0.157,0.409,-0.029,0.184
+learned (this study),ALL,4777,0.018,0.146,-0.0,0.087
+learned (this study),router,2288,0.008,0.049,-0.004,0.026
+learned (this study),extractor,988,0.046,0.139,0.0,0.105
+learned (this study),summarizer,984,0.065,0.165,0.005,0.087
+learned (this study),reasoner,517,0.05,0.218,0.003,0.1
+learned (this study),bits=16,4111,0.019,0.142,0.001,0.086
+learned (this study),bits=8,666,0.018,0.161,-0.011,0.095

@@ -1,0 +1,25 @@
+model,fa,kv,ub,started,prompt_tokens_sent,returncode,killed_by_watchdog,refused,error_tail,wired_base_gib,d_wired_idle_gib,d_wired_req_peak_gib,d_wired_after_req_gib,d_wired_after_exit_gib,ttft_s,decode_ms,prompt_n,model_CPU_mib,model_MTL0_mib,kv_MTL0_mib,compute_MTL0_mib,compute_CPU_mib
+router,off,f16,512,True,8192.0,0,False,False,,2.3361663818359375,1.646270751953125,2.094085693359375,1.8542633056640625,0.211669921875,3.8626035,15.91746875,8192.0,157.65,604.15,924.0,302.51,28.51
+router,on,q8_0,512,True,8192.0,0,False,False,,2.4428482055664062,1.1441726684570312,1.3305435180664062,1.0178604125976562,-0.0943374633789062,2.6509989999999997,10.462328125,8192.0,157.65,604.15,490.88,65.79,16.35
+router,on,f16,2048,True,8192.0,0,False,False,,2.3553466796875,1.555938720703125,1.546234130859375,1.4355697631835938,-0.22711181640625,2.4449094999999996,13.48321875,8192.0,157.65,604.15,924.0,164.46,65.07
+router,on,f16,512,True,8192.0,0,False,False,,2.1221466064453125,1.5635223388671875,1.6040496826171875,1.627593994140625,-0.011566162109375,2.414238,13.564109375,8192.0,157.65,604.15,924.0,73.46,16.27
+router,off,f16,2048,True,8192.0,0,False,False,,2.1103057861328125,2.677093505859375,2.720245361328125,2.6748504638671875,-0.0035400390625,4.77699,15.64640625,8192.0,157.65,604.15,924.0,1210.04,114.05
+router,on,q8_0,2048,True,8192.0,0,False,False,,2.1064910888671875,1.2076263427734375,1.248504638671875,1.20660400390625,-0.0010986328125,2.5589405000000003,10.359109375,8192.0,157.65,604.15,490.88,138.79,65.15
+router,off,q8_0,512,False,,1,False,True,"0.00.274.616 E llama_init_from_model: quantized V cache requires flash_attn to be enabled
+0.00.274.617 E cmn  common_init_: failed to create context with model '/Users/USER/Desktop/quantum hypothesis/models/gguf/Qwen3-0.6B-Q8_0.gguf'
+0.00.274.617 E cmn  common_init_: failed to create context with model '/Users/USER/Desktop/quantum hypothesis/models/gguf/Qwen3-0.6B-Q8_0.gguf'
+0.00.274.618 E srv    load_model: failed to create_context with model '/Users/USER/Desktop/quantum hypothesis/models/gguf/Qwen3-0.6B-Q8_0.gguf'
+0.00.274.619 I srv    operator(): operator(): cleaning up before exit...
+0.00.274.775 E srv  llama_server: exiting due to model loading error",2.1033782958984375,,,,0.000244140625,,,,157.65,604.15,,,
+extractor,off,f16,512,True,8192.0,0,False,False,,2.1092376708984375,1.556182861328125,1.6064453125,1.567413330078125,0.008514404296875,4.9223015,15.3756875,8192.0,205.49,762.81,264.0,562.51,34.51
+extractor,on,q8_0,512,True,8192.0,0,False,False,,2.117889404296875,0.95501708984375,0.9940643310546875,0.952972412109375,-0.0019073486328125,2.7741105,10.0099375,8192.0,205.49,762.81,140.25,72.29,24.3
+extractor,on,f16,2048,True,8192.0,0,False,False,,2.1160125732421875,1.2880401611328125,1.53497314453125,1.4100189208984375,0.22991943359375,2.7856215000000004,9.733765625,8192.0,205.49,762.81,264.0,289.05,97.07
+extractor,on,f16,512,True,8192.0,0,False,False,,2.3671112060546875,1.0290298461914062,1.172760009765625,0.8497314453125,-0.226043701171875,2.6927529999999997,9.37675,8192.0,205.49,762.81,264.0,72.26,24.27
+extractor,off,f16,2048,True,8192.0,0,False,False,,2.14862060546875,3.194061279296875,3.233062744140625,3.1907196044921875,-0.0110321044921875,5.48773,15.067968749999999,8192.0,205.49,762.81,264.0,2250.04,138.05
+extractor,on,q8_0,2048,True,8192.0,0,False,False,,2.1375885009765625,1.16363525390625,1.2030029296875,1.164398193359375,-0.0133209228515625,2.8234035000000004,9.21546875,8192.0,205.49,762.81,140.25,289.09,97.1
+extractor,off,q8_0,512,False,,1,False,True,"0.00.318.227 E llama_init_from_model: quantized V cache requires flash_attn to be enabled
+0.00.318.227 E cmn  common_init_: failed to create context with model '/Users/USER/Desktop/quantum hypothesis/models/gguf/Llama-3.2-1B-Instruct-Q4_K_M.gguf'
+0.00.318.228 E cmn  common_init_: failed to create context with model '/Users/USER/Desktop/quantum hypothesis/models/gguf/Llama-3.2-1B-Instruct-Q4_K_M.gguf'
+0.00.318.229 E srv    load_model: failed to create_context with model '/Users/USER/Desktop/quantum hypothesis/models/gguf/Llama-3.2-1B-Instruct-Q4_K_M.gguf'
+0.00.318.229 I srv    operator(): operator(): cleaning up before exit...
+0.00.318.389 E srv  llama_server: exiting due to model loading error",2.1220703125,,,,-0.00372314453125,,,,205.49,762.81,,,

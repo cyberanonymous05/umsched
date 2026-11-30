@@ -1,0 +1,209 @@
+{
+ "n_rows": 1524,
+ "errors": [],
+ "stop": null,
+ "complete": true,
+ "build": {
+  "macos": "27.2.1",
+  "build": "26B131"
+ },
+ "ncpu": 10,
+ "phases": {
+  "A": {
+   "secs": 306.3,
+   "ended_by": null,
+   "n": 148
+  },
+  "B": {
+   "secs": 2701.7,
+   "ended_by": "time",
+   "n": 1232
+  },
+  "C": {
+   "secs": 301.9,
+   "ended_by": null,
+   "n": 144
+  }
+ },
+ "max_level_all": 0,
+ "max_level_B": 0,
+ "level_counts_all": {
+  "0": 3108
+ },
+ "ns_counts_all": {
+  "0": 3108
+ },
+ "power_sources": [
+  "AC Power"
+ ],
+ "lpm": [
+  0
+ ],
+ "battery_pct_range": [
+  80,
+  99
+ ],
+ "longest_level_ge1_secs_B": 0,
+ "first_level_ge1_after_B_start_s": null,
+ "TP1": {
+  "held": false
+ },
+ "per_model": {
+  "router": {
+   "nA": 37,
+   "nB0": 308,
+   "nB1": 0,
+   "nClast": 14,
+   "decA": 187.00734545651898,
+   "decB0": 176.57081077050316,
+   "decB1": null,
+   "decClast": 187.22743659736682,
+   "ttftA": 0.2031165830558166,
+   "ttftB0": 0.2399107919773087,
+   "ttftB1": null,
+   "ttftClast": 0.21468929201364517,
+   "gpuwA": 10.947564216816053,
+   "gpuwB0": 10.15747249856643,
+   "gpuwB1": null,
+   "pmeanA": 10.800838368197796,
+   "pmeanB0": 10.58594270515195,
+   "pmeanB1": null,
+   "ppmA": 100.0,
+   "ppmB0": 100.0,
+   "ppmB1": null,
+   "bwA": 88.20261605539882,
+   "bwB0": 82.41925715542129,
+   "bwB1": null,
+   "B1_vs_B0_pct": null,
+   "B0_vs_A_pct": -5.58081537414391,
+   "Clast_vs_A_pct": 0.11769117427475884,
+   "ttft_B1_vs_B0_pct": null,
+   "ttft_B0_vs_A_pct": 18.114822713112023
+  },
+  "extractor": {
+   "nA": 37,
+   "nB0": 308,
+   "nB1": 0,
+   "nClast": 14,
+   "decA": 126.91711246220625,
+   "decB0": 125.4454641527947,
+   "decB1": null,
+   "decClast": 127.05023784291348,
+   "ttftA": 0.3150082079228014,
+   "ttftB0": 0.35352543753106147,
+   "ttftB1": null,
+   "ttftClast": 0.3275130415568128,
+   "gpuwA": 11.817429818503394,
+   "gpuwB0": 10.846353753687369,
+   "gpuwB1": null,
+   "pmeanA": 10.571501322814491,
+   "pmeanB0": 10.17706461112489,
+   "pmeanB1": null,
+   "ppmA": 100.0,
+   "ppmB0": 100.0,
+   "ppmB1": null,
+   "bwA": 85.39113945871401,
+   "bwB0": 82.02705428234248,
+   "bwB1": null,
+   "B1_vs_B0_pct": null,
+   "B0_vs_A_pct": -1.1595349759078277,
+   "Clast_vs_A_pct": 0.10489159272897286,
+   "ttft_B1_vs_B0_pct": null,
+   "ttft_B0_vs_A_pct": 12.227373331713132
+  },
+  "summarizer": {
+   "nA": 37,
+   "nB0": 308,
+   "nB1": 0,
+   "nClast": 14,
+   "decA": 94.3985398961991,
+   "decB0": 90.7038480559473,
+   "decB1": null,
+   "decClast": 94.56280626111888,
+   "ttftA": 0.4902467089705169,
+   "ttftB0": 0.5367098954739049,
+   "ttftB1": null,
+   "ttftClast": 0.5078898334759288,
+   "gpuwA": 11.802195247521322,
+   "gpuwB0": 10.83634837063016,
+   "gpuwB1": null,
+   "pmeanA": 10.099558488368247,
+   "pmeanB0": 9.814960078950463,
+   "pmeanB1": null,
+   "ppmA": 100.0,
+   "ppmB0": 100.0,
+   "ppmB1": null,
+   "bwA": 88.23667614690244,
+   "bwB0": 84.8157564590293,
+   "bwB1": null,
+   "B1_vs_B0_pct": null,
+   "B0_vs_A_pct": -3.9139290123708315,
+   "Clast_vs_A_pct": 0.17401367129239453,
+   "ttft_B1_vs_B0_pct": null,
+   "ttft_B0_vs_A_pct": 9.477511149632667
+  },
+  "reasoner": {
+   "nA": 37,
+   "nB0": 308,
+   "nB1": 0,
+   "nClast": 14,
+   "decA": 43.8313973544993,
+   "decB0": 43.06852748515165,
+   "decB1": null,
+   "decClast": 43.80635460823905,
+   "ttftA": 1.2375099160708487,
+   "ttftB0": 1.346933041990269,
+   "ttftB1": null,
+   "ttftClast": 1.2967327710357495,
+   "gpuwA": 13.132525466499677,
+   "gpuwB0": 11.888021706536872,
+   "gpuwB1": null,
+   "pmeanA": 10.404818069222893,
+   "pmeanB0": 9.962077615334891,
+   "pmeanB1": null,
+   "ppmA": 100.0,
+   "ppmB0": 100.0,
+   "ppmB1": null,
+   "bwA": 85.86278402823737,
+   "bwB0": 83.5326941996409,
+   "bwB1": null,
+   "B1_vs_B0_pct": null,
+   "B0_vs_A_pct": -1.740464405407205,
+   "Clast_vs_A_pct": -0.05713426395630439,
+   "ttft_B1_vs_B0_pct": null,
+   "ttft_B0_vs_A_pct": 8.842201949124085
+  }
+ },
+ "TP2": {
+  "tested": false,
+  "reason": "longest level>=1 run in B 0 s < 120 s"
+ },
+ "TP3": {
+  "held": true,
+  "errors": 0,
+  "active_start": 3.9708318784832954,
+  "active_end": 3.9708318784832954,
+  "active_diff_pct": 0.0
+ },
+ "TP4": {
+  "held": true,
+  "level_at_stop": 0,
+  "back_to_0_after_s": 0.7990949153900146,
+  "per_model": {
+   "router": 0.11769117427475884,
+   "extractor": 0.10489159272897286,
+   "summarizer": 0.17401367129239453,
+   "reasoner": -0.05713426395630439
+  },
+  "tested": true
+ },
+ "TP5": {
+  "held": true,
+  "per_model": {
+   "router": -5.58081537414391,
+   "extractor": -1.1595349759078277,
+   "summarizer": -3.9139290123708315,
+   "reasoner": -1.740464405407205
+  }
+ }
+}

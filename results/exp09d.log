@@ -1,0 +1,8 @@
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 3338.53it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (288937 > 131072). Running this sequence through the model will result in indexing errors
+extractor w= 0 window_onetoken=1.226
+extractor w= 4 window_onetoken=2.259
+extractor w= 8 window_onetoken=2.601
+extractor w=12 window_onetoken=1.917
+extractor w=16 window_onetoken=2.807
+OUT /Users/USER/Desktop/quantum hypothesis/results/exp09d_window_onetoken.csv

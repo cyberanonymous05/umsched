@@ -1,0 +1,123 @@
+model,bits,trial,depth,key,answer,correct
+Qwen2.5-1.5B-Instruct,16,0,0.8177710407756604,95041,95041. This,1
+Qwen2.5-1.5B-Instruct,8,0,0.8177710407756604,95041,95041. This,1
+Qwen2.5-1.5B-Instruct,4,0,0.8177710407756604,95041,_b to a to of of are r,0
+Qwen2.5-1.5B-Instruct,16,1,0.2801657519924735,62046,62046. This,1
+Qwen2.5-1.5B-Instruct,8,1,0.2801657519924735,62046,62046. This,1
+Qwen2.5-1.5B-Instruct,4,1,0.2801657519924735,62046,British British British British British British British British,0
+Qwen2.5-1.5B-Instruct,16,2,0.7988427563170095,14997,14997. This,1
+Qwen2.5-1.5B-Instruct,8,2,0.7988427563170095,14997,14997. This,1
+Qwen2.5-1.5B-Instruct,4,2,0.7988427563170095,14997,organisation organisation organisation organisation organisation organisation organisation organisation,0
+Qwen2.5-1.5B-Instruct,16,3,0.756982734706213,92136,92136. This,1
+Qwen2.5-1.5B-Instruct,8,3,0.756982734706213,92136,92136. This,1
+Qwen2.5-1.5B-Instruct,4,3,0.756982734706213,92136,British British of of of of of of,0
+Qwen2.5-1.5B-Instruct,16,4,0.47434796227497666,21829,21829. This,1
+Qwen2.5-1.5B-Instruct,8,4,0.47434796227497666,21829,21829. This,1
+Qwen2.5-1.5B-Instruct,4,4,0.47434796227497666,21829,theer British region ( of) british,0
+Qwen2.5-1.5B-Instruct,16,5,0.32274048968061864,83481,83481. This,1
+Qwen2.5-1.5B-Instruct,8,5,0.32274048968061864,83481,83481. This,1
+Qwen2.5-1.5B-Instruct,4,5,0.32274048968061864,83481,network organisation organisation organisation organisation organisation internet network,0
+Qwen2.5-1.5B-Instruct,16,6,0.4560610447061173,74752,74752. This,1
+Qwen2.5-1.5B-Instruct,8,6,0.4560610447061173,74752,74752. This,1
+Qwen2.5-1.5B-Instruct,4,6,0.4560610447061173,74752,departments vegetables vegetables vegetables vegetables vegetables departments departments,0
+Qwen2.5-1.5B-Instruct,16,7,0.542797881659594,53033,53033. This,1
+Qwen2.5-1.5B-Instruct,8,7,0.542797881659594,53033,53033. This,1
+Qwen2.5-1.5B-Instruct,4,7,0.542797881659594,53033,r r r r r = r,0
+Qwen2.5-1.5B-Instruct,16,8,0.7341295353710025,55850,55850. This,1
+Qwen2.5-1.5B-Instruct,8,8,0.7341295353710025,55850,55850. It,1
+Qwen2.5-1.5B-Instruct,4,8,0.7341295353710025,55850,noble non game noble noble to to to,0
+Qwen2.5-1.5B-Instruct,16,9,0.8911681181455079,73024,73024. This,1
+Qwen2.5-1.5B-Instruct,8,9,0.8911681181455079,73024,73024. This,1
+Qwen2.5-1.5B-Instruct,4,9,0.8911681181455079,73024,a a on to to medical a to,0
+Qwen2.5-1.5B-Instruct,16,10,0.22816962708627564,51960,51960. This,1
+Qwen2.5-1.5B-Instruct,8,10,0.22816962708627564,51960,51960. This,1
+Qwen2.5-1.5B-Instruct,4,10,0.22816962708627564,51960,agation aatic aagation aagation a,0
+Qwen2.5-1.5B-Instruct,16,11,0.1351536063691067,87170,87170. This,1
+Qwen2.5-1.5B-Instruct,8,11,0.1351536063691067,87170,87170. This,1
+Qwen2.5-1.5B-Instruct,4,11,0.1351536063691067,87170,the of the the of to to of,0
+Qwen2.5-1.5B-Instruct,16,12,0.5119110562170962,50028,50028. This,1
+Qwen2.5-1.5B-Instruct,8,12,0.5119110562170962,50028,50028. This,1
+Qwen2.5-1.5B-Instruct,4,12,0.5119110562170962,50028,but but but but but but but but,0
+Qwen2.5-1.5B-Instruct,16,13,0.8337342185542819,97323,97323. This,1
+Qwen2.5-1.5B-Instruct,8,13,0.8337342185542819,97323,97323. This,1
+Qwen2.5-1.5B-Instruct,4,13,0.8337342185542819,97323,"water water water water.. "".",0
+Qwen2.5-1.5B-Instruct,16,14,0.5112941172796112,84111,84111. This,1
+Qwen2.5-1.5B-Instruct,8,14,0.5112941172796112,84111,84111. This,1
+Qwen2.5-1.5B-Instruct,4,14,0.5112941172796112,84111,Canada United United of United of United a,0
+Qwen2.5-1.5B-Instruct,16,15,0.2980119376218647,33964,33964. This,1
+Qwen2.5-1.5B-Instruct,8,15,0.2980119376218647,33964,33964. This,1
+Qwen2.5-1.5B-Instruct,4,15,0.2980119376218647,33964,by by by by by by by by,0
+Qwen2.5-1.5B-Instruct,16,16,0.2539217151882485,99392,99392. This,1
+Qwen2.5-1.5B-Instruct,8,16,0.2539217151882485,99392,99392. This,1
+Qwen2.5-1.5B-Instruct,4,16,0.2539217151882485,99392,organised. British British British British organised organised,0
+Qwen2.5-1.5B-Instruct,16,17,0.26048537918959613,97211,97211. This,1
+Qwen2.5-1.5B-Instruct,8,17,0.26048537918959613,97211,97211. This,1
+Qwen2.5-1.5B-Instruct,4,17,0.26048537918959613,97211,day day day the of new new new,0
+Qwen2.5-1.5B-Instruct,16,18,0.10298739364166076,74887,74887. This,1
+Qwen2.5-1.5B-Instruct,8,18,0.10298739364166076,74887,74887. This,1
+Qwen2.5-1.5B-Instruct,4,18,0.10298739364166076,74887,aw aw aw aw aw aw aw har,0
+Qwen2.5-1.5B-Instruct,16,19,0.2235688648491519,65578,65578. This,1
+Qwen2.5-1.5B-Instruct,8,19,0.2235688648491519,65578,65578. This,1
+Qwen2.5-1.5B-Instruct,4,19,0.2235688648491519,65578,engineer..  but.,0
+Qwen2.5-1.5B-Instruct,16,20,0.8042657231846629,58042,58042. This,1
+Qwen2.5-1.5B-Instruct,8,20,0.8042657231846629,58042,58042. This,1
+Qwen2.5-1.5B-Instruct,4,20,0.8042657231846629,58042,awawaw aw awawawaw,0
+Qwen2.5-1.5B-Instruct,16,21,0.7777201970926955,26760,26760. This,1
+Qwen2.5-1.5B-Instruct,8,21,0.7777201970926955,26760,26760. It,1
+Qwen2.5-1.5B-Instruct,4,21,0.7777201970926955,26760,r r r r r r r r,0
+Qwen2.5-1.5B-Instruct,16,22,0.6934167578894856,73713,73713. This,1
+Qwen2.5-1.5B-Instruct,8,22,0.6934167578894856,73713,73713. This,1
+Qwen2.5-1.5B-Instruct,4,22,0.6934167578894856,73713,"United Albanias "" United Canada United Albania",0
+Qwen2.5-1.5B-Instruct,16,23,0.532915057101191,52616,52616. This,1
+Qwen2.5-1.5B-Instruct,8,23,0.532915057101191,52616,52616. This,1
+Qwen2.5-1.5B-Instruct,4,23,0.532915057101191,52616,music music and music music and music report,0
+Qwen2.5-1.5B-Instruct,16,24,0.7970715013543045,75410,75410. This,1
+Qwen2.5-1.5B-Instruct,8,24,0.7970715013543045,75410,75410. This,1
+Qwen2.5-1.5B-Instruct,4,24,0.7970715013543045,75410,games games games games games games games r,0
+Qwen2.5-1.5B-Instruct,16,25,0.5785472537657704,71741,71741. This,1
+Qwen2.5-1.5B-Instruct,8,25,0.5785472537657704,71741,71741. This,1
+Qwen2.5-1.5B-Instruct,4,25,0.5785472537657704,71741,newspaperer newspaperer newspaper newspaper newspaper newspaper,0
+Qwen2.5-1.5B-Instruct,16,26,0.41010544088858303,19740,19740. This,1
+Qwen2.5-1.5B-Instruct,8,26,0.41010544088858303,19740,19740. This,1
+Qwen2.5-1.5B-Instruct,4,26,0.41010544088858303,19740,video,0
+Qwen2.5-1.5B-Instruct,16,27,0.2201597832563615,63849,63849. This,1
+Qwen2.5-1.5B-Instruct,8,27,0.2201597832563615,63849,63849. This,1
+Qwen2.5-1.5B-Instruct,4,27,0.2201597832563615,63849,new a new otherwise  a new new,0
+Qwen2.5-1.5B-Instruct,16,28,0.40355693724025,44342,44342. This,1
+Qwen2.5-1.5B-Instruct,8,28,0.40355693724025,44342,44342. This,1
+Qwen2.5-1.5B-Instruct,4,28,0.40355693724025,44342,British British British British British of British of,0
+Qwen2.5-1.5B-Instruct,16,29,0.5719933544084882,61784,61784. This,1
+Qwen2.5-1.5B-Instruct,8,29,0.5719933544084882,61784,61784. This,1
+Qwen2.5-1.5B-Instruct,4,29,0.5719933544084882,61784,game game game game game game game game,0
+Qwen2.5-1.5B-Instruct,16,30,0.6103972646306658,49553,49553. This,1
+Qwen2.5-1.5B-Instruct,8,30,0.6103972646306658,49553,49553. This,1
+Qwen2.5-1.5B-Instruct,4,30,0.6103972646306658,49553,to to to to to to to to,0
+Qwen2.5-1.5B-Instruct,16,31,0.22063041533469496,59243,59243. This,1
+Qwen2.5-1.5B-Instruct,8,31,0.22063041533469496,59243,59243. This,1
+Qwen2.5-1.5B-Instruct,4,31,0.22063041533469496,59243,of of by by by by by of,0
+Qwen2.5-1.5B-Instruct,16,32,0.2916511694636187,60547,60547. This,1
+Qwen2.5-1.5B-Instruct,8,32,0.2916511694636187,60547,60547. This,1
+Qwen2.5-1.5B-Instruct,4,32,0.2916511694636187,60547,"un
+   of
+ organization",0
+Qwen2.5-1.5B-Instruct,16,33,0.17736327514539652,14703,14703. This,1
+Qwen2.5-1.5B-Instruct,8,33,0.17736327514539652,14703,14703. This,1
+Qwen2.5-1.5B-Instruct,4,33,0.17736327514539652,14703,north north a a an an a north,0
+Qwen2.5-1.5B-Instruct,16,34,0.27200322988470405,46549,46549. This,1
+Qwen2.5-1.5B-Instruct,8,34,0.27200322988470405,46549,46549. This,1
+Qwen2.5-1.5B-Instruct,4,34,0.27200322988470405,46549,game.......,0
+Qwen2.5-1.5B-Instruct,16,35,0.3403360651832562,10683,10683. This,1
+Qwen2.5-1.5B-Instruct,8,35,0.3403360651832562,10683,10683. This,1
+Qwen2.5-1.5B-Instruct,4,35,0.3403360651832562,10683,ness of of of of re of of,0
+Qwen2.5-1.5B-Instruct,16,36,0.629771790670763,54735,54735. This,1
+Qwen2.5-1.5B-Instruct,8,36,0.629771790670763,54735,54735. This,1
+Qwen2.5-1.5B-Instruct,4,36,0.629771790670763,54735,Empire Emperor Emperor Emperor Emperor Emperor Emperor Emperor,0
+Qwen2.5-1.5B-Instruct,16,37,0.7760594566996424,57973,57973. This,1
+Qwen2.5-1.5B-Instruct,8,37,0.7760594566996424,57973,57973. This,1
+Qwen2.5-1.5B-Instruct,4,37,0.7760594566996424,57973,of of of of of of of of,0
+Qwen2.5-1.5B-Instruct,16,38,0.8231334305567415,53442,53442. This,1
+Qwen2.5-1.5B-Instruct,8,38,0.8231334305567415,53442,53442. This,1
+Qwen2.5-1.5B-Instruct,4,38,0.8231334305567415,53442,game game game game game game game game,0
+Qwen2.5-1.5B-Instruct,16,39,0.21636796300874153,96452,96452. This,1
+Qwen2.5-1.5B-Instruct,8,39,0.21636796300874153,96452,96452. This,1
+Qwen2.5-1.5B-Instruct,4,39,0.21636796300874153,96452,cache charity departments charity regions charity departments departments,0

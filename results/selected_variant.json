@@ -1,0 +1,17 @@
+{
+ "selected": "param_grid",
+ "params": {
+  "margin_gib": -0.2,
+  "k_max": 3,
+  "overdue": true,
+  "proactive": 0.8
+ },
+ "mean_slo": 0.9013474863629661,
+ "worst_slo": 0.7543859649122807,
+ "tuning_seeds": [
+  1,
+  2,
+  3
+ ],
+ "regime": "simulation (crash modelled)"
+}

@@ -1,0 +1,2 @@
+5adf02d3a298199a6313a5e1372ba52f0964508eaeed1ff1146edc3e02050b45  second_device_bundle_2026-11-27.zip
+b99e57376dfbc6410dc3a8192e7274ab8d9a92fd7bd170fa89d18c6885381869  second_device_bundle_2026-11-28_with_pressure.zip

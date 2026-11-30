@@ -1,0 +1,68 @@
+{
+ "per_policy": [
+  {
+   "pol": "edf_cap2",
+   "n": 15,
+   "hw": 0.735,
+   "sim": 0.829,
+   "mean_diff": 0.094
+  },
+  {
+   "pol": "load_on_demand",
+   "n": 10,
+   "hw": 0.762,
+   "sim": 0.867,
+   "mean_diff": 0.106
+  },
+  {
+   "pol": "pressure_aware",
+   "n": 10,
+   "hw": 1.249,
+   "sim": 1.388,
+   "mean_diff": 0.139
+  },
+  {
+   "pol": "pressure_aware_tuned",
+   "n": 15,
+   "hw": 1.195,
+   "sim": 1.304,
+   "mean_diff": 0.109
+  },
+  {
+   "pol": "static_partition",
+   "n": 10,
+   "hw": 1.396,
+   "sim": 1.561,
+   "mean_diff": 0.165
+  },
+  {
+   "pol": "unmanaged",
+   "n": 10,
+   "hw": 1.463,
+   "sim": 1.557,
+   "mean_diff": 0.095
+  },
+  {
+   "pol": "window4096",
+   "n": 10,
+   "hw": 1.411,
+   "sim": 1.558,
+   "mean_diff": 0.147
+  }
+ ],
+ "X1": {
+  "frac_sim_below": 0.13333333333333333,
+  "n": 15,
+  "passes": false
+ },
+ "X2": {
+  "mean_diff": 0.09457558974663023,
+  "passes": true
+ },
+ "X3": {
+  "spearman": 0.15766714082503555,
+  "p": 0.17670484451918192,
+  "n": 75,
+  "passes": false
+ }
+}

@@ -1,0 +1,11 @@
+[b4_l1_s11_pa_corrected] sent=54 done=54 err/shed=0 abort=False 
+[b4_l1_s12_pa_corrected] sent=57 done=57 err/shed=1 abort=False 
+[b4_l1_s13_pa_corrected] sent=31 done=31 err/shed=0 abort=False 
+[b4_l1_s14_pa_corrected] sent=41 done=41 err/shed=0 abort=False 
+[b4_l1_s15_pa_corrected] sent=58 done=58 err/shed=0 abort=False 
+[b4_l1.5_s11_pa_corrected] sent=82 done=82 err/shed=0 abort=False 
+[b4_l1.5_s12_pa_corrected] sent=78 done=78 err/shed=8 abort=False 
+[b4_l1.5_s13_pa_corrected] sent=56 done=56 err/shed=0 abort=False 
+[b4_l1.5_s14_pa_corrected] sent=55 done=55 err/shed=0 abort=False 
+[b4_l1.5_s15_pa_corrected] sent=89 done=89 err/shed=0 abort=False 
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp03_heldout_hw_pacorr

@@ -1,0 +1,50 @@
+phase4 start Mon Oct  5 15:55:09 IST 2026
+[b4_l1_s21_unmanaged] sent=60 done=60 err/shed=0 abort=False 
+[b4_l1_s21_pressure_aware_tuned] sent=60 done=60 err/shed=0 abort=False 
+[b4_l1_s21_pa_wired] sent=60 done=60 err/shed=0 abort=False 
+[b4_l1_s21_pa_wired_14] sent=60 done=60 err/shed=0 abort=False 
+[b4_l1_s21_lod_3.6] sent=60 done=60 err/shed=0 abort=False 
+[b4_l1_s21_lod_3.2] sent=60 done=60 err/shed=0 abort=False 
+[b4_l1_s21_lod_2.8] sent=60 done=60 err/shed=0 abort=False 
+[b4_l1_s21_lod_2.4] sent=60 done=60 err/shed=0 abort=False 
+[b4_l1_s22_unmanaged] sent=59 done=59 err/shed=0 abort=False 
+[b4_l1_s22_pressure_aware_tuned] sent=59 done=59 err/shed=2 abort=False 
+[b4_l1_s22_pa_wired] sent=59 done=59 err/shed=2 abort=False 
+[b4_l1_s22_pa_wired_14] sent=59 done=59 err/shed=2 abort=False 
+[b4_l1_s22_lod_3.6] sent=59 done=59 err/shed=0 abort=False 
+[b4_l1_s22_lod_3.2] sent=59 done=59 err/shed=0 abort=False 
+[b4_l1_s22_lod_2.8] sent=59 done=59 err/shed=0 abort=False 
+[b4_l1_s22_lod_2.4] sent=59 done=59 err/shed=0 abort=False 
+[b4_l1_s23_unmanaged] sent=45 done=45 err/shed=0 abort=False 
+[b4_l1_s23_pressure_aware_tuned] sent=45 done=45 err/shed=0 abort=False 
+[b4_l1_s23_pa_wired] sent=45 done=3 err/shed=0 abort=True swap 5.0 GiB > cap
+[b4_l1_s23_pa_wired_14] sent=45 done=45 err/shed=0 abort=False 
+[b4_l1_s23_lod_3.6] sent=45 done=45 err/shed=0 abort=False 
+[b4_l1_s23_lod_3.2] sent=45 done=45 err/shed=0 abort=False 
+[b4_l1_s23_lod_2.8] sent=45 done=45 err/shed=0 abort=False 
+[b4_l1_s23_lod_2.4] sent=45 done=45 err/shed=0 abort=False 
+[b4_l1_s24_unmanaged] sent=69 done=69 err/shed=0 abort=False 
+[b4_l1_s24_pressure_aware_tuned] sent=69 done=69 err/shed=0 abort=False 
+[b4_l1_s24_pa_wired] sent=69 done=69 err/shed=0 abort=False 
+[b4_l1_s24_pa_wired_14] sent=69 done=69 err/shed=0 abort=False 
+[b4_l1_s24_lod_3.6] sent=69 done=69 err/shed=0 abort=False 
+[b4_l1_s24_lod_3.2] sent=69 done=69 err/shed=0 abort=False 
+[b4_l1_s24_lod_2.8] sent=69 done=69 err/shed=0 abort=False 
+[b4_l1_s24_lod_2.4] sent=69 done=69 err/shed=0 abort=False 
+[b4_l1_s25_unmanaged] sent=53 done=53 err/shed=0 abort=False 
+[b4_l1_s25_pressure_aware_tuned] sent=53 done=53 err/shed=0 abort=False 
+[b4_l1_s25_pa_wired] sent=53 done=53 err/shed=0 abort=False 
+[b4_l1_s25_pa_wired_14] sent=53 done=53 err/shed=0 abort=False 
+[b4_l1_s25_lod_3.6] sent=53 done=53 err/shed=0 abort=False 
+[b4_l1_s25_lod_3.2] sent=53 done=53 err/shed=0 abort=False 
+[b4_l1_s25_lod_2.8] sent=53 done=53 err/shed=0 abort=False 
+[b4_l1_s25_lod_2.4] sent=53 done=53 err/shed=0 abort=False 
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp03_explore_b4
+[b5_l1_s21_pa_wired] sent=60 done=60 err/shed=0 abort=False 
+[b5_l1_s21_pa_wired_14] sent=60 done=60 err/shed=0 abort=False 
+[b5_l1_s22_pa_wired] sent=59 done=59 err/shed=2 abort=False 
+[b5_l1_s22_pa_wired_14] sent=59 done=59 err/shed=2 abort=False 
+[b5_l1_s23_pa_wired] sent=45 done=45 err/shed=0 abort=False 
+[b5_l1_s23_pa_wired_14] sent=45 done=45 err/shed=0 abort=False 
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp03_explore_b5
+phase4 done Mon Oct  5 17:29:26 IST 2026

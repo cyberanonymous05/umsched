@@ -1,0 +1,58 @@
+{'readers': 1, 'true': 73.8585729255406, 'rd': 67.73058508480078, 'rdwr': 67.75492980605372, 'clipped': 0.0}
+{'readers': 2, 'true': 83.3049673864948, 'rd': 77.91949685534591, 'rdwr': 77.97208358693447, 'clipped': 0.0}
+{'readers': 3, 'true': 82.65869892185036, 'rd': 78.23990267639903, 'rdwr': 78.25855636658557, 'clipped': 0.0}
+{'readers': 4, 'true': 82.1076924723405, 'rd': 78.57972660528131, 'rdwr': 78.5959518111386, 'clipped': 0.0}
+{'readers': 6, 'true': 128.8775931290645, 'rd': 122.22191580825695, 'rdwr': 122.28420796496066, 'clipped': 0.17698110146808338}
+{'readers': 8, 'true': 136.13897606813111, 'rd': 125.78849195085357, 'rdwr': 125.79303353473095, 'clipped': 0.9923766270629739}
+isolated 0 router
+isolated 0 extractor
+isolated 0 summarizer
+isolated 0 reasoner
+concurrent 0
+isolated 1 extractor
+isolated 1 summarizer
+isolated 1 reasoner
+isolated 1 router
+concurrent 1
+isolated 2 summarizer
+isolated 2 reasoner
+isolated 2 router
+isolated 2 extractor
+concurrent 2
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (288937 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+[b0_l1_s11_unmanaged] sent=54 done=54 err/shed=0 abort=False 
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp28_trace_normal
+trace 11 rc 0
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (288937 > 131072). Running this sequence through the model will result in indexing errors
+[b0_l1_s12_unmanaged] sent=57 done=57 err/shed=0 abort=False 
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp28_trace_normal
+trace 12 rc 0
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (288937 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+[b0_l1_s13_unmanaged] sent=31 done=31 err/shed=0 abort=False 
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp28_trace_normal
+trace 13 rc 0
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (288937 > 131072). Running this sequence through the model will result in indexing errors
+[b0_l1_s14_unmanaged] sent=41 done=41 err/shed=0 abort=False 
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp28_trace_normal
+trace 14 rc 0
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (288937 > 131072). Running this sequence through the model will result in indexing errors
+[b0_l1_s15_unmanaged] sent=58 done=58 err/shed=0 abort=False 
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp28_trace_normal
+trace 15 rc 0
+OUT done
+guard ok, peak wired 10.41 GiB, exit 0

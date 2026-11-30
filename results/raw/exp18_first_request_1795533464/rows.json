@@ -1,0 +1,485 @@
+[
+ {
+  "model": "router",
+  "ttft_s": 0.20963333299732767,
+  "error": "",
+  "rep": 0,
+  "phase": "B_warm"
+ },
+ {
+  "model": "extractor",
+  "ttft_s": 0.31836945899704006,
+  "error": "",
+  "rep": 0,
+  "phase": "B_warm"
+ },
+ {
+  "model": "summarizer",
+  "ttft_s": 0.5094094589876477,
+  "error": "",
+  "rep": 0,
+  "phase": "B_warm"
+ },
+ {
+  "model": "reasoner",
+  "ttft_s": 1.2880907920043683,
+  "error": "",
+  "rep": 0,
+  "phase": "B_warm"
+ },
+ {
+  "model": "router",
+  "ttft_s": 0.22232579201227054,
+  "error": "",
+  "rep": 0,
+  "phase": "B2_warm"
+ },
+ {
+  "model": "extractor",
+  "ttft_s": 0.33146487500926014,
+  "error": "",
+  "rep": 0,
+  "phase": "B2_warm"
+ },
+ {
+  "model": "summarizer",
+  "ttft_s": 0.5258862089976901,
+  "error": "",
+  "rep": 0,
+  "phase": "B2_warm"
+ },
+ {
+  "model": "reasoner",
+  "ttft_s": 1.291965500000515,
+  "error": "",
+  "rep": 0,
+  "phase": "B2_warm"
+ },
+ {
+  "model": "router",
+  "ttft_s": 0.25787400000263005,
+  "error": "",
+  "rep": 0,
+  "phase": "I_after_idle"
+ },
+ {
+  "model": "extractor",
+  "ttft_s": 0.3302355420019012,
+  "error": "",
+  "rep": 0,
+  "phase": "I_after_idle"
+ },
+ {
+  "model": "summarizer",
+  "ttft_s": 0.5121582499996293,
+  "error": "",
+  "rep": 0,
+  "phase": "I_after_idle"
+ },
+ {
+  "model": "reasoner",
+  "ttft_s": 1.288491208004416,
+  "error": "",
+  "rep": 0,
+  "phase": "I_after_idle"
+ },
+ {
+  "model": "router",
+  "ttft_s": 2.812006542008021,
+  "error": "",
+  "rep": 0,
+  "phase": "P1_first_after_pressure"
+ },
+ {
+  "model": "extractor",
+  "ttft_s": 2.7377143330086255,
+  "error": "",
+  "rep": 0,
+  "phase": "P1_first_after_pressure"
+ },
+ {
+  "model": "summarizer",
+  "ttft_s": 5.173940792010399,
+  "error": "",
+  "rep": 0,
+  "phase": "P1_first_after_pressure"
+ },
+ {
+  "model": "reasoner",
+  "ttft_s": 5.013899375000619,
+  "error": "",
+  "rep": 0,
+  "phase": "P1_first_after_pressure"
+ },
+ {
+  "model": "router",
+  "ttft_s": 0.2851304999931017,
+  "error": "",
+  "rep": 0,
+  "phase": "P2_second"
+ },
+ {
+  "model": "extractor",
+  "ttft_s": 0.43976749999274034,
+  "error": "",
+  "rep": 0,
+  "phase": "P2_second"
+ },
+ {
+  "model": "summarizer",
+  "ttft_s": 0.7301364579907386,
+  "error": "",
+  "rep": 0,
+  "phase": "P2_second"
+ },
+ {
+  "model": "reasoner",
+  "ttft_s": 1.2910918329871492,
+  "error": "",
+  "rep": 0,
+  "phase": "P2_second"
+ },
+ {
+  "rep": 0,
+  "phase": "meta",
+  "rss_before": {
+   "router": 0.2689971923828125,
+   "extractor": 0.36541748046875,
+   "summarizer": 0.259063720703125,
+   "reasoner": 0.274139404296875
+  },
+  "rss_after_pressure": {
+   "router": 0.0737762451171875,
+   "extractor": 0.135284423828125,
+   "summarizer": 0.0643310546875,
+   "reasoner": 0.1023406982421875
+  },
+  "swap_before_gib": 1.89373779296875,
+  "swap_during_gib": 8.46978759765625,
+  "wired_max_gib": 8.704559326171875,
+  "aborted": false,
+  "reason": ""
+ },
+ {
+  "model": "router",
+  "ttft_s": 0.20343824999872595,
+  "error": "",
+  "rep": 1,
+  "phase": "B_warm"
+ },
+ {
+  "model": "extractor",
+  "ttft_s": 0.3179001249955036,
+  "error": "",
+  "rep": 1,
+  "phase": "B_warm"
+ },
+ {
+  "model": "summarizer",
+  "ttft_s": 0.4953668749949429,
+  "error": "",
+  "rep": 1,
+  "phase": "B_warm"
+ },
+ {
+  "model": "reasoner",
+  "ttft_s": 1.2740737079875544,
+  "error": "",
+  "rep": 1,
+  "phase": "B_warm"
+ },
+ {
+  "model": "router",
+  "ttft_s": 0.25076150000677444,
+  "error": "",
+  "rep": 1,
+  "phase": "B2_warm"
+ },
+ {
+  "model": "extractor",
+  "ttft_s": 0.34824349998962134,
+  "error": "",
+  "rep": 1,
+  "phase": "B2_warm"
+ },
+ {
+  "model": "summarizer",
+  "ttft_s": 0.5144183750089724,
+  "error": "",
+  "rep": 1,
+  "phase": "B2_warm"
+ },
+ {
+  "model": "reasoner",
+  "ttft_s": 1.269115041999612,
+  "error": "",
+  "rep": 1,
+  "phase": "B2_warm"
+ },
+ {
+  "model": "router",
+  "ttft_s": 0.26780383300501853,
+  "error": "",
+  "rep": 1,
+  "phase": "I_after_idle"
+ },
+ {
+  "model": "extractor",
+  "ttft_s": 0.325276917006704,
+  "error": "",
+  "rep": 1,
+  "phase": "I_after_idle"
+ },
+ {
+  "model": "summarizer",
+  "ttft_s": 0.5074555830069585,
+  "error": "",
+  "rep": 1,
+  "phase": "I_after_idle"
+ },
+ {
+  "model": "reasoner",
+  "ttft_s": 1.2718936250021216,
+  "error": "",
+  "rep": 1,
+  "phase": "I_after_idle"
+ },
+ {
+  "model": "router",
+  "ttft_s": 2.214063374995021,
+  "error": "",
+  "rep": 1,
+  "phase": "P1_first_after_pressure"
+ },
+ {
+  "model": "extractor",
+  "ttft_s": 2.8450343330041505,
+  "error": "",
+  "rep": 1,
+  "phase": "P1_first_after_pressure"
+ },
+ {
+  "model": "summarizer",
+  "ttft_s": 4.531014499996672,
+  "error": "",
+  "rep": 1,
+  "phase": "P1_first_after_pressure"
+ },
+ {
+  "model": "reasoner",
+  "ttft_s": 9.317119291008567,
+  "error": "",
+  "rep": 1,
+  "phase": "P1_first_after_pressure"
+ },
+ {
+  "model": "router",
+  "ttft_s": 0.291119166999124,
+  "error": "",
+  "rep": 1,
+  "phase": "P2_second"
+ },
+ {
+  "model": "extractor",
+  "ttft_s": 0.44029479200253263,
+  "error": "",
+  "rep": 1,
+  "phase": "P2_second"
+ },
+ {
+  "model": "summarizer",
+  "ttft_s": 0.6119008329987992,
+  "error": "",
+  "rep": 1,
+  "phase": "P2_second"
+ },
+ {
+  "model": "reasoner",
+  "ttft_s": 1.2974924580048537,
+  "error": "",
+  "rep": 1,
+  "phase": "P2_second"
+ },
+ {
+  "rep": 1,
+  "phase": "meta",
+  "rss_before": {
+   "router": 0.2270660400390625,
+   "extractor": 0.7162017822265625,
+   "summarizer": 1.0806121826171875,
+   "reasoner": 2.2161407470703125
+  },
+  "rss_after_pressure": {
+   "router": 0.083251953125,
+   "extractor": 0.1168975830078125,
+   "summarizer": 0.07177734375,
+   "reasoner": 0.10760498046875
+  },
+  "swap_before_gib": 2.61712646484375,
+  "swap_during_gib": 8.8739013671875,
+  "wired_max_gib": 8.6746826171875,
+  "aborted": false,
+  "reason": ""
+ },
+ {
+  "model": "router",
+  "ttft_s": 0.20346370799234137,
+  "error": "",
+  "rep": 2,
+  "phase": "B_warm"
+ },
+ {
+  "model": "extractor",
+  "ttft_s": 0.316931207999005,
+  "error": "",
+  "rep": 2,
+  "phase": "B_warm"
+ },
+ {
+  "model": "summarizer",
+  "ttft_s": 0.510596499996609,
+  "error": "",
+  "rep": 2,
+  "phase": "B_warm"
+ },
+ {
+  "model": "reasoner",
+  "ttft_s": 1.2808961249975255,
+  "error": "",
+  "rep": 2,
+  "phase": "B_warm"
+ },
+ {
+  "model": "router",
+  "ttft_s": 0.24133883400645573,
+  "error": "",
+  "rep": 2,
+  "phase": "B2_warm"
+ },
+ {
+  "model": "extractor",
+  "ttft_s": 0.3472569999867119,
+  "error": "",
+  "rep": 2,
+  "phase": "B2_warm"
+ },
+ {
+  "model": "summarizer",
+  "ttft_s": 0.5178855840058532,
+  "error": "",
+  "rep": 2,
+  "phase": "B2_warm"
+ },
+ {
+  "model": "reasoner",
+  "ttft_s": 1.276317541996832,
+  "error": "",
+  "rep": 2,
+  "phase": "B2_warm"
+ },
+ {
+  "model": "router",
+  "ttft_s": 0.2483187089965213,
+  "error": "",
+  "rep": 2,
+  "phase": "I_after_idle"
+ },
+ {
+  "model": "extractor",
+  "ttft_s": 0.33011975001136307,
+  "error": "",
+  "rep": 2,
+  "phase": "I_after_idle"
+ },
+ {
+  "model": "summarizer",
+  "ttft_s": 0.5074549580021994,
+  "error": "",
+  "rep": 2,
+  "phase": "I_after_idle"
+ },
+ {
+  "model": "reasoner",
+  "ttft_s": 1.2750826249975944,
+  "error": "",
+  "rep": 2,
+  "phase": "I_after_idle"
+ },
+ {
+  "model": "router",
+  "ttft_s": 2.556962874994497,
+  "error": "",
+  "rep": 2,
+  "phase": "P1_first_after_pressure"
+ },
+ {
+  "model": "extractor",
+  "ttft_s": 2.776348624989623,
+  "error": "",
+  "rep": 2,
+  "phase": "P1_first_after_pressure"
+ },
+ {
+  "model": "summarizer",
+  "ttft_s": 4.323741625004914,
+  "error": "",
+  "rep": 2,
+  "phase": "P1_first_after_pressure"
+ },
+ {
+  "model": "reasoner",
+  "ttft_s": 9.099346208007773,
+  "error": "",
+  "rep": 2,
+  "phase": "P1_first_after_pressure"
+ },
+ {
+  "model": "router",
+  "ttft_s": 0.2935038750001695,
+  "error": "",
+  "rep": 2,
+  "phase": "P2_second"
+ },
+ {
+  "model": "extractor",
+  "ttft_s": 0.4316567500063684,
+  "error": "",
+  "rep": 2,
+  "phase": "P2_second"
+ },
+ {
+  "model": "summarizer",
+  "ttft_s": 0.6430127920029918,
+  "error": "",
+  "rep": 2,
+  "phase": "P2_second"
+ },
+ {
+  "model": "reasoner",
+  "ttft_s": 1.289386292002746,
+  "error": "",
+  "rep": 2,
+  "phase": "P2_second"
+ },
+ {
+  "rep": 2,
+  "phase": "meta",
+  "rss_before": {
+   "router": 0.3001556396484375,
+   "extractor": 0.78106689453125,
+   "summarizer": 1.0116424560546875,
+   "reasoner": 1.407623291015625
+  },
+  "rss_after_pressure": {
+   "router": 0.1055145263671875,
+   "extractor": 0.1599578857421875,
+   "summarizer": 0.111114501953125,
+   "reasoner": 0.1342620849609375
+  },
+  "swap_before_gib": 2.540283203125,
+  "swap_during_gib": 8.559814453125,
+  "wired_max_gib": 7.863006591796875,
+  "aborted": false,
+  "reason": ""
+ }
+]

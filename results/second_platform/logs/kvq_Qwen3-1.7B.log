@@ -1,0 +1,92 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  77%|███████▋  | 239/311 [00:00<00:00, 2386.92it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 2282.15it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+Qwen3-1.7B nll ctx=2048 w=0 16b=2.296 8b=2.290 4b=5.626
+Qwen3-1.7B nll ctx=2048 w=1 16b=3.366 8b=3.375 4b=7.126
+Qwen3-1.7B nll ctx=2048 w=2 16b=3.129 8b=3.131 4b=6.255
+Qwen3-1.7B nll ctx=2048 w=3 16b=2.941 8b=2.944 4b=5.571
+Qwen3-1.7B nll ctx=2048 w=4 16b=3.085 8b=3.099 4b=5.898
+Qwen3-1.7B nll ctx=2048 w=5 16b=1.480 8b=1.463 4b=3.384
+Qwen3-1.7B nll ctx=2048 w=6 16b=3.589 8b=3.588 4b=6.460
+Qwen3-1.7B nll ctx=2048 w=7 16b=1.928 8b=1.941 4b=4.165
+Qwen3-1.7B nll ctx=2048 w=8 16b=3.057 8b=3.047 4b=4.864
+Qwen3-1.7B nll ctx=2048 w=9 16b=3.269 8b=3.248 4b=6.087
+Qwen3-1.7B nll ctx=2048 w=10 16b=3.496 8b=3.493 4b=6.209
+Qwen3-1.7B nll ctx=2048 w=11 16b=2.771 8b=2.744 4b=6.670
+Qwen3-1.7B nll ctx=2048 w=12 16b=3.258 8b=3.264 4b=5.926
+Qwen3-1.7B nll ctx=2048 w=13 16b=3.087 8b=3.068 4b=5.342
+Qwen3-1.7B nll ctx=2048 w=14 16b=2.339 8b=2.339 4b=5.799
+Qwen3-1.7B nll ctx=2048 w=15 16b=2.448 8b=2.439 4b=4.414
+Qwen3-1.7B nll ctx=2048 w=16 16b=2.898 8b=2.900 4b=5.773
+Qwen3-1.7B nll ctx=2048 w=17 16b=2.131 8b=2.157 4b=5.153
+Qwen3-1.7B nll ctx=2048 w=18 16b=1.957 8b=1.993 4b=4.905
+Qwen3-1.7B nll ctx=2048 w=19 16b=3.712 8b=3.715 4b=6.992
+Qwen3-1.7B nll ctx=8192 w=0 16b=1.951 8b=1.963 4b=5.630
+Qwen3-1.7B nll ctx=8192 w=1 16b=1.511 8b=1.532 4b=4.887
+Qwen3-1.7B nll ctx=8192 w=2 16b=3.169 8b=3.148 4b=5.954
+Qwen3-1.7B nll ctx=8192 w=3 16b=3.452 8b=3.470 4b=6.471
+Qwen3-1.7B nll ctx=8192 w=4 16b=1.843 8b=1.828 4b=5.662
+Qwen3-1.7B nll ctx=8192 w=5 16b=2.397 8b=2.391 4b=5.150
+Qwen3-1.7B nll ctx=8192 w=6 16b=2.950 8b=2.956 4b=6.236
+Qwen3-1.7B nll ctx=8192 w=7 16b=2.209 8b=2.199 4b=5.526
+Qwen3-1.7B nll ctx=8192 w=8 16b=2.546 8b=2.550 4b=6.244
+Qwen3-1.7B nll ctx=8192 w=9 16b=2.740 8b=2.767 4b=5.493
+Qwen3-1.7B nll ctx=8192 w=10 16b=2.288 8b=2.299 4b=6.358
+Qwen3-1.7B nll ctx=8192 w=11 16b=2.805 8b=2.816 4b=6.250
+Qwen3-1.7B nll ctx=8192 w=12 16b=2.872 8b=2.913 4b=5.361
+Qwen3-1.7B nll ctx=8192 w=13 16b=3.401 8b=3.396 4b=6.753
+Qwen3-1.7B nll ctx=8192 w=14 16b=2.396 8b=2.360 4b=5.702
+Qwen3-1.7B nll ctx=8192 w=15 16b=3.014 8b=3.028 4b=6.159
+Qwen3-1.7B nll ctx=8192 w=16 16b=1.950 8b=1.983 4b=6.169
+Qwen3-1.7B nll ctx=8192 w=17 16b=2.406 8b=2.427 4b=5.579
+Qwen3-1.7B nll ctx=8192 w=18 16b=3.203 8b=3.203 4b=6.957
+Qwen3-1.7B nll ctx=8192 w=19 16b=2.588 8b=2.603 4b=5.897
+== Qwen3-1.7B nll done at 843s
+Qwen3-1.7B mmlu q=0
+Qwen3-1.7B mmlu q=50
+Qwen3-1.7B mmlu q=100
+Qwen3-1.7B mmlu q=150
+Qwen3-1.7B mmlu q=200
+Qwen3-1.7B mmlu q=250
+== Qwen3-1.7B mmlu done at 1040s
+Qwen3-1.7B passkey t=0 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=1 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=2 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=3 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=4 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=5 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=6 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=7 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=8 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=9 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=10 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=11 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=12 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=13 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=14 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=15 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=16 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=17 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=18 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=19 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=20 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=21 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=22 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=23 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=24 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=25 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=26 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=27 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=28 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=29 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=30 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=31 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=32 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=33 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=34 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=35 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=36 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=37 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=38 16b=1 8b=1 4b=0
+Qwen3-1.7B passkey t=39 16b=1 8b=1 4b=0
+== Qwen3-1.7B passkey done at 1370s
+ALLDONE

@@ -1,0 +1,93 @@
+Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 4196.72it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (288937 > 131072). Running this sequence through the model will result in indexing errors
+Llama-3.2-1B-Instruct nll ctx=2048 w=0 16b=3.179 8b=3.177 4b=3.266
+Llama-3.2-1B-Instruct nll ctx=2048 w=1 16b=2.383 8b=2.379 4b=2.556
+Llama-3.2-1B-Instruct nll ctx=2048 w=2 16b=1.956 8b=1.950 4b=2.029
+Llama-3.2-1B-Instruct nll ctx=2048 w=3 16b=2.058 8b=2.051 4b=2.137
+Llama-3.2-1B-Instruct nll ctx=2048 w=4 16b=2.821 8b=2.822 4b=2.941
+Llama-3.2-1B-Instruct nll ctx=2048 w=5 16b=0.905 8b=0.906 4b=0.932
+Llama-3.2-1B-Instruct nll ctx=2048 w=6 16b=2.893 8b=2.895 4b=3.093
+Llama-3.2-1B-Instruct nll ctx=2048 w=7 16b=2.421 8b=2.422 4b=2.475
+Llama-3.2-1B-Instruct nll ctx=2048 w=8 16b=1.685 8b=1.681 4b=1.766
+Llama-3.2-1B-Instruct nll ctx=2048 w=9 16b=2.925 8b=2.916 4b=3.054
+Llama-3.2-1B-Instruct nll ctx=2048 w=10 16b=2.850 8b=2.860 4b=2.861
+Llama-3.2-1B-Instruct nll ctx=2048 w=11 16b=3.129 8b=3.139 4b=3.233
+Llama-3.2-1B-Instruct nll ctx=2048 w=12 16b=1.835 8b=1.831 4b=1.955
+Llama-3.2-1B-Instruct nll ctx=2048 w=13 16b=2.720 8b=2.716 4b=2.916
+Llama-3.2-1B-Instruct nll ctx=2048 w=14 16b=2.695 8b=2.703 4b=2.741
+Llama-3.2-1B-Instruct nll ctx=2048 w=15 16b=1.930 8b=1.922 4b=1.943
+Llama-3.2-1B-Instruct nll ctx=2048 w=16 16b=2.692 8b=2.694 4b=2.794
+Llama-3.2-1B-Instruct nll ctx=2048 w=17 16b=3.501 8b=3.500 4b=3.667
+Llama-3.2-1B-Instruct nll ctx=2048 w=18 16b=2.310 8b=2.319 4b=2.314
+Llama-3.2-1B-Instruct nll ctx=2048 w=19 16b=3.121 8b=3.129 4b=3.186
+Llama-3.2-1B-Instruct nll ctx=8192 w=0 16b=1.235 8b=1.240 4b=1.414
+Llama-3.2-1B-Instruct nll ctx=8192 w=1 16b=1.925 8b=1.919 4b=2.150
+Llama-3.2-1B-Instruct nll ctx=8192 w=2 16b=2.072 8b=2.073 4b=2.162
+Llama-3.2-1B-Instruct nll ctx=8192 w=3 16b=2.805 8b=2.805 4b=2.921
+Llama-3.2-1B-Instruct nll ctx=8192 w=4 16b=1.785 8b=1.792 4b=1.878
+Llama-3.2-1B-Instruct nll ctx=8192 w=5 16b=1.716 8b=1.717 4b=1.694
+Llama-3.2-1B-Instruct nll ctx=8192 w=6 16b=2.616 8b=2.613 4b=2.686
+Llama-3.2-1B-Instruct nll ctx=8192 w=7 16b=1.945 8b=1.945 4b=1.950
+Llama-3.2-1B-Instruct nll ctx=8192 w=8 16b=2.446 8b=2.435 4b=2.552
+Llama-3.2-1B-Instruct nll ctx=8192 w=9 16b=2.704 8b=2.703 4b=2.667
+Llama-3.2-1B-Instruct nll ctx=8192 w=10 16b=2.241 8b=2.251 4b=2.415
+Llama-3.2-1B-Instruct nll ctx=8192 w=11 16b=1.558 8b=1.551 4b=1.575
+Llama-3.2-1B-Instruct nll ctx=8192 w=12 16b=1.350 8b=1.346 4b=1.686
+Llama-3.2-1B-Instruct nll ctx=8192 w=13 16b=2.449 8b=2.454 4b=2.601
+Llama-3.2-1B-Instruct nll ctx=8192 w=14 16b=2.946 8b=2.950 4b=3.089
+Llama-3.2-1B-Instruct nll ctx=8192 w=15 16b=2.454 8b=2.456 4b=2.495
+Llama-3.2-1B-Instruct nll ctx=8192 w=16 16b=1.928 8b=1.926 4b=2.171
+Llama-3.2-1B-Instruct nll ctx=8192 w=17 16b=2.438 8b=2.438 4b=2.480
+Llama-3.2-1B-Instruct nll ctx=8192 w=18 16b=2.447 8b=2.446 4b=2.607
+Llama-3.2-1B-Instruct nll ctx=8192 w=19 16b=2.251 8b=2.255 4b=2.326
+== Llama-3.2-1B-Instruct nll done at 429s
+Llama-3.2-1B-Instruct mmlu q=0
+Llama-3.2-1B-Instruct mmlu q=50
+Llama-3.2-1B-Instruct mmlu q=100
+Llama-3.2-1B-Instruct mmlu q=150
+Llama-3.2-1B-Instruct mmlu q=200
+Llama-3.2-1B-Instruct mmlu q=250
+== Llama-3.2-1B-Instruct mmlu done at 563s
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+Llama-3.2-1B-Instruct passkey t=0 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=1 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=2 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=3 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=4 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=5 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=6 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=7 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=8 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=9 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=10 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=11 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=12 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=13 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=14 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=15 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=16 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=17 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=18 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=19 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=20 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=21 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=22 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=23 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=24 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=25 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=26 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=27 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=28 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=29 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=30 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=31 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=32 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=33 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=34 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=35 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=36 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=37 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=38 16b=1 8b=1 4b=1
+Llama-3.2-1B-Instruct passkey t=39 16b=1 8b=1 4b=1
+== Llama-3.2-1B-Instruct passkey done at 792s
+ALLDONE

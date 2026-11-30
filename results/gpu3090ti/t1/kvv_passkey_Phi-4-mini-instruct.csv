@@ -1,0 +1,161 @@
+model,variant,trial,depth,key,answer,correct
+Phi-4-mini-instruct,k4v8,0,0.8177710407756604,95041,and and and and and and and and,0
+Phi-4-mini-instruct,k8v4,0,0.8177710407756604,95041,and and and and and in  and,0
+Phi-4-mini-instruct,sink16,0,0.8177710407756604,95041,and and and and and  and in,0
+Phi-4-mini-instruct,kchan,0,0.8177710407756604,95041,and and and and and in  and,0
+Phi-4-mini-instruct,k4v8,1,0.2801657519924735,62046,.  and.  and  and,0
+Phi-4-mini-instruct,k8v4,1,0.2801657519924735,62046,.  and  and  and,0
+Phi-4-mini-instruct,sink16,1,0.2801657519924735,62046,.  and   and  and,0
+Phi-4-mini-instruct,kchan,1,0.2801657519924735,62046,.  and  and  and,0
+Phi-4-mini-instruct,k4v8,2,0.7988427563170095,14997,and at.....,0
+Phi-4-mini-instruct,k8v4,2,0.7988427563170095,14997,and and and... and.,0
+Phi-4-mini-instruct,sink16,2,0.7988427563170095,14997,and in the.. and and.,0
+Phi-4-mini-instruct,kchan,2,0.7988427563170095,14997,"and, and,....",0
+Phi-4-mini-instruct,k4v8,3,0.756982734706213,92136,", to to  and to the to",0
+Phi-4-mini-instruct,k8v4,3,0.756982734706213,92136,"to the to to, and to the",0
+Phi-4-mini-instruct,sink16,3,0.756982734706213,92136,", to to to the, to the",0
+Phi-4-mini-instruct,kchan,3,0.756982734706213,92136,to the to  and to the to,0
+Phi-4-mini-instruct,k4v8,4,0.47434796227497666,21829,to and and and and to the to,0
+Phi-4-mini-instruct,k8v4,4,0.47434796227497666,21829,to and and to and to and to,0
+Phi-4-mini-instruct,sink16,4,0.47434796227497666,21829,to  and and and to the to,0
+Phi-4-mini-instruct,kchan,4,0.47434796227497666,21829,to and and to and and to and,0
+Phi-4-mini-instruct,k4v8,5,0.32274048968061864,83481,. and.. and and and and,0
+Phi-4-mini-instruct,k8v4,5,0.32274048968061864,83481,.... and and and and,0
+Phi-4-mini-instruct,sink16,5,0.32274048968061864,83481,100.2. and and and.,0
+Phi-4-mini-instruct,kchan,5,0.32274048968061864,83481,.... and and and and,0
+Phi-4-mini-instruct,k4v8,6,0.4560610447061173,74752,and  and and and and and and,0
+Phi-4-mini-instruct,k8v4,6,0.4560610447061173,74752,and  and to and and and and,0
+Phi-4-mini-instruct,sink16,6,0.4560610447061173,74752,and and and and and to and and,0
+Phi-4-mini-instruct,kchan,6,0.4560610447061173,74752,and to and to and to and and,0
+Phi-4-mini-instruct,k4v8,7,0.542797881659594,53033,and to 2,0
+Phi-4-mini-instruct,k8v4,7,0.542797881659594,53033,and  and and and and and,0
+Phi-4-mini-instruct,sink16,7,0.542797881659594,53033,and  and and and and and,0
+Phi-4-mini-instruct,kchan,7,0.542797881659594,53033,and  and and  and and,0
+Phi-4-mini-instruct,k4v8,8,0.7341295353710025,55850,or or and and and and and and,0
+Phi-4-mini-instruct,k8v4,8,0.7341295353710025,55850,to and and and and and and and,0
+Phi-4-mini-instruct,sink16,8,0.7341295353710025,55850,and or and and and and and and,0
+Phi-4-mini-instruct,kchan,8,0.7341295353710025,55850,to and to and and and and and,0
+Phi-4-mini-instruct,k4v8,9,0.8911681181455079,73024,and and and and and and to to,0
+Phi-4-mini-instruct,k8v4,9,0.8911681181455079,73024,and and and and and to  to,0
+Phi-4-mini-instruct,sink16,9,0.8911681181455079,73024,and and and and and to to,0
+Phi-4-mini-instruct,kchan,9,0.8911681181455079,73024,and and and and and  to,0
+Phi-4-mini-instruct,k4v8,10,0.22816962708627564,51960,". * 201, to 2",0
+Phi-4-mini-instruct,k8v4,10,0.22816962708627564,51960,". "" and "" to, to,",0
+Phi-4-mini-instruct,sink16,10,0.22816962708627564,51960,. and at  to- and,0
+Phi-4-mini-instruct,kchan,10,0.22816962708627564,51960,". "" to "" to, to,",0
+Phi-4-mini-instruct,k4v8,11,0.1351536063691067,87170,", anda-amag-1",0
+Phi-4-mini-instruct,k8v4,11,0.1351536063691067,87170,"area, and---1",0
+Phi-4-mini-instruct,sink16,11,0.1351536063691067,87170,", and, and 'a- and",0
+Phi-4-mini-instruct,kchan,11,0.1351536063691067,87170,-atamot---a,0
+Phi-4-mini-instruct,k4v8,12,0.5119110562170962,50028,(  and and and  and,0
+Phi-4-mini-instruct,k8v4,12,0.5119110562170962,50028,( and by and and and and and,0
+Phi-4-mini-instruct,sink16,12,0.5119110562170962,50028,down-  and by  and and,0
+Phi-4-mini-instruct,kchan,12,0.5119110562170962,50028,( and by and and and by,0
+Phi-4-mini-instruct,k4v8,13,0.8337342185542819,97323,"'s, and, to and and and",0
+Phi-4-mini-instruct,k8v4,13,0.8337342185542819,97323,--- to to- to-,0
+Phi-4-mini-instruct,sink16,13,0.8337342185542819,97323,- and- and to- to-,0
+Phi-4-mini-instruct,kchan,13,0.8337342185542819,97323,--- to- to--,0
+Phi-4-mini-instruct,k4v8,14,0.5112941172796112,84111,( and ( and ( and and and,0
+Phi-4-mini-instruct,k8v4,14,0.5112941172796112,84111,and ( and and and and and and,0
+Phi-4-mini-instruct,sink16,14,0.5112941172796112,84111,and ( and ( and and and and,0
+Phi-4-mini-instruct,kchan,14,0.5112941172796112,84111,and ( and ( and and and and,0
+Phi-4-mini-instruct,k4v8,15,0.2980119376218647,33964,. and and and and to. to,0
+Phi-4-mini-instruct,k8v4,15,0.2980119376218647,33964,. and and and and and. and,0
+Phi-4-mini-instruct,sink16,15,0.2980119376218647,33964,. and and and and and. to,0
+Phi-4-mini-instruct,kchan,15,0.2980119376218647,33964,.. and and and and. and,0
+Phi-4-mini-instruct,k4v8,16,0.2539217151882485,99392,for the for the for the for the,0
+Phi-4-mini-instruct,k8v4,16,0.2539217151882485,99392,for the for the and the and for,0
+Phi-4-mini-instruct,sink16,16,0.2539217151882485,99392,for the for the for the for the,0
+Phi-4-mini-instruct,kchan,16,0.2539217151882485,99392,for the for the  for the for,0
+Phi-4-mini-instruct,k4v8,17,0.26048537918959613,97211,"in a, to,,,,",0
+Phi-4-mini-instruct,k8v4,17,0.26048537918959613,97211,"in a, to,, of,",0
+Phi-4-mini-instruct,sink16,17,0.26048537918959613,97211,"in a, to,   so",0
+Phi-4-mini-instruct,kchan,17,0.26048537918959613,97211,"in a in the,,,",0
+Phi-4-mini-instruct,k4v8,18,0.10298739364166076,74887,and and and and and  and and,0
+Phi-4-mini-instruct,k8v4,18,0.10298739364166076,74887,and and and and and  and and,0
+Phi-4-mini-instruct,sink16,18,0.10298739364166076,74887,and- and and and  and and,0
+Phi-4-mini-instruct,kchan,18,0.10298739364166076,74887,and and and and and  and and,0
+Phi-4-mini-instruct,k4v8,19,0.2235688648491519,65578,at a. 2 to. to,0
+Phi-4-mini-instruct,k8v4,19,0.2235688648491519,65578,"at a at a, and. to",0
+Phi-4-mini-instruct,sink16,19,0.2235688648491519,65578,at the. 2 to. to,0
+Phi-4-mini-instruct,kchan,19,0.2235688648491519,65578,"at a. to at the, to",0
+Phi-4-mini-instruct,k4v8,20,0.8042657231846629,58042,. .200  and .,0
+Phi-4-mini-instruct,k8v4,20,0.8042657231846629,58042,. 200  and  and,0
+Phi-4-mini-instruct,sink16,20,0.8042657231846629,58042,"0.201, 0.",0
+Phi-4-mini-instruct,kchan,20,0.8042657231846629,58042,2.  and  and,0
+Phi-4-mini-instruct,k4v8,21,0.7777201970926955,26760,and 2 ( and and and and,0
+Phi-4-mini-instruct,k8v4,21,0.7777201970926955,26760,"2 3, and and and",0
+Phi-4-mini-instruct,sink16,21,0.7777201970926955,26760,and 2 ( and and  and,0
+Phi-4-mini-instruct,kchan,21,0.7777201970926955,26760,"2 3, and and and",0
+Phi-4-mini-instruct,k4v8,22,0.6934167578894856,73713,over and and over and over and over,0
+Phi-4-mini-instruct,k8v4,22,0.6934167578894856,73713,over 201 and over and over and,0
+Phi-4-mini-instruct,sink16,22,0.6934167578894856,73713,over 201 and  and over and,0
+Phi-4-mini-instruct,kchan,22,0.6934167578894856,73713,over a over- at  and over,0
+Phi-4-mini-instruct,k4v8,23,0.532915057101191,52616,to and/ and to to to to,0
+Phi-4-mini-instruct,k8v4,23,0.532915057101191,52616,to and to and to to to to,0
+Phi-4-mini-instruct,sink16,23,0.532915057101191,52616,to and and/ and to to to,0
+Phi-4-mini-instruct,kchan,23,0.532915057101191,52616,to and to and to to to to,0
+Phi-4-mini-instruct,k4v8,24,0.7970715013543045,75410,"and , ...",0
+Phi-4-mini-instruct,k8v4,24,0.7970715013543045,75410,", and , ...",0
+Phi-4-mini-instruct,sink16,24,0.7970715013543045,75410,", and  and, ( and.",0
+Phi-4-mini-instruct,kchan,24,0.7970715013543045,75410,"and ,,...",0
+Phi-4-mini-instruct,k4v8,25,0.5785472537657704,71741,to 2 1.  and,0
+Phi-4-mini-instruct,k8v4,25,0.5785472537657704,71741,"to the 2 2, and",0
+Phi-4-mini-instruct,sink16,25,0.5785472537657704,71741,to 2 1 and  and,0
+Phi-4-mini-instruct,kchan,25,0.5785472537657704,71741,"and 2 1 and, against",0
+Phi-4-mini-instruct,k4v8,26,0.41010544088858303,19740,on the on the on the on-,0
+Phi-4-mini-instruct,k8v4,26,0.41010544088858303,19740,"on the, on the on the on",0
+Phi-4-mini-instruct,sink16,26,0.41010544088858303,19740,"on the, on the on- on",0
+Phi-4-mini-instruct,kchan,26,0.41010544088858303,19740,on the on the on the on the,0
+Phi-4-mini-instruct,k4v8,27,0.2201597832563615,63849,..  and 1  and,0
+Phi-4-mini-instruct,k8v4,27,0.2201597832563615,63849,.. and and 200  and,0
+Phi-4-mini-instruct,sink16,27,0.2201597832563615,63849,. 1.0 200.,0
+Phi-4-mini-instruct,kchan,27,0.2201597832563615,63849,.  and  and 0,0
+Phi-4-mini-instruct,k4v8,28,0.40355693724025,44342,in a in a and and a,0
+Phi-4-mini-instruct,k8v4,28,0.40355693724025,44342,in a in a and and a,0
+Phi-4-mini-instruct,sink16,28,0.40355693724025,44342,in a  and and and  and,0
+Phi-4-mini-instruct,kchan,28,0.40355693724025,44342,"in a, and and a and",0
+Phi-4-mini-instruct,k4v8,29,0.5719933544084882,61784,"and and and for the, and,",0
+Phi-4-mini-instruct,k8v4,29,0.5719933544084882,61784,", and to- to- and,",0
+Phi-4-mini-instruct,sink16,29,0.5719933544084882,61784,", and and for the, for-",0
+Phi-4-mini-instruct,kchan,29,0.5719933544084882,61784,", and and for the, and to",0
+Phi-4-mini-instruct,k4v8,30,0.6103972646306658,49553,and and and with at and and and,0
+Phi-4-mini-instruct,k8v4,30,0.6103972646306658,49553,and and and  at  and and,0
+Phi-4-mini-instruct,sink16,30,0.6103972646306658,49553,and and with the at . at,0
+Phi-4-mini-instruct,kchan,30,0.6103972646306658,49553,and and and  at  and and,0
+Phi-4-mini-instruct,k4v8,31,0.22063041533469496,59243,to with with with with with with with,0
+Phi-4-mini-instruct,k8v4,31,0.22063041533469496,59243,with with with with with with with with,0
+Phi-4-mini-instruct,sink16,31,0.22063041533469496,59243,to with with with with in the with,0
+Phi-4-mini-instruct,kchan,31,0.22063041533469496,59243,with with with with with with with with,0
+Phi-4-mini-instruct,k4v8,32,0.2916511694636187,60547,"- and the.. "".",0
+Phi-4-mini-instruct,k8v4,32,0.2916511694636187,60547,"- and the. "". and",0
+Phi-4-mini-instruct,sink16,32,0.2916511694636187,60547,- and the. ( and the,0
+Phi-4-mini-instruct,kchan,32,0.2916511694636187,60547,the and the.  and the,0
+Phi-4-mini-instruct,k4v8,33,0.17736327514539652,14703,", to, and in the, and",0
+Phi-4-mini-instruct,k8v4,33,0.17736327514539652,14703,'s to  and the in the,0
+Phi-4-mini-instruct,sink16,33,0.17736327514539652,14703,to 201 and and and and,0
+Phi-4-mini-instruct,kchan,33,0.17736327514539652,14703,to 1 and 1 and,0
+Phi-4-mini-instruct,k4v8,34,0.27200322988470405,46549,. to- to---.,0
+Phi-4-mini-instruct,k8v4,34,0.27200322988470405,46549,. to------,0
+Phi-4-mini-instruct,sink16,34,0.27200322988470405,46549,. to and to- to- to,0
+Phi-4-mini-instruct,kchan,34,0.27200322988470405,46549,. to----- to,0
+Phi-4-mini-instruct,k4v8,35,0.3403360651832562,10683,in the 1 and and  and,0
+Phi-4-mini-instruct,k8v4,35,0.3403360651832562,10683,in the 2 in the in the,0
+Phi-4-mini-instruct,sink16,35,0.3403360651832562,10683,in the 2 and 2 in,0
+Phi-4-mini-instruct,kchan,35,0.3403360651832562,10683,in 2- and 2 in,0
+Phi-4-mini-instruct,k4v8,36,0.629771790670763,54735,", and and, and, and,",0
+Phi-4-mini-instruct,k8v4,36,0.629771790670763,54735,", and, and, and, and",0
+Phi-4-mini-instruct,sink16,36,0.629771790670763,54735,"and, and, and and, and",0
+Phi-4-mini-instruct,kchan,36,0.629771790670763,54735,", and, and, and, and",0
+Phi-4-mini-instruct,k4v8,37,0.7760594566996424,57973,""" and ""s"" and "" and",0
+Phi-4-mini-instruct,k8v4,37,0.7760594566996424,57973,""" and ""s"" and and (",0
+Phi-4-mini-instruct,sink16,37,0.7760594566996424,57973,""" and ""s' ( and (",0
+Phi-4-mini-instruct,kchan,37,0.7760594566996424,57973,""" and ""s"" and and (",0
+Phi-4-mini-instruct,k4v8,38,0.8231334305567415,53442,to and to and and and and and,0
+Phi-4-mini-instruct,k8v4,38,0.8231334305567415,53442,to to and and and and and and,0
+Phi-4-mini-instruct,sink16,38,0.8231334305567415,53442,to and and and and and and and,0
+Phi-4-mini-instruct,kchan,38,0.8231334305567415,53442,to to and and and and and and,0
+Phi-4-mini-instruct,k4v8,39,0.21636796300874153,96452,to the to the 2 2,0
+Phi-4-mini-instruct,k8v4,39,0.21636796300874153,96452,to ( 225 225.,0
+Phi-4-mini-instruct,sink16,39,0.21636796300874153,96452,"to the ' and the at the,",0
+Phi-4-mini-instruct,kchan,39,0.21636796300874153,96452,the ( 225 2 2,0

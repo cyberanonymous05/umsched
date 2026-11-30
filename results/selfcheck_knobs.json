@@ -1,0 +1,46 @@
+{
+ "per_model": [
+  {
+   "model": "router",
+   "window_bounded": true,
+   "window_len": 1024,
+   "kv8_quantized": true,
+   "eos_banned_exact": true,
+   "unload_freed_frac": 1.0,
+   "unload_ok": true
+  },
+  {
+   "model": "extractor",
+   "window_bounded": true,
+   "window_len": 1024,
+   "kv8_quantized": true,
+   "eos_banned_exact": true,
+   "unload_freed_frac": 1.0,
+   "unload_ok": true
+  },
+  {
+   "model": "summarizer",
+   "window_bounded": true,
+   "window_len": 1024,
+   "kv8_quantized": true,
+   "eos_banned_exact": true,
+   "unload_freed_frac": 1.0,
+   "unload_ok": true
+  },
+  {
+   "model": "reasoner",
+   "window_bounded": true,
+   "window_len": 1024,
+   "kv8_quantized": true,
+   "eos_banned_exact": true,
+   "unload_freed_frac": 1.0,
+   "unload_ok": true
+  }
+ ],
+ "worker_window_peak_gb": {
+  "full": 1.5264492630958557,
+  "window": 1.4014492593705654
+ },
+ "worker_window_ok": true,
+ "failures": 0
+}

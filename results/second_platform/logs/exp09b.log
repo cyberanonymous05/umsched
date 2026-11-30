@@ -1,0 +1,81 @@
+router     w= 0 window=2.501 window_fixed=2.417
+router     w= 1 window=2.477 window_fixed=1.510
+router     w= 2 window=4.155 window_fixed=3.664
+router     w= 3 window=4.213 window_fixed=4.039
+router     w= 4 window=2.821 window_fixed=2.114
+router     w= 5 window=3.940 window_fixed=3.175
+router     w= 6 window=3.926 window_fixed=3.013
+router     w= 7 window=2.549 window_fixed=2.100
+router     w= 8 window=3.322 window_fixed=2.877
+router     w= 9 window=3.560 window_fixed=2.749
+router     w=10 window=3.901 window_fixed=2.714
+router     w=11 window=3.094 window_fixed=2.749
+router     w=12 window=3.118 window_fixed=3.045
+router     w=13 window=4.113 window_fixed=3.859
+router     w=14 window=3.428 window_fixed=2.909
+router     w=15 window=3.533 window_fixed=3.201
+router     w=16 window=3.169 window_fixed=3.118
+router     w=17 window=2.756 window_fixed=2.591
+router     w=18 window=3.903 window_fixed=3.453
+router     w=19 window=3.723 window_fixed=2.891
+extractor  w= 0 window=3.033 window_fixed=1.224
+extractor  w= 1 window=3.917 window_fixed=2.182
+extractor  w= 2 window=4.076 window_fixed=2.296
+extractor  w= 3 window=4.358 window_fixed=3.317
+extractor  w= 4 window=4.849 window_fixed=2.258
+extractor  w= 5 window=3.680 window_fixed=1.951
+extractor  w= 6 window=4.519 window_fixed=3.449
+extractor  w= 7 window=4.772 window_fixed=2.754
+extractor  w= 8 window=3.589 window_fixed=2.601
+extractor  w= 9 window=4.599 window_fixed=2.978
+extractor  w=10 window=4.906 window_fixed=3.405
+extractor  w=11 window=4.147 window_fixed=1.891
+extractor  w=12 window=3.186 window_fixed=1.918
+extractor  w=13 window=4.625 window_fixed=3.737
+extractor  w=14 window=5.360 window_fixed=3.658
+extractor  w=15 window=3.929 window_fixed=2.961
+extractor  w=16 window=3.750 window_fixed=2.807
+extractor  w=17 window=3.551 window_fixed=2.511
+extractor  w=18 window=4.226 window_fixed=3.152
+extractor  w=19 window=3.478 window_fixed=2.411
+summarizer w= 0 window=2.154 window_fixed=2.037
+summarizer w= 1 window=2.136 window_fixed=1.558
+summarizer w= 2 window=4.194 window_fixed=3.447
+summarizer w= 3 window=3.470 window_fixed=3.329
+summarizer w= 4 window=2.345 window_fixed=2.071
+summarizer w= 5 window=3.147 window_fixed=2.941
+summarizer w= 6 window=3.519 window_fixed=3.198
+summarizer w= 7 window=2.549 window_fixed=2.187
+summarizer w= 8 window=2.512 window_fixed=2.654
+summarizer w= 9 window=2.811 window_fixed=2.509
+summarizer w=10 window=3.071 window_fixed=2.265
+summarizer w=11 window=3.078 window_fixed=2.792
+summarizer w=12 window=2.724 window_fixed=3.063
+summarizer w=13 window=3.596 window_fixed=3.544
+summarizer w=14 window=2.525 window_fixed=2.421
+summarizer w=15 window=3.322 window_fixed=3.136
+summarizer w=16 window=2.572 window_fixed=2.203
+summarizer w=17 window=2.574 window_fixed=2.482
+summarizer w=18 window=3.059 window_fixed=3.118
+summarizer w=19 window=3.432 window_fixed=2.887
+reasoner   w= 0 window=2.192 window_fixed=2.453
+reasoner   w= 1 window=1.382 window_fixed=1.222
+reasoner   w= 2 window=3.025 window_fixed=3.082
+reasoner   w= 3 window=3.066 window_fixed=3.297
+reasoner   w= 4 window=1.586 window_fixed=1.604
+reasoner   w= 5 window=2.764 window_fixed=2.521
+reasoner   w= 6 window=2.872 window_fixed=2.906
+reasoner   w= 7 window=1.729 window_fixed=1.785
+reasoner   w= 8 window=2.229 window_fixed=2.314
+reasoner   w= 9 window=2.311 window_fixed=2.173
+reasoner   w=10 window=2.477 window_fixed=2.265
+reasoner   w=11 window=2.645 window_fixed=2.766
+reasoner   w=12 window=2.573 window_fixed=2.835
+reasoner   w=13 window=3.332 window_fixed=3.332
+reasoner   w=14 window=2.186 window_fixed=2.090
+reasoner   w=15 window=2.870 window_fixed=3.028
+reasoner   w=16 window=2.053 window_fixed=1.808
+reasoner   w=17 window=2.087 window_fixed=2.125
+reasoner   w=18 window=2.626 window_fixed=2.606
+reasoner   w=19 window=2.643 window_fixed=2.301
+OUT /root/umsched_second_platform/results/exp09b_window_rootcause.csv

@@ -1,0 +1,81 @@
+router     w= 0 gap=2.432
+router     w= 1 gap=1.523
+router     w= 2 gap=3.633
+router     w= 3 gap=4.036
+router     w= 4 gap=2.160
+router     w= 5 gap=3.072
+router     w= 6 gap=3.051
+router     w= 7 gap=2.116
+router     w= 8 gap=2.885
+router     w= 9 gap=2.809
+router     w=10 gap=2.727
+router     w=11 gap=2.799
+router     w=12 gap=3.022
+router     w=13 gap=3.830
+router     w=14 gap=2.922
+router     w=15 gap=3.277
+router     w=16 gap=3.112
+router     w=17 gap=2.593
+router     w=18 gap=3.430
+router     w=19 gap=2.915
+extractor  w= 0 gap=1.249
+extractor  w= 1 gap=2.206
+extractor  w= 2 gap=2.306
+extractor  w= 3 gap=3.063
+extractor  w= 4 gap=1.870
+extractor  w= 5 gap=1.763
+extractor  w= 6 gap=2.846
+extractor  w= 7 gap=2.239
+extractor  w= 8 gap=2.617
+extractor  w= 9 gap=2.779
+extractor  w=10 gap=2.656
+extractor  w=11 gap=1.521
+extractor  w=12 gap=1.873
+extractor  w=13 gap=2.872
+extractor  w=14 gap=3.089
+extractor  w=15 gap=2.558
+extractor  w=16 gap=2.467
+extractor  w=17 gap=2.532
+extractor  w=18 gap=2.629
+extractor  w=19 gap=2.282
+summarizer w= 0 gap=2.057
+summarizer w= 1 gap=1.599
+summarizer w= 2 gap=3.625
+summarizer w= 3 gap=3.351
+summarizer w= 4 gap=2.347
+summarizer w= 5 gap=2.882
+summarizer w= 6 gap=3.381
+summarizer w= 7 gap=2.212
+summarizer w= 8 gap=2.741
+summarizer w= 9 gap=2.590
+summarizer w=10 gap=2.283
+summarizer w=11 gap=2.867
+summarizer w=12 gap=3.140
+summarizer w=13 gap=3.584
+summarizer w=14 gap=2.508
+summarizer w=15 gap=3.280
+summarizer w=16 gap=2.304
+summarizer w=17 gap=2.627
+summarizer w=18 gap=3.128
+summarizer w=19 gap=2.856
+reasoner   w= 0 gap=2.505
+reasoner   w= 1 gap=1.267
+reasoner   w= 2 gap=3.107
+reasoner   w= 3 gap=3.288
+reasoner   w= 4 gap=1.620
+reasoner   w= 5 gap=2.566
+reasoner   w= 6 gap=2.825
+reasoner   w= 7 gap=1.757
+reasoner   w= 8 gap=2.459
+reasoner   w= 9 gap=2.131
+reasoner   w=10 gap=2.310
+reasoner   w=11 gap=2.756
+reasoner   w=12 gap=2.843
+reasoner   w=13 gap=3.378
+reasoner   w=14 gap=2.091
+reasoner   w=15 gap=3.055
+reasoner   w=16 gap=1.883
+reasoner   w=17 gap=2.142
+reasoner   w=18 gap=2.620
+reasoner   w=19 gap=2.326
+OUT /root/umsched_second_platform/results/exp09c_window_gap.csv

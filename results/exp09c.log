@@ -1,0 +1,87 @@
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 2941.77it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+router     w= 0 gap=2.443
+router     w= 1 gap=1.522
+router     w= 2 gap=3.634
+router     w= 3 gap=4.018
+router     w= 4 gap=2.154
+router     w= 5 gap=3.053
+router     w= 6 gap=3.044
+router     w= 7 gap=2.099
+router     w= 8 gap=2.877
+router     w= 9 gap=2.787
+router     w=10 gap=2.723
+router     w=11 gap=2.805
+router     w=12 gap=3.028
+router     w=13 gap=3.831
+router     w=14 gap=2.933
+router     w=15 gap=3.269
+router     w=16 gap=3.132
+router     w=17 gap=2.593
+router     w=18 gap=3.437
+router     w=19 gap=2.907
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 2561.67it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (288937 > 131072). Running this sequence through the model will result in indexing errors
+extractor  w= 0 gap=1.250
+extractor  w= 1 gap=2.206
+extractor  w= 2 gap=2.306
+extractor  w= 3 gap=3.065
+extractor  w= 4 gap=1.871
+extractor  w= 5 gap=1.763
+extractor  w= 6 gap=2.845
+extractor  w= 7 gap=2.239
+extractor  w= 8 gap=2.615
+extractor  w= 9 gap=2.780
+extractor  w=10 gap=2.656
+extractor  w=11 gap=1.520
+extractor  w=12 gap=1.873
+extractor  w=13 gap=2.870
+extractor  w=14 gap=3.088
+extractor  w=15 gap=2.558
+extractor  w=16 gap=2.466
+extractor  w=17 gap=2.531
+extractor  w=18 gap=2.629
+extractor  w=19 gap=2.280
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+summarizer w= 0 gap=2.072
+summarizer w= 1 gap=1.597
+summarizer w= 2 gap=3.622
+summarizer w= 3 gap=3.345
+summarizer w= 4 gap=2.362
+summarizer w= 5 gap=2.900
+summarizer w= 6 gap=3.398
+summarizer w= 7 gap=2.201
+summarizer w= 8 gap=2.751
+summarizer w= 9 gap=2.598
+summarizer w=10 gap=2.292
+summarizer w=11 gap=2.868
+summarizer w=12 gap=3.130
+summarizer w=13 gap=3.555
+summarizer w=14 gap=2.526
+summarizer w=15 gap=3.285
+summarizer w=16 gap=2.346
+summarizer w=17 gap=2.638
+summarizer w=18 gap=3.146
+summarizer w=19 gap=2.843
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+reasoner   w= 0 gap=2.496
+reasoner   w= 1 gap=1.258
+reasoner   w= 2 gap=3.124
+reasoner   w= 3 gap=3.290
+reasoner   w= 4 gap=1.623
+reasoner   w= 5 gap=2.562
+reasoner   w= 6 gap=2.815
+reasoner   w= 7 gap=1.750
+reasoner   w= 8 gap=2.488
+reasoner   w= 9 gap=2.141
+reasoner   w=10 gap=2.293
+reasoner   w=11 gap=2.753
+reasoner   w=12 gap=2.838
+reasoner   w=13 gap=3.389
+reasoner   w=14 gap=2.058
+reasoner   w=15 gap=3.061
+reasoner   w=16 gap=1.858
+reasoner   w=17 gap=2.145
+reasoner   w=18 gap=2.617
+reasoner   w=19 gap=2.319
+OUT /Users/USER/Desktop/quantum hypothesis/results/exp09c_window_gap.csv

@@ -1,0 +1,6 @@
+extractor w= 0 window_onetoken=1.225
+extractor w= 4 window_onetoken=2.260
+extractor w= 8 window_onetoken=2.602
+extractor w=12 window_onetoken=1.918
+extractor w=16 window_onetoken=2.807
+OUT /root/umsched_second_platform/results/exp09d_window_onetoken.csv

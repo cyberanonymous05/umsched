@@ -1,0 +1,17 @@
+model,cond,n,dnll,lo,hi
+extractor,window,20,1.777,1.55,2.013
+extractor,trunc,20,0.004,-0.033,0.051
+extractor,sink,20,0.002,-0.035,0.051
+extractor,window_minus_trunc,20,1.773,1.548,2.015
+reasoner,window,20,0.024,-0.059,0.1
+reasoner,trunc,20,0.026,-0.005,0.058
+reasoner,sink,20,0.026,-0.006,0.057
+reasoner,window_minus_trunc,20,-0.002,-0.084,0.072
+router,window,20,0.542,0.398,0.687
+router,trunc,20,0.029,-0.006,0.069
+router,sink,20,0.03,-0.003,0.065
+router,window_minus_trunc,20,0.513,0.375,0.649
+summarizer,window,20,0.214,0.109,0.324
+summarizer,trunc,20,0.073,0.027,0.127
+summarizer,sink,20,0.067,0.02,0.117
+summarizer,window_minus_trunc,20,0.141,0.008,0.269

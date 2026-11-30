@@ -1,0 +1,11 @@
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp04_suite_prec_router_1791140704.csv
+ctx=  2048 bits=16 mean_nll=3.1628 ppl=23.638
+ctx=  2048 bits= 8 mean_nll=3.1769 ppl=23.973
+ctx=  2048 bits= 4 mean_nll=6.1485 ppl=468.008
+ctx=  8192 bits=16 mean_nll=2.8555 ppl=17.383
+ctx=  8192 bits= 8 mean_nll=2.8613 ppl=17.484
+ctx=  8192 bits= 4 mean_nll=7.1109 ppl=1225.234
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp04_suite_win2048_router_1791140919.csv
+ctx=  8192 bits=16 mean_nll=3.4365 ppl=31.079
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp04_suite_win4096_router_1791140956.csv
+ctx=  8192 bits=16 mean_nll=3.4020 ppl=30.025

@@ -1,0 +1,192 @@
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+router {'macos': '27.2.1', 'build': '26B131'} weights 0.312 GiB
+router 16 512 peak-w 0.454 
+router 16 768 peak-w 0.683 
+router 16 1024 peak-w 0.766 
+router 16 1536 peak-w 0.785 
+router 16 2048 peak-w 0.840 
+router 16 3072 peak-w 0.871 
+router 16 4096 peak-w 0.949 
+router 16 6144 peak-w 1.215 
+router 16 8192 peak-w 1.469 
+router 16 10240 peak-w 1.564 
+router 16 12288 peak-w 1.868 
+router 16 14336 peak-w 2.035 
+router 16 16384 peak-w 2.285 
+router 8 512 peak-w 0.454 
+router 8 768 peak-w 0.683 
+router 8 1024 peak-w 0.766 
+router 8 1536 peak-w 0.785 
+router 8 2048 peak-w 0.840 
+router 8 3072 peak-w 0.852 
+router 8 4096 peak-w 1.242 
+router 8 6144 peak-w 1.757 
+router 8 8192 peak-w 2.272 
+router 8 10240 peak-w 2.716 
+router 8 12288 peak-w 3.223 
+router 8 14336 peak-w 3.730 
+router 8 16384 peak-w 4.237 
+OUT router
+guard ok, peak wired 7.73 GiB, exit 0
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (288937 > 131072). Running this sequence through the model will result in indexing errors
+extractor {'macos': '27.2.1', 'build': '26B131'} weights 0.647 GiB
+extractor 16 512 peak-w 0.505 
+extractor 16 768 peak-w 0.559 
+extractor 16 1024 peak-w 0.628 
+extractor 16 1536 peak-w 0.592 
+extractor 16 2048 peak-w 0.773 
+extractor 16 3072 peak-w 0.750 
+extractor 16 4096 peak-w 0.861 
+extractor 16 6144 peak-w 0.808 
+extractor 16 8192 peak-w 0.801 
+extractor 16 10240 peak-w 0.879 
+extractor 16 12288 peak-w 0.941 
+extractor 16 14336 peak-w 1.019 
+extractor 16 16384 peak-w 1.098 
+extractor 8 512 peak-w 0.497 
+extractor 8 768 peak-w 0.559 
+extractor 8 1024 peak-w 0.628 
+extractor 8 1536 peak-w 0.592 
+extractor 8 2048 peak-w 0.773 
+extractor 8 3072 peak-w 0.785 
+extractor 8 4096 peak-w 1.867 
+extractor 8 6144 peak-w 2.663 
+extractor 8 8192 peak-w 2.664 
+extractor 8 10240 peak-w 3.004 
+extractor 8 12288 peak-w 3.549 
+extractor 8 14336 peak-w 4.095 
+extractor 8 16384 peak-w 4.641 
+OUT extractor
+guard ok, peak wired 7.48 GiB, exit 0
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+summarizer {'macos': '27.2.1', 'build': '26B131'} weights 0.902 GiB
+summarizer 16 512 peak-w 0.580 
+summarizer 16 768 peak-w 0.567 
+summarizer 16 1024 peak-w 0.734 
+summarizer 16 1536 peak-w 0.741 
+summarizer 16 2048 peak-w 0.867 
+summarizer 16 3072 peak-w 0.904 
+summarizer 16 4096 peak-w 1.020 
+summarizer 16 6144 peak-w 1.195 
+summarizer 16 8192 peak-w 1.430 
+summarizer 16 10240 peak-w 1.613 
+summarizer 16 12288 peak-w 1.797 
+summarizer 16 14336 peak-w 2.027 
+summarizer 16 16384 peak-w 2.184 
+summarizer 8 512 peak-w 0.580 
+summarizer 8 768 peak-w 0.567 
+summarizer 8 1024 peak-w 0.734 
+summarizer 8 1536 peak-w 0.741 
+summarizer 8 2048 peak-w 0.867 
+summarizer 8 3072 peak-w 0.820 
+summarizer 8 4096 peak-w 1.276 
+summarizer 8 6144 peak-w 1.783 
+summarizer 8 8192 peak-w 1.791 
+summarizer 8 10240 peak-w 2.173 
+summarizer 8 12288 peak-w 2.555 
+summarizer 8 14336 peak-w 2.937 
+summarizer 8 16384 peak-w 3.320 
+OUT summarizer
+guard ok, peak wired 7.31 GiB, exit 0
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+reasoner {'macos': '27.2.1', 'build': '26B131'} weights 2.109 GiB
+reasoner 16 512 peak-w 0.547 
+reasoner 16 768 peak-w 0.598 
+reasoner 16 1024 peak-w 0.645 
+reasoner 16 1536 peak-w 0.798 
+reasoner 16 2048 peak-w 0.875 
+reasoner 16 3072 peak-w 0.980 
+reasoner 16 4096 peak-w 1.127 
+reasoner 16 6144 peak-w 1.363 
+reasoner 16 8192 peak-w 1.617 
+reasoner 16 10240 peak-w 1.914 
+reasoner 16 12288 peak-w 2.129 
+reasoner 16 14336 peak-w 2.426 
+reasoner 16 16384 peak-w 2.688 
+reasoner 8 512 peak-w 0.547 
+reasoner 8 768 peak-w 0.598 
+reasoner 8 1024 peak-w 0.645 
+reasoner 8 1536 peak-w 0.798 
+reasoner 8 2048 peak-w 0.875 
+reasoner 8 3072 peak-w 1.003 
+reasoner 8 4096 peak-w 1.640 
+reasoner 8 6144 peak-w 2.305 
+reasoner 8 8192 peak-w 2.970 
+reasoner 8 10240 peak-w 3.635 
+reasoner 8 12288 peak-w 4.300 
+reasoner 8 14336 peak-w 4.966 
+reasoner 8 16384 peak-w 5.547 
+OUT reasoner
+guard ok, peak wired 10.77 GiB, exit 0
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+qwen25_1p5b {'macos': '27.2.1', 'build': '26B131'} weights 0.812 GiB
+qwen25_1p5b 16 512 peak-w 0.522 
+qwen25_1p5b 16 768 peak-w 0.527 
+qwen25_1p5b 16 1024 peak-w 0.672 
+qwen25_1p5b 16 1536 peak-w 0.536 
+qwen25_1p5b 16 2048 peak-w 0.700 
+qwen25_1p5b 16 3072 peak-w 0.758 
+qwen25_1p5b 16 4096 peak-w 0.776 
+qwen25_1p5b 16 6144 peak-w 0.843 
+qwen25_1p5b 16 8192 peak-w 0.909 
+qwen25_1p5b 16 10240 peak-w 0.975 
+qwen25_1p5b 16 12288 peak-w 1.042 
+qwen25_1p5b 16 14336 peak-w 1.108 
+qwen25_1p5b 16 16384 peak-w 1.108 
+qwen25_1p5b 8 512 peak-w 0.522 
+qwen25_1p5b 8 768 peak-w 0.527 
+qwen25_1p5b 8 1024 peak-w 0.672 
+qwen25_1p5b 8 1536 peak-w 0.536 
+qwen25_1p5b 8 2048 peak-w 0.700 
+qwen25_1p5b 8 3072 peak-w 0.690 
+qwen25_1p5b 8 4096 peak-w 0.885 
+qwen25_1p5b 8 6144 peak-w 1.205 
+qwen25_1p5b 8 8192 peak-w 1.525 
+qwen25_1p5b 8 10240 peak-w 1.845 
+qwen25_1p5b 8 12288 peak-w 1.846 
+qwen25_1p5b 8 14336 peak-w 1.846 
+qwen25_1p5b 8 16384 peak-w 2.056 
+OUT qwen25_1p5b
+guard ok, peak wired 5.60 GiB, exit 0
+gemma2_2b {'macos': '27.2.1', 'build': '26B131'} weights 1.372 GiB
+gemma2_2b 16 512 peak-w 0.602 
+gemma2_2b 16 768 peak-w 0.530 
+gemma2_2b 16 1024 peak-w 0.708 
+gemma2_2b 16 1536 peak-w 0.700 
+gemma2_2b 16 2048 peak-w 0.735 
+gemma2_2b 16 3072 peak-w 0.891 
+gemma2_2b 16 4096 peak-w 0.868 
+gemma2_2b 16 6144 peak-w 1.208 
+gemma2_2b 16 8192 peak-w 1.548 
+gemma2_2b 16 10240 peak-w 1.887 
+gemma2_2b 16 12288 peak-w 2.223 
+gemma2_2b 16 14336 peak-w 2.563 
+gemma2_2b 16 16384 peak-w 2.903 
+gemma2_2b 8 512 peak-w 0.602 TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:
+    1. expand_dim
+gemma2_2b 8 768 peak-w 0.530 TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:
+    1. expand_dim
+gemma2_2b 8 1024 peak-w 0.708 TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:
+    1. expand_dim
+gemma2_2b 8 1536 peak-w 0.700 TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:
+    1. expand_dim
+gemma2_2b 8 2048 peak-w 0.735 TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:
+    1. expand_dim
+gemma2_2b 8 3072 peak-w 0.743 TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:
+    1. expand_dim
+gemma2_2b 8 4096 peak-w 0.743 TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:
+    1. expand_dim
+gemma2_2b 8 6144 peak-w 0.743 TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:
+    1. expand_dim
+gemma2_2b 8 8192 peak-w 0.743 TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:
+    1. expand_dim
+gemma2_2b 8 10240 peak-w 0.743 TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:
+    1. expand_dim
+gemma2_2b 8 12288 peak-w 0.743 TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:
+    1. expand_dim
+gemma2_2b 8 14336 peak-w 0.743 TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:
+    1. expand_dim
+gemma2_2b 8 16384 peak-w 0.743 TypeError: expand_dims(): incompatible function arguments. The following argument types are supported:
+    1. expand_dim
+OUT gemma2_2b
+guard ok, peak wired 7.27 GiB, exit 0

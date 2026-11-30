@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Results at ballast 4 GiB, load x1.5.}
+\label{tab:main_b4_l1.5}
+\begin{tabular}{lrrrrrr}
+\toprule
+Policy & $n$ & SLO attain. [95\% CI] & p95 TTFT (ms) & goodput (tok/s) & shed/err & trunc. \\
+\midrule
+window4096 & 5 & 0.57 [0.45, 0.67] & 25654 & 75.6 & 0/0 & 0.02 \\
+unmanaged & 5 & 0.56 [0.47, 0.66] & 24471 & 75.7 & 0/0 & 0.00 \\
+fixedkv8 & 5 & 0.56 [0.45, 0.66] & 23304 & 76.4 & 0/0 & 0.00 \\
+static\_partition & 5 & 0.55 [0.39, 0.67] & 26183 & 75.5 & 0/0 & 0.00 \\
+load\_on\_demand & 5 & 0.50 [0.43, 0.57] & 36907 & 73.9 & 0/0 & 0.00 \\
+pressure\_aware\_tuned & 5 & 0.39 [0.23, 0.53] & 15966 & 76.7 & 9/0 & 0.00 \\
+pressure\_aware & 5 & 0.35 [0.19, 0.52] & 16552 & 76.3 & 8/0 & 0.00 \\
+edf\_cap2 & 5 & 0.26 [0.16, 0.37] & 23219 & 76.0 & 0/0 & 0.00 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,44 @@
+W0 model check: {"panic1": {"predicted": 15.313, "observed": 14.89, "error": 0.423}, "panic3": {"predicted": 14.367, "observed": 14.88, "error": -0.513}, "W0_pass": true, "k": {"router": 1.326, "extractor": 1.285, "summarizer": 1.285, "reasoner": 1.243}}
+0/720
+60/720
+120/720
+180/720
+240/720
+300/720
+360/720
+420/720
+480/720
+540/720
+600/720
+660/720
+-> results/sim_wired_crash_conv_r0.45_s0.71_EXPLORATORY_V2_failed.csv
+
+crash share by policy x threshold (pooled over ballast and seeds):
+T                     14.50  14.81  14.88
+pol_delta                                
+edf_cap2               0.00    0.0  0.000
+pressure_aware_tuned   0.00    0.0  0.000
+unmanaged              0.15    0.1  0.025
+wired_gate d=0.0       0.00    0.0  0.000
+wired_gate d=0.15      0.00    0.0  0.000
+wired_gate d=0.3       0.00    0.0  0.000
+
+crash share by policy x ballast (pooled over thresholds and seeds):
+ballast               4.25  5.25  5.75  6.25   6.75
+pol_delta                                          
+edf_cap2               0.0   0.0   0.0   0.0  0.000
+pressure_aware_tuned   0.0   0.0   0.0   0.0  0.000
+unmanaged              0.0   0.0   0.0   0.0  0.458
+wired_gate d=0.0       0.0   0.0   0.0   0.0  0.000
+wired_gate d=0.15      0.0   0.0   0.0   0.0  0.000
+wired_gate d=0.3       0.0   0.0   0.0   0.0  0.000
+
+mean SLO by policy x ballast (crash = lost requests):
+ballast                4.25   5.25   5.75   6.25   6.75
+pol_delta                                              
+edf_cap2              0.805  0.805  0.805  0.805  0.805
+pressure_aware_tuned  0.887  0.885  0.883  0.869  0.805
+unmanaged             0.907  0.907  0.907  0.907  0.633
+wired_gate d=0.0      0.907  0.887  0.877  0.822  0.809
+wired_gate d=0.15     0.907  0.887  0.885  0.850  0.821
+wired_gate d=0.3      0.907  0.887  0.889  0.869  0.821

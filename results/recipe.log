@@ -1,0 +1,23 @@
+recipe start Mon Oct  5 22:27:53 IST 2026
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp04_recipe_router_1791219475.csv
+ctx=  8192 bits=16 mean_nll=2.8533 ppl=17.345
+ctx=  8192 bits= 8 mean_nll=2.8622 ppl=17.499
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp04_recipe_extractor_1791219636.csv
+ctx=  8192 bits=16 mean_nll=2.3322 ppl=10.300
+ctx=  8192 bits= 8 mean_nll=2.3325 ppl=10.304
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp04_recipe_summarizer_1791219775.csv
+ctx=  8192 bits=16 mean_nll=2.7204 ppl=15.187
+ctx=  8192 bits= 8 mean_nll=2.7400 ppl=15.488
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp04_recipe_reasoner_1791219979.csv
+ctx=  8192 bits=16 mean_nll=2.4203 ppl=11.249
+ctx=  8192 bits= 8 mean_nll=2.4240 ppl=11.291
+recipe nll done Mon Oct  5 22:43:59 IST 2026
+router     acc16=0.410 acc8=0.430 diff=+0.020 discordant=14/20 p=0.392
+extractor  acc16=0.423 acc8=0.423 diff=+0.000 discordant=1/1 p=1.000
+summarizer acc16=0.530 acc8=0.540 diff=+0.010 discordant=9/12 p=0.664
+reasoner   acc16=0.637 acc8=0.633 diff=-0.003 discordant=3/2 p=1.000
+OUT /Users/USER/Desktop/quantum hypothesis/results/exp07_mmlu_summary_step256.csv
+recipe mmlu done Mon Oct  5 22:55:25 IST 2026
+[b5_c8192] n=2 err=0 ttft_ms=[6040.485750003427, 6021.56858399394] abort=False  avail_gib=1.70
+[b5_c16384] n=2 err=0 ttft_ms=[14821.473083000456, 15366.910333003034] abort=False  avail_gib=1.89
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp01_recipe_fp16_1791221125

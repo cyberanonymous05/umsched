@@ -1,0 +1,9 @@
+policy,slo,worst,crash,p95_ms
+static_partition,0.357,0.0,0.15,29567.856
+window4096,0.352,0.0,0.158,29642.149
+unmanaged,0.343,0.0,0.217,25323.267
+edf_cap2,0.335,0.0,0.05,38920.718
+fixedkv8,0.33,0.0,0.092,45725.15
+pressure_aware_tuned,0.326,0.0,0.033,13019.51
+pressure_aware,0.306,0.0,0.0,13813.618
+load_on_demand,0.296,0.0,0.0,58416.825

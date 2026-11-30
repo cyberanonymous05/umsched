@@ -1,0 +1,201 @@
+{
+ "critical": {
+  "A": {
+   "longest_critical_s": 0.0,
+   "longest_sample_gap_s": 0.2956494170066435
+  },
+  "Boff": {
+   "longest_critical_s": 0.0,
+   "longest_sample_gap_s": 0.2795086659898516
+  },
+  "Bon": {
+   "longest_critical_s": 0.0,
+   "longest_sample_gap_s": 0.6298450419853907
+  },
+  "C": {
+   "longest_critical_s": 0.5327984169998672,
+   "longest_sample_gap_s": 0.842849540989846
+  },
+  "D": {
+   "longest_critical_s": 1.983137875009561,
+   "longest_sample_gap_s": 0.9551420829957351
+  }
+ },
+ "margin_active": {
+  "A": {
+   "samples": 7619,
+   "swapout_only": 0.0,
+   "repaired": 0.0
+  },
+  "Boff": {
+   "samples": 3693,
+   "swapout_only": 0.0,
+   "repaired": 0.0
+  },
+  "Bon": {
+   "samples": 3772,
+   "swapout_only": 0.0021208907741251328,
+   "repaired": 0.015906680805938492
+  },
+  "C": {
+   "samples": 7694,
+   "swapout_only": 0.04782947751494671,
+   "repaired": 0.15674551598648298
+  },
+  "D": {
+   "samples": 5768,
+   "swapout_only": 0.09500693481276005,
+   "repaired": 0.33044382801664357
+  }
+ },
+ "browser_unmanaged": {
+  "slo_offered": {
+   "n": 5,
+   "mean": -0.043293051805291194,
+   "lo": -0.11568642216559599,
+   "hi": 0.029100318555013605,
+   "lower_in": 3,
+   "higher_in": 0
+  },
+  "slo_decode": {
+   "n": 5,
+   "mean": -0.05768115753479609,
+   "lo": -0.16025148328082067,
+   "hi": 0.044889168211228486,
+   "lower_in": 3,
+   "higher_in": 1
+  },
+  "e2e_p95": {
+   "n": 5,
+   "mean": 2.1623542099312183,
+   "lo": -1.0980513029999837,
+   "hi": 5.42275972286242,
+   "lower_in": 0,
+   "higher_in": 5
+  },
+  "decode_ratio_pooled": 1.1627408197517093,
+  "decode_ratio_by_seed": {
+   "11": 1.0518114851491687,
+   "12": 1.190978898106765,
+   "13": 1.1925906442478411,
+   "14": 1.0424008627634942,
+   "15": 1.4782545846220656
+  }
+ },
+ "browser_gib": {
+  "median": 3.353,
+  "min": 3.35,
+  "max": 3.482
+ },
+ "unmanaged_vs_earlier_session": {
+  "A": {
+   "metric": "chain_slo",
+   "new": 0.8454545454545455,
+   "earlier": 0.8454545454545455,
+   "diff_n": 5,
+   "diff_mean": 0.0,
+   "diff_lo": 0.0,
+   "diff_hi": 0.0,
+   "diff_lower_in": 0,
+   "diff_higher_in": 0,
+   "e2e_p50": {
+    "n": 5,
+    "mean": -0.4041224154105304,
+    "lo": -1.0950778144963058,
+    "hi": 0.2868329836752451,
+    "lower_in": 4,
+    "higher_in": 1
+   }
+  },
+  "Boff": {
+   "metric": "slo_offered",
+   "new": 0.8437112462766413,
+   "earlier": 0.8284278738421909,
+   "diff_n": 5,
+   "diff_mean": 0.015283372434450326,
+   "diff_lo": -0.0035864920361165092,
+   "diff_hi": 0.03415323690501716,
+   "diff_lower_in": 0,
+   "diff_higher_in": 3,
+   "e2e_p50": {
+    "n": 5,
+    "mean": -0.1113111946702702,
+    "lo": -0.2683386975871151,
+    "hi": 0.04571630824657469,
+    "lower_in": 4,
+    "higher_in": 1
+   }
+  },
+  "Bon": {
+   "metric": "slo_offered",
+   "new": 0.80041819447135,
+   "earlier": 0.8108100745547002,
+   "diff_n": 5,
+   "diff_mean": -0.010391880083350147,
+   "diff_lo": -0.06520442009504393,
+   "diff_hi": 0.04442065992834364,
+   "diff_lower_in": 1,
+   "diff_higher_in": 2,
+   "e2e_p50": {
+    "n": 5,
+    "mean": 0.4798832719796337,
+    "lo": -0.8933980250450653,
+    "hi": 1.8531645690043328,
+    "lower_in": 3,
+    "higher_in": 2
+   }
+  },
+  "C": {
+   "metric": "chain_slo",
+   "new": 0.8454545454545455,
+   "earlier": 0.8232323232323232,
+   "diff_n": 5,
+   "diff_mean": 0.022222222222222233,
+   "diff_lo": -0.03947655789328432,
+   "diff_hi": 0.08392100233772878,
+   "diff_lower_in": 0,
+   "diff_higher_in": 1,
+   "e2e_p50": {
+    "n": 5,
+    "mean": -0.1365027294930769,
+    "lo": -0.3163873934264695,
+    "hi": 0.043381934440315656,
+    "lower_in": 5,
+    "higher_in": 0
+   }
+  },
+  "D": {
+   "metric": "slo_offered",
+   "new": 0.8353244255663288,
+   "earlier": 0.8144532821906483,
+   "diff_n": 5,
+   "diff_mean": 0.020871143375680568,
+   "diff_lo": -0.014616595639685741,
+   "diff_hi": 0.056358882391046874,
+   "diff_lower_in": 0,
+   "diff_higher_in": 2,
+   "e2e_p50": {
+    "n": 5,
+    "mean": 0.011668212644872344,
+    "lo": -0.2377759456701968,
+    "hi": 0.2611123709599415,
+    "lower_in": 2,
+    "higher_in": 3
+   }
+  }
+ },
+ "power": {
+  "samples": 1692,
+  "thermal_levels": {
+   "0": 1692
+  },
+  "ns_levels": {
+   "0": 1692
+  },
+  "ac_all": true,
+  "lowpower_all_zero": true
+ },
+ "offered_requests_azure": 1687,
+ "served_requests_azure": 1683,
+ "shed": 4
+}

@@ -1,0 +1,171 @@
+env {"macos": "27.2.1", "build": "26B131", "power": {"source": "AC Power", "battery_pct": 100, "lowpowermode": 0}, "thermal": 0, "mlx": "0.32.3"}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (262210 > 131072). Running this sequence through the model will result in indexing errors
+router calibrated 12s peak 2.39 GiB wired 2.45
+router 0 fp16=2.429 ctrl_u4g64=+3.705 had4=+0.525 kvq_u=-0.002 kvq_nl=-0.020 kvq_nl_noout=-0.025 (14s)
+router 1 fp16=1.513 ctrl_u4g64=+4.519 had4=+0.643 kvq_u=-0.036 kvq_nl=+0.006 kvq_nl_noout=+0.091 (14s)
+router 2 fp16=3.606 ctrl_u4g64=+3.831 had4=+0.418 kvq_u=+0.026 kvq_nl=+0.023 kvq_nl_noout=-0.024 (14s)
+router 3 fp16=4.079 ctrl_u4g64=+3.603 had4=+0.779 kvq_u=+0.022 kvq_nl=+0.021 kvq_nl_noout=-0.088 (14s)
+router 4 fp16=2.032 ctrl_u4g64=+6.038 had4=+0.985 kvq_u=+0.016 kvq_nl=+0.102 kvq_nl_noout=+0.092 (14s)
+router 5 fp16=3.055 ctrl_u4g64=+3.421 had4=+0.467 kvq_u=+0.025 kvq_nl=-0.000 kvq_nl_noout=+0.070 (14s)
+router 6 fp16=2.934 ctrl_u4g64=+4.385 had4=+1.970 kvq_u=+0.033 kvq_nl=+0.030 kvq_nl_noout=+0.025 (14s)
+router 7 fp16=2.098 ctrl_u4g64=+5.165 had4=+0.507 kvq_u=+0.008 kvq_nl=+0.020 kvq_nl_noout=-0.013 (14s)
+router 8 fp16=2.837 ctrl_u4g64=+4.278 had4=+1.454 kvq_u=+0.018 kvq_nl=+0.087 kvq_nl_noout=+0.089 (14s)
+router 9 fp16=2.532 ctrl_u4g64=+4.172 had4=+1.564 kvq_u=+0.037 kvq_nl=+0.054 kvq_nl_noout=+0.176 (14s)
+router 10 fp16=2.803 ctrl_u4g64=+4.277 had4=+1.456 kvq_u=-0.030 kvq_nl=+0.036 kvq_nl_noout=+0.133 (14s)
+router 11 fp16=2.819 ctrl_u4g64=+4.946 had4=+1.029 kvq_u=+0.048 kvq_nl=-0.001 kvq_nl_noout=+0.124 (14s)
+router 12 fp16=2.866 ctrl_u4g64=+2.852 had4=+0.345 kvq_u=+0.008 kvq_nl=+0.032 kvq_nl_noout=+0.032 (14s)
+router 13 fp16=3.818 ctrl_u4g64=+3.851 had4=+1.505 kvq_u=-0.062 kvq_nl=-0.008 kvq_nl_noout=-0.070 (14s)
+router 14 fp16=2.851 ctrl_u4g64=+4.448 had4=+1.158 kvq_u=+0.041 kvq_nl=+0.007 kvq_nl_noout=+0.071 (14s)
+router 15 fp16=3.014 ctrl_u4g64=+3.917 had4=+0.576 kvq_u=-0.028 kvq_nl=+0.002 kvq_nl_noout=+0.094 (14s)
+router 16 fp16=2.951 ctrl_u4g64=+4.104 had4=+1.076 kvq_u=+0.031 kvq_nl=+0.060 kvq_nl_noout=+0.232 (14s)
+router 17 fp16=2.622 ctrl_u4g64=+5.211 had4=+2.299 kvq_u=-0.042 kvq_nl=+0.047 kvq_nl_noout=+0.386 (14s)
+router 18 fp16=3.472 ctrl_u4g64=+4.404 had4=+0.489 kvq_u=+0.017 kvq_nl=-0.030 kvq_nl_noout=+0.224 (14s)
+router 19 fp16=2.781 ctrl_u4g64=+4.571 had4=+2.147 kvq_u=+0.032 kvq_nl=+0.059 kvq_nl_noout=+0.086 (14s)
+router passkey 0 fp16=1 had4=0 kvq_nl=1
+router passkey 1 fp16=1 had4=1 kvq_nl=1
+router passkey 2 fp16=1 had4=0 kvq_nl=1
+router passkey 3 fp16=1 had4=0 kvq_nl=1
+router passkey 4 fp16=1 had4=1 kvq_nl=1
+router passkey 5 fp16=1 had4=1 kvq_nl=1
+router passkey 6 fp16=1 had4=1 kvq_nl=1
+router passkey 7 fp16=1 had4=0 kvq_nl=1
+router passkey 8 fp16=1 had4=0 kvq_nl=1
+router passkey 9 fp16=1 had4=0 kvq_nl=1
+router passkey 10 fp16=1 had4=1 kvq_nl=1
+router passkey 11 fp16=1 had4=1 kvq_nl=1
+router passkey 12 fp16=1 had4=1 kvq_nl=1
+router passkey 13 fp16=1 had4=0 kvq_nl=1
+router passkey 14 fp16=1 had4=0 kvq_nl=1
+router passkey 15 fp16=1 had4=0 kvq_nl=1
+router passkey 16 fp16=1 had4=1 kvq_nl=1
+router passkey 17 fp16=1 had4=1 kvq_nl=1
+router passkey 18 fp16=1 had4=1 kvq_nl=1
+router passkey 19 fp16=1 had4=1 kvq_nl=1
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (252725 > 131072). Running this sequence through the model will result in indexing errors
+extractor calibrated 10s peak 2.52 GiB wired 2.45
+extractor 0 fp16=1.230 ctrl_u4g64=+0.169 had4=+0.066 kvq_u=+0.024 kvq_nl=+0.033 kvq_nl_noout=+0.231 (13s)
+extractor 1 fp16=2.160 ctrl_u4g64=+0.261 had4=+0.192 kvq_u=-0.007 kvq_nl=-0.007 kvq_nl_noout=+0.214 (13s)
+extractor 2 fp16=2.306 ctrl_u4g64=+0.213 had4=+0.156 kvq_u=+0.027 kvq_nl=-0.018 kvq_nl_noout=+0.326 (13s)
+extractor 3 fp16=3.113 ctrl_u4g64=+0.095 had4=+0.164 kvq_u=-0.018 kvq_nl=-0.025 kvq_nl_noout=+0.210 (13s)
+extractor 4 fp16=1.877 ctrl_u4g64=+0.141 had4=+0.144 kvq_u=+0.079 kvq_nl=-0.040 kvq_nl_noout=+0.277 (13s)
+extractor 5 fp16=1.699 ctrl_u4g64=+0.085 had4=+0.108 kvq_u=-0.038 kvq_nl=+0.028 kvq_nl_noout=+0.130 (13s)
+extractor 6 fp16=2.837 ctrl_u4g64=+0.239 had4=+0.167 kvq_u=+0.003 kvq_nl=+0.010 kvq_nl_noout=+0.373 (13s)
+extractor 7 fp16=2.220 ctrl_u4g64=+0.091 had4=+0.188 kvq_u=+0.064 kvq_nl=+0.060 kvq_nl_noout=+0.438 (13s)
+extractor 8 fp16=2.616 ctrl_u4g64=+0.148 had4=+0.092 kvq_u=+0.014 kvq_nl=-0.015 kvq_nl_noout=+0.399 (13s)
+extractor 9 fp16=2.834 ctrl_u4g64=+0.090 had4=-0.012 kvq_u=-0.004 kvq_nl=+0.005 kvq_nl_noout=+0.153 (13s)
+extractor 10 fp16=2.626 ctrl_u4g64=+0.164 had4=+0.055 kvq_u=+0.007 kvq_nl=-0.018 kvq_nl_noout=+0.411 (13s)
+extractor 11 fp16=1.528 ctrl_u4g64=+0.146 had4=+0.048 kvq_u=+0.010 kvq_nl=+0.016 kvq_nl_noout=+0.163 (13s)
+extractor 12 fp16=1.569 ctrl_u4g64=+0.154 had4=+0.186 kvq_u=+0.024 kvq_nl=+0.072 kvq_nl_noout=+0.148 (13s)
+extractor 13 fp16=2.724 ctrl_u4g64=+0.345 had4=+0.135 kvq_u=+0.032 kvq_nl=-0.053 kvq_nl_noout=+0.508 (13s)
+extractor 14 fp16=3.128 ctrl_u4g64=+0.199 had4=+0.121 kvq_u=+0.037 kvq_nl=+0.018 kvq_nl_noout=+0.326 (13s)
+extractor 15 fp16=2.589 ctrl_u4g64=+0.163 had4=+0.155 kvq_u=+0.016 kvq_nl=+0.013 kvq_nl_noout=+0.245 (13s)
+extractor 16 fp16=2.147 ctrl_u4g64=+0.251 had4=+0.160 kvq_u=+0.005 kvq_nl=-0.003 kvq_nl_noout=+0.354 (13s)
+extractor 17 fp16=2.530 ctrl_u4g64=+0.157 had4=+0.155 kvq_u=+0.014 kvq_nl=+0.006 kvq_nl_noout=+0.255 (13s)
+extractor 18 fp16=2.628 ctrl_u4g64=+0.208 had4=+0.088 kvq_u=-0.004 kvq_nl=+0.004 kvq_nl_noout=+0.417 (12s)
+extractor 19 fp16=2.276 ctrl_u4g64=+0.109 had4=+0.143 kvq_u=-0.000 kvq_nl=+0.045 kvq_nl_noout=+0.387 (13s)
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+extractor passkey 0 fp16=1 had4=1 kvq_nl=1
+extractor passkey 1 fp16=1 had4=1 kvq_nl=1
+extractor passkey 2 fp16=1 had4=1 kvq_nl=1
+extractor passkey 3 fp16=1 had4=1 kvq_nl=1
+extractor passkey 4 fp16=1 had4=1 kvq_nl=1
+extractor passkey 5 fp16=1 had4=1 kvq_nl=1
+extractor passkey 6 fp16=1 had4=1 kvq_nl=1
+extractor passkey 7 fp16=1 had4=1 kvq_nl=1
+extractor passkey 8 fp16=1 had4=1 kvq_nl=1
+extractor passkey 9 fp16=1 had4=1 kvq_nl=1
+extractor passkey 10 fp16=1 had4=1 kvq_nl=1
+extractor passkey 11 fp16=1 had4=1 kvq_nl=1
+extractor passkey 12 fp16=1 had4=1 kvq_nl=1
+extractor passkey 13 fp16=1 had4=1 kvq_nl=1
+extractor passkey 14 fp16=1 had4=1 kvq_nl=1
+extractor passkey 15 fp16=1 had4=1 kvq_nl=1
+extractor passkey 16 fp16=1 had4=1 kvq_nl=1
+extractor passkey 17 fp16=1 had4=1 kvq_nl=1
+extractor passkey 18 fp16=1 had4=1 kvq_nl=1
+extractor passkey 19 fp16=1 had4=1 kvq_nl=1
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (262210 > 131072). Running this sequence through the model will result in indexing errors
+summarizer calibrated 17s peak 3.33 GiB wired 2.20
+summarizer 0 fp16=2.085 ctrl_u4g64=+3.808 had4=+0.038 kvq_u=-0.040 kvq_nl=+0.061 kvq_nl_noout=+0.184 (23s)
+summarizer 1 fp16=1.568 ctrl_u4g64=+3.238 had4=+0.563 kvq_u=-0.077 kvq_nl=+0.096 kvq_nl_noout=+0.111 (23s)
+summarizer 2 fp16=3.561 ctrl_u4g64=+3.716 had4=+0.274 kvq_u=+0.032 kvq_nl=-0.084 kvq_nl_noout=+0.241 (23s)
+summarizer 3 fp16=3.376 ctrl_u4g64=+3.759 had4=+0.174 kvq_u=-0.025 kvq_nl=+0.041 kvq_nl_noout=+0.174 (23s)
+summarizer 4 fp16=2.101 ctrl_u4g64=+4.363 had4=-0.004 kvq_u=+0.103 kvq_nl=-0.067 kvq_nl_noout=+0.254 (23s)
+summarizer 5 fp16=2.921 ctrl_u4g64=+3.116 had4=+0.320 kvq_u=+0.005 kvq_nl=-0.026 kvq_nl_noout=+0.335 (23s)
+summarizer 6 fp16=3.271 ctrl_u4g64=+3.630 had4=-0.131 kvq_u=-0.032 kvq_nl=+0.082 kvq_nl_noout=+0.187 (23s)
+summarizer 7 fp16=2.246 ctrl_u4g64=+3.808 had4=-0.007 kvq_u=+0.033 kvq_nl=+0.035 kvq_nl_noout=+0.092 (23s)
+summarizer 8 fp16=2.628 ctrl_u4g64=+4.346 had4=+0.130 kvq_u=-0.031 kvq_nl=+0.052 kvq_nl_noout=+0.537 (23s)
+summarizer 9 fp16=2.761 ctrl_u4g64=+3.738 had4=-0.056 kvq_u=-0.012 kvq_nl=+0.067 kvq_nl_noout=+0.274 (23s)
+summarizer 10 fp16=2.343 ctrl_u4g64=+3.837 had4=+0.102 kvq_u=-0.016 kvq_nl=+0.063 kvq_nl_noout=-0.015 (23s)
+summarizer 11 fp16=2.836 ctrl_u4g64=+3.678 had4=+0.316 kvq_u=+0.003 kvq_nl=+0.101 kvq_nl_noout=+0.359 (23s)
+summarizer 12 fp16=2.851 ctrl_u4g64=+2.750 had4=+0.169 kvq_u=-0.041 kvq_nl=+0.002 kvq_nl_noout=+0.310 (23s)
+summarizer 13 fp16=3.536 ctrl_u4g64=+3.133 had4=+0.443 kvq_u=-0.011 kvq_nl=-0.034 kvq_nl_noout=+0.053 (23s)
+summarizer 14 fp16=2.448 ctrl_u4g64=+3.750 had4=+0.263 kvq_u=+0.036 kvq_nl=+0.053 kvq_nl_noout=+0.370 (23s)
+summarizer 15 fp16=3.071 ctrl_u4g64=+3.890 had4=+0.509 kvq_u=+0.020 kvq_nl=+0.029 kvq_nl_noout=+0.204 (23s)
+summarizer 16 fp16=2.321 ctrl_u4g64=+3.814 had4=+0.506 kvq_u=-0.119 kvq_nl=-0.141 kvq_nl_noout=+0.360 (23s)
+summarizer 17 fp16=2.594 ctrl_u4g64=+3.273 had4=+0.119 kvq_u=+0.009 kvq_nl=+0.131 kvq_nl_noout=+0.029 (23s)
+summarizer 18 fp16=3.129 ctrl_u4g64=+4.395 had4=+0.314 kvq_u=-0.011 kvq_nl=+0.040 kvq_nl_noout=+0.363 (23s)
+summarizer 19 fp16=2.810 ctrl_u4g64=+3.365 had4=-0.008 kvq_u=-0.036 kvq_nl=-0.005 kvq_nl_noout=+0.075 (23s)
+summarizer passkey 0 fp16=1 had4=1 kvq_nl=1
+summarizer passkey 1 fp16=1 had4=1 kvq_nl=1
+summarizer passkey 2 fp16=1 had4=1 kvq_nl=1
+summarizer passkey 3 fp16=1 had4=1 kvq_nl=1
+summarizer passkey 4 fp16=1 had4=1 kvq_nl=1
+summarizer passkey 5 fp16=1 had4=1 kvq_nl=1
+summarizer passkey 6 fp16=1 had4=1 kvq_nl=1
+summarizer passkey 7 fp16=1 had4=1 kvq_nl=1
+summarizer passkey 8 fp16=1 had4=0 kvq_nl=1
+summarizer passkey 9 fp16=1 had4=0 kvq_nl=1
+summarizer passkey 10 fp16=1 had4=1 kvq_nl=1
+summarizer passkey 11 fp16=1 had4=1 kvq_nl=1
+summarizer passkey 12 fp16=1 had4=1 kvq_nl=1
+summarizer passkey 13 fp16=1 had4=1 kvq_nl=1
+summarizer passkey 14 fp16=1 had4=1 kvq_nl=1
+summarizer passkey 15 fp16=1 had4=1 kvq_nl=1
+summarizer passkey 16 fp16=1 had4=1 kvq_nl=1
+summarizer passkey 17 fp16=1 had4=1 kvq_nl=1
+summarizer passkey 18 fp16=1 had4=1 kvq_nl=1
+summarizer passkey 19 fp16=1 had4=1 kvq_nl=1
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (262210 > 131072). Running this sequence through the model will result in indexing errors
+reasoner calibrated 31s peak 5.85 GiB wired 2.12
+reasoner 0 fp16=2.532 ctrl_u4g64=+0.358 had4=-0.018 kvq_u=-0.041 kvq_nl=-0.036 kvq_nl_noout=+0.013 (50s)
+reasoner 1 fp16=1.285 ctrl_u4g64=+0.209 had4=+0.061 kvq_u=-0.012 kvq_nl=+0.012 kvq_nl_noout=+0.077 (50s)
+reasoner 2 fp16=3.075 ctrl_u4g64=+0.263 had4=+0.047 kvq_u=-0.004 kvq_nl=-0.007 kvq_nl_noout=+0.182 (50s)
+reasoner 3 fp16=3.349 ctrl_u4g64=+0.062 had4=-0.033 kvq_u=-0.006 kvq_nl=-0.069 kvq_nl_noout=-0.003 (50s)
+reasoner 4 fp16=1.648 ctrl_u4g64=+0.217 had4=-0.021 kvq_u=+0.058 kvq_nl=+0.069 kvq_nl_noout=+0.040 (50s)
+reasoner 5 fp16=2.424 ctrl_u4g64=+0.290 had4=+0.073 kvq_u=-0.005 kvq_nl=+0.002 kvq_nl_noout=+0.015 (49s)
+reasoner 6 fp16=2.843 ctrl_u4g64=+0.349 had4=+0.102 kvq_u=+0.068 kvq_nl=-0.005 kvq_nl_noout=+0.118 (49s)
+reasoner 7 fp16=1.819 ctrl_u4g64=+0.084 had4=-0.036 kvq_u=-0.021 kvq_nl=-0.001 kvq_nl_noout=+0.065 (49s)
+reasoner 8 fp16=2.340 ctrl_u4g64=+0.300 had4=-0.061 kvq_u=+0.026 kvq_nl=+0.148 kvq_nl_noout=+0.259 (49s)
+reasoner 9 fp16=2.027 ctrl_u4g64=+0.518 had4=+0.144 kvq_u=-0.006 kvq_nl=+0.072 kvq_nl_noout=+0.150 (49s)
+reasoner 10 fp16=2.303 ctrl_u4g64=+0.104 had4=-0.026 kvq_u=-0.015 kvq_nl=+0.013 kvq_nl_noout=+0.073 (49s)
+reasoner 11 fp16=2.815 ctrl_u4g64=+0.388 had4=-0.077 kvq_u=-0.070 kvq_nl=-0.015 kvq_nl_noout=-0.157 (50s)
+reasoner 12 fp16=2.748 ctrl_u4g64=+0.346 had4=-0.066 kvq_u=-0.026 kvq_nl=+0.029 kvq_nl_noout=-0.004 (49s)
+reasoner 13 fp16=3.389 ctrl_u4g64=+0.422 had4=+0.003 kvq_u=-0.005 kvq_nl=+0.014 kvq_nl_noout=+0.102 (49s)
+reasoner 14 fp16=2.162 ctrl_u4g64=+0.549 had4=-0.016 kvq_u=+0.066 kvq_nl=+0.007 kvq_nl_noout=+0.112 (49s)
+reasoner 15 fp16=2.871 ctrl_u4g64=+0.132 had4=-0.033 kvq_u=+0.026 kvq_nl=+0.044 kvq_nl_noout=+0.068 (49s)
+reasoner 16 fp16=1.850 ctrl_u4g64=+0.536 had4=+0.017 kvq_u=+0.053 kvq_nl=+0.015 kvq_nl_noout=+0.253 (49s)
+reasoner 17 fp16=2.069 ctrl_u4g64=+0.157 had4=+0.046 kvq_u=+0.021 kvq_nl=-0.000 kvq_nl_noout=+0.280 (49s)
+reasoner 18 fp16=2.552 ctrl_u4g64=+0.406 had4=+0.071 kvq_u=+0.048 kvq_nl=+0.030 kvq_nl_noout=+0.169 (49s)
+reasoner 19 fp16=2.278 ctrl_u4g64=+0.498 had4=+0.075 kvq_u=+0.027 kvq_nl=-0.095 kvq_nl_noout=+0.161 (49s)
+reasoner passkey 0 fp16=1 had4=1 kvq_nl=1
+reasoner passkey 1 fp16=1 had4=1 kvq_nl=1
+reasoner passkey 2 fp16=1 had4=1 kvq_nl=1
+reasoner passkey 3 fp16=1 had4=1 kvq_nl=1
+reasoner passkey 4 fp16=1 had4=1 kvq_nl=1
+reasoner passkey 5 fp16=1 had4=1 kvq_nl=1
+reasoner passkey 6 fp16=1 had4=1 kvq_nl=1
+reasoner passkey 7 fp16=1 had4=1 kvq_nl=1
+reasoner passkey 8 fp16=1 had4=1 kvq_nl=1
+reasoner passkey 9 fp16=1 had4=1 kvq_nl=1
+reasoner passkey 10 fp16=1 had4=1 kvq_nl=1
+reasoner passkey 11 fp16=1 had4=1 kvq_nl=1
+reasoner passkey 12 fp16=1 had4=1 kvq_nl=1
+reasoner passkey 13 fp16=1 had4=1 kvq_nl=1
+reasoner passkey 14 fp16=1 had4=1 kvq_nl=1
+reasoner passkey 15 fp16=1 had4=1 kvq_nl=1
+reasoner passkey 16 fp16=1 had4=1 kvq_nl=1
+reasoner passkey 17 fp16=1 had4=1 kvq_nl=1
+reasoner passkey 18 fp16=1 had4=1 kvq_nl=1
+reasoner passkey 19 fp16=1 had4=1 kvq_nl=1
+OUT

@@ -1,0 +1,11 @@
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 5110.85it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+router     weights=0.31GB prefill=8525 tok/s dec_ms={'512': 3.9722619680724938, '2048': 5.401560734057096, '6144': 10.45199423403206, '12288': 16.42740692555077} workspace=0.55GB
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 3065.64it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (288937 > 131072). Running this sequence through the model will result in indexing errors
+extractor  weights=0.65GB prefill=5641 tok/s dec_ms={'512': 6.800163563832726, '2048': 7.951493797860321, '6144': 11.88721763829814, '12288': 11.007039893635746} workspace=0.59GB
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+summarizer weights=0.90GB prefill=3731 tok/s dec_ms={'512': 9.198664893622837, '2048': 10.667428191482031, '6144': 15.047785457449827, '12288': 21.249986712760762} workspace=0.53GB
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+reasoner   weights=2.11GB prefill=1479 tok/s dec_ms={'512': 20.638232723421368, '2048': 22.76190779785464, '6144': 27.75122960638134, '12288': 35.31296719149318} workspace=0.49GB
+wrote results/calibration.json

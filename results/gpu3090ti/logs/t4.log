@@ -1,0 +1,85 @@
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+router     w= 0 full=2.432 window=2.507 trunc=2.375 sink=2.384
+router     w= 1 full=1.505 window=2.479 trunc=1.502 sink=1.503
+router     w= 2 full=3.629 window=4.136 trunc=3.628 sink=3.624
+router     w= 3 full=4.069 window=4.239 trunc=3.981 sink=3.969
+router     w= 4 full=2.049 window=2.824 trunc=2.124 sink=2.134
+router     w= 5 full=3.055 window=3.938 trunc=3.068 sink=3.037
+router     w= 6 full=2.974 window=3.931 trunc=3.034 sink=3.052
+router     w= 7 full=2.099 window=2.565 trunc=2.118 sink=2.108
+router     w= 8 full=2.864 window=3.313 trunc=2.884 sink=2.879
+router     w= 9 full=2.581 window=3.555 trunc=2.798 sink=2.787
+router     w=10 full=2.679 window=3.899 trunc=2.685 sink=2.679
+router     w=11 full=2.826 window=3.090 trunc=2.782 sink=2.777
+router     w=12 full=2.855 window=3.119 trunc=2.990 sink=2.973
+router     w=13 full=3.864 window=4.102 trunc=3.871 sink=3.851
+router     w=14 full=2.912 window=3.424 trunc=2.896 sink=2.908
+router     w=15 full=3.041 window=3.523 trunc=3.262 sink=3.242
+router     w=16 full=2.991 window=3.180 trunc=3.054 sink=3.085
+router     w=17 full=2.611 window=2.779 trunc=2.555 sink=2.538
+router     w=18 full=3.465 window=3.903 trunc=3.453 sink=3.469
+router     w=19 full=2.817 window=3.716 trunc=2.881 sink=2.884
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (288937 > 131072). Running this sequence through the model will result in indexing errors
+extractor  w= 0 full=1.234 window=3.033 trunc=1.251 sink=1.251
+extractor  w= 1 full=2.210 window=3.916 trunc=2.156 sink=2.172
+extractor  w= 2 full=2.347 window=4.079 trunc=2.270 sink=2.271
+extractor  w= 3 full=3.120 window=4.358 trunc=3.043 sink=3.052
+extractor  w= 4 full=1.898 window=4.849 trunc=1.860 sink=1.858
+extractor  w= 5 full=1.711 window=3.683 trunc=1.776 sink=1.776
+extractor  w= 6 full=2.859 window=4.516 trunc=2.825 sink=2.825
+extractor  w= 7 full=2.236 window=4.780 trunc=2.195 sink=2.195
+extractor  w= 8 full=2.634 window=3.589 trunc=2.643 sink=2.579
+extractor  w= 9 full=2.832 window=4.594 trunc=2.782 sink=2.779
+extractor  w=10 full=2.663 window=4.905 trunc=2.648 sink=2.636
+extractor  w=11 full=1.546 window=4.145 trunc=1.526 sink=1.512
+extractor  w=12 full=1.577 window=3.187 trunc=1.846 sink=1.845
+extractor  w=13 full=2.780 window=4.617 trunc=2.806 sink=2.821
+extractor  w=14 full=3.124 window=5.358 trunc=3.090 sink=3.088
+extractor  w=15 full=2.588 window=3.929 trunc=2.551 sink=2.552
+extractor  w=16 full=2.171 window=3.749 trunc=2.438 sink=2.446
+extractor  w=17 full=2.548 window=3.548 trunc=2.503 sink=2.507
+extractor  w=18 full=2.629 window=4.227 trunc=2.637 sink=2.629
+extractor  w=19 full=2.308 window=3.490 trunc=2.243 sink=2.257
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+summarizer w= 0 full=2.076 window=2.152 trunc=2.084 sink=2.083
+summarizer w= 1 full=1.557 window=2.169 trunc=1.543 sink=1.543
+summarizer w= 2 full=3.518 window=4.182 trunc=3.644 sink=3.623
+summarizer w= 3 full=3.364 window=3.481 trunc=3.386 sink=3.381
+summarizer w= 4 full=2.102 window=2.356 trunc=2.319 sink=2.286
+summarizer w= 5 full=2.910 window=3.174 trunc=2.921 sink=2.876
+summarizer w= 6 full=3.240 window=3.498 trunc=3.396 sink=3.335
+summarizer w= 7 full=2.231 window=2.527 trunc=2.208 sink=2.178
+summarizer w= 8 full=2.627 window=2.513 trunc=2.792 sink=2.762
+summarizer w= 9 full=2.701 window=2.771 trunc=2.580 sink=2.573
+summarizer w=10 full=2.313 window=3.091 trunc=2.266 sink=2.264
+summarizer w=11 full=2.841 window=3.090 trunc=2.900 sink=2.882
+summarizer w=12 full=2.828 window=2.712 trunc=3.238 sink=3.193
+summarizer w=13 full=3.509 window=3.583 trunc=3.615 sink=3.582
+summarizer w=14 full=2.451 window=2.491 trunc=2.486 sink=2.553
+summarizer w=15 full=3.110 window=3.341 trunc=3.255 sink=3.314
+summarizer w=16 full=2.244 window=2.566 trunc=2.265 sink=2.308
+summarizer w=17 full=2.565 window=2.579 trunc=2.645 sink=2.621
+summarizer w=18 full=3.138 window=3.075 trunc=3.160 sink=3.142
+summarizer w=19 full=2.765 window=3.458 trunc=2.886 sink=2.890
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+reasoner   w= 0 full=2.554 window=2.201 trunc=2.561 sink=2.527
+reasoner   w= 1 full=1.290 window=1.384 trunc=1.290 sink=1.294
+reasoner   w= 2 full=3.074 window=3.022 trunc=3.070 sink=3.078
+reasoner   w= 3 full=3.339 window=3.066 trunc=3.298 sink=3.301
+reasoner   w= 4 full=1.651 window=1.596 trunc=1.640 sink=1.623
+reasoner   w= 5 full=2.404 window=2.751 trunc=2.474 sink=2.491
+reasoner   w= 6 full=2.843 window=2.872 trunc=2.810 sink=2.814
+reasoner   w= 7 full=1.791 window=1.724 trunc=1.743 sink=1.754
+reasoner   w= 8 full=2.365 window=2.215 trunc=2.413 sink=2.424
+reasoner   w= 9 full=2.022 window=2.313 trunc=2.161 sink=2.176
+reasoner   w=10 full=2.241 window=2.472 trunc=2.311 sink=2.307
+reasoner   w=11 full=2.823 window=2.644 trunc=2.758 sink=2.747
+reasoner   w=12 full=2.712 window=2.581 trunc=2.823 sink=2.829
+reasoner   w=13 full=3.372 window=3.335 trunc=3.388 sink=3.398
+reasoner   w=14 full=2.192 window=2.186 trunc=2.113 sink=2.094
+reasoner   w=15 full=2.881 window=2.858 trunc=3.095 sink=3.078
+reasoner   w=16 full=1.870 window=2.046 trunc=1.879 sink=1.897
+reasoner   w=17 full=2.089 window=2.090 trunc=2.141 sink=2.145
+reasoner   w=18 full=2.587 window=2.625 trunc=2.597 sink=2.604
+reasoner   w=19 full=2.285 window=2.639 trunc=2.309 sink=2.315
+OUT /root/gpu3090_kit/code/results/exp09_window_anomaly.csv

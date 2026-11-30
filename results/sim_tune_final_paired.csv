@@ -1,0 +1,8 @@
+baseline,scenarios,mean_diff,scen_tuned_better,scen_tuned_worse,min_p
+unmanaged,15,0.0287,3,9,
+fixedkv8,15,0.0129,7,5,
+edf_cap2,15,0.0211,9,6,
+window4096,15,0.0287,3,9,
+static_partition,15,0.0287,3,9,
+load_on_demand,15,0.1686,15,0,
+pressure_aware,15,0.0611,12,0,

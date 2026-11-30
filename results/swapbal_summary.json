@@ -1,0 +1,614 @@
+{
+ "table": [
+  {
+   "mode": "swappable",
+   "ballast": 0.0,
+   "ctx": 2048,
+   "ttft_s": 1.258,
+   "decode_ms": 23.202,
+   "wired_max_gib": 7.25,
+   "swap_max_gib": 1.523,
+   "pressure_max": -1,
+   "n_cells": 1
+  },
+  {
+   "mode": "swappable",
+   "ballast": 0.0,
+   "ctx": 8192,
+   "ttft_s": 5.986,
+   "decode_ms": 30.275,
+   "wired_max_gib": 7.525,
+   "swap_max_gib": 1.681,
+   "pressure_max": -1,
+   "n_cells": 1
+  },
+  {
+   "mode": "swappable",
+   "ballast": 0.0,
+   "ctx": 16384,
+   "ttft_s": 14.972,
+   "decode_ms": 39.96,
+   "wired_max_gib": 9.108,
+   "swap_max_gib": 3.196,
+   "pressure_max": -1,
+   "n_cells": 1
+  },
+  {
+   "mode": "swappable",
+   "ballast": 2.0,
+   "ctx": 2048,
+   "ttft_s": 1.253,
+   "decode_ms": 23.204,
+   "wired_max_gib": 7.489,
+   "swap_max_gib": 3.149,
+   "pressure_max": -1,
+   "n_cells": 1
+  },
+  {
+   "mode": "swappable",
+   "ballast": 2.0,
+   "ctx": 8192,
+   "ttft_s": 5.988,
+   "decode_ms": 30.176,
+   "wired_max_gib": 7.472,
+   "swap_max_gib": 3.126,
+   "pressure_max": -1,
+   "n_cells": 1
+  },
+  {
+   "mode": "swappable",
+   "ballast": 2.0,
+   "ctx": 16384,
+   "ttft_s": 14.998,
+   "decode_ms": 39.937,
+   "wired_max_gib": 9.054,
+   "swap_max_gib": 3.165,
+   "pressure_max": -1,
+   "n_cells": 1
+  },
+  {
+   "mode": "swappable",
+   "ballast": 4.0,
+   "ctx": 2048,
+   "ttft_s": 1.253,
+   "decode_ms": 23.263,
+   "wired_max_gib": 7.463,
+   "swap_max_gib": 3.103,
+   "pressure_max": -1,
+   "n_cells": 1
+  },
+  {
+   "mode": "swappable",
+   "ballast": 4.0,
+   "ctx": 8192,
+   "ttft_s": 5.982,
+   "decode_ms": 30.181,
+   "wired_max_gib": 7.383,
+   "swap_max_gib": 3.095,
+   "pressure_max": -1,
+   "n_cells": 1
+  },
+  {
+   "mode": "swappable",
+   "ballast": 4.0,
+   "ctx": 16384,
+   "ttft_s": 14.864,
+   "decode_ms": 39.873,
+   "wired_max_gib": 9.063,
+   "swap_max_gib": 3.241,
+   "pressure_max": -1,
+   "n_cells": 1
+  },
+  {
+   "mode": "swappable",
+   "ballast": 5.0,
+   "ctx": 2048,
+   "ttft_s": 1.253,
+   "decode_ms": 23.192,
+   "wired_max_gib": 7.382,
+   "swap_max_gib": 3.071,
+   "pressure_max": -1,
+   "n_cells": 1
+  },
+  {
+   "mode": "swappable",
+   "ballast": 5.0,
+   "ctx": 8192,
+   "ttft_s": 5.987,
+   "decode_ms": 30.246,
+   "wired_max_gib": 7.399,
+   "swap_max_gib": 3.063,
+   "pressure_max": -1,
+   "n_cells": 1
+  },
+  {
+   "mode": "swappable",
+   "ballast": 5.0,
+   "ctx": 16384,
+   "ttft_s": 15.036,
+   "decode_ms": 40.027,
+   "wired_max_gib": 9.205,
+   "swap_max_gib": 3.358,
+   "pressure_max": -1,
+   "n_cells": 1
+  },
+  {
+   "mode": "swappable_incompressible",
+   "ballast": 2.0,
+   "ctx": 2048,
+   "ttft_s": 1.256,
+   "decode_ms": 23.212,
+   "wired_max_gib": 7.437,
+   "swap_max_gib": 3.249,
+   "pressure_max": -1,
+   "n_cells": 1
+  },
+  {
+   "mode": "swappable_incompressible",
+   "ballast": 2.0,
+   "ctx": 8192,
+   "ttft_s": 5.986,
+   "decode_ms": 30.292,
+   "wired_max_gib": 7.422,
+   "swap_max_gib": 3.58,
+   "pressure_max": -1,
+   "n_cells": 1
+  },
+  {
+   "mode": "swappable_incompressible",
+   "ballast": 2.0,
+   "ctx": 16384,
+   "ttft_s": 15.074,
+   "decode_ms": 40.128,
+   "wired_max_gib": 9.101,
+   "swap_max_gib": 5.239,
+   "pressure_max": -1,
+   "n_cells": 1
+  },
+  {
+   "mode": "swappable_incompressible",
+   "ballast": 4.0,
+   "ctx": 2048,
+   "ttft_s": 1.255,
+   "decode_ms": 23.245,
+   "wired_max_gib": 7.481,
+   "swap_max_gib": 5.522,
+   "pressure_max": -1,
+   "n_cells": 1
+  },
+  {
+   "mode": "swappable_incompressible",
+   "ballast": 4.0,
+   "ctx": 8192,
+   "ttft_s": 5.987,
+   "decode_ms": 30.276,
+   "wired_max_gib": 7.413,
+   "swap_max_gib": 5.408,
+   "pressure_max": -1,
+   "n_cells": 1
+  },
+  {
+   "mode": "swappable_incompressible",
+   "ballast": 4.0,
+   "ctx": 16384,
+   "ttft_s": 15.124,
+   "decode_ms": 39.97,
+   "wired_max_gib": 9.087,
+   "swap_max_gib": 6.871,
+   "pressure_max": -1,
+   "n_cells": 1
+  },
+  {
+   "mode": "swappable_incompressible",
+   "ballast": 5.0,
+   "ctx": 2048,
+   "ttft_s": 1.256,
+   "decode_ms": 23.462,
+   "wired_max_gib": 7.464,
+   "swap_max_gib": 5.368,
+   "pressure_max": -1,
+   "n_cells": 1
+  },
+  {
+   "mode": "swappable_incompressible",
+   "ballast": 5.0,
+   "ctx": 8192,
+   "ttft_s": 5.989,
+   "decode_ms": 30.343,
+   "wired_max_gib": 7.402,
+   "swap_max_gib": 6.327,
+   "pressure_max": -1,
+   "n_cells": 1
+  },
+  {
+   "mode": "swappable_incompressible",
+   "ballast": 5.0,
+   "ctx": 16384,
+   "ttft_s": 15.228,
+   "decode_ms": 40.008,
+   "wired_max_gib": 9.029,
+   "swap_max_gib": 7.844,
+   "pressure_max": -1,
+   "n_cells": 1
+  },
+  {
+   "mode": "wired",
+   "ballast": 0.0,
+   "ctx": 2048,
+   "ttft_s": 1.28,
+   "decode_ms": 23.996,
+   "wired_max_gib": 7.888,
+   "swap_max_gib": 1.402,
+   "pressure_max": 2,
+   "n_cells": 2
+  },
+  {
+   "mode": "wired",
+   "ballast": 0.0,
+   "ctx": 8192,
+   "ttft_s": 6.028,
+   "decode_ms": 29.835,
+   "wired_max_gib": 7.36,
+   "swap_max_gib": 0.99,
+   "pressure_max": 2,
+   "n_cells": 2
+  },
+  {
+   "mode": "wired",
+   "ballast": 0.0,
+   "ctx": 16384,
+   "ttft_s": 15.079,
+   "decode_ms": 39.492,
+   "wired_max_gib": 9.348,
+   "swap_max_gib": 2.058,
+   "pressure_max": 2,
+   "n_cells": 2
+  },
+  {
+   "mode": "wired",
+   "ballast": 1.0,
+   "ctx": 2048,
+   "ttft_s": 1.255,
+   "decode_ms": 22.608,
+   "wired_max_gib": 8.515,
+   "swap_max_gib": 0.99,
+   "pressure_max": 1,
+   "n_cells": 1
+  },
+  {
+   "mode": "wired",
+   "ballast": 1.0,
+   "ctx": 8192,
+   "ttft_s": 5.986,
+   "decode_ms": 29.794,
+   "wired_max_gib": 8.577,
+   "swap_max_gib": 0.99,
+   "pressure_max": 1,
+   "n_cells": 1
+  },
+  {
+   "mode": "wired",
+   "ballast": 1.0,
+   "ctx": 16384,
+   "ttft_s": 15.215,
+   "decode_ms": 39.346,
+   "wired_max_gib": 10.194,
+   "swap_max_gib": 1.256,
+   "pressure_max": 2,
+   "n_cells": 1
+  },
+  {
+   "mode": "wired",
+   "ballast": 2.0,
+   "ctx": 2048,
+   "ttft_s": 1.257,
+   "decode_ms": 22.61,
+   "wired_max_gib": 9.559,
+   "swap_max_gib": 1.256,
+   "pressure_max": 1,
+   "n_cells": 1
+  },
+  {
+   "mode": "wired",
+   "ballast": 2.0,
+   "ctx": 8192,
+   "ttft_s": 5.971,
+   "decode_ms": 29.883,
+   "wired_max_gib": 9.571,
+   "swap_max_gib": 1.248,
+   "pressure_max": 1,
+   "n_cells": 1
+  },
+  {
+   "mode": "wired",
+   "ballast": 2.0,
+   "ctx": 16384,
+   "ttft_s": 15.292,
+   "decode_ms": 39.631,
+   "wired_max_gib": 11.183,
+   "swap_max_gib": 1.933,
+   "pressure_max": 2,
+   "n_cells": 1
+  },
+  {
+   "mode": "wired",
+   "ballast": 3.0,
+   "ctx": 2048,
+   "ttft_s": 1.255,
+   "decode_ms": 22.854,
+   "wired_max_gib": 10.555,
+   "swap_max_gib": 1.847,
+   "pressure_max": 1,
+   "n_cells": 1
+  },
+  {
+   "mode": "wired",
+   "ballast": 3.0,
+   "ctx": 8192,
+   "ttft_s": 6.094,
+   "decode_ms": 29.698,
+   "wired_max_gib": 10.507,
+   "swap_max_gib": 1.84,
+   "pressure_max": 1,
+   "n_cells": 1
+  },
+  {
+   "mode": "wired",
+   "ballast": 3.0,
+   "ctx": 16384,
+   "ttft_s": 15.253,
+   "decode_ms": 39.385,
+   "wired_max_gib": 12.184,
+   "swap_max_gib": 2.719,
+   "pressure_max": 2,
+   "n_cells": 1
+  },
+  {
+   "mode": "wired",
+   "ballast": 4.0,
+   "ctx": 2048,
+   "ttft_s": 1.248,
+   "decode_ms": 22.48,
+   "wired_max_gib": 11.438,
+   "swap_max_gib": 1.789,
+   "pressure_max": 1,
+   "n_cells": 1
+  },
+  {
+   "mode": "wired",
+   "ballast": 4.0,
+   "ctx": 8192,
+   "ttft_s": 5.99,
+   "decode_ms": 29.786,
+   "wired_max_gib": 11.536,
+   "swap_max_gib": 1.782,
+   "pressure_max": 2,
+   "n_cells": 1
+  },
+  {
+   "mode": "wired",
+   "ballast": 4.0,
+   "ctx": 16384,
+   "ttft_s": 15.294,
+   "decode_ms": 39.43,
+   "wired_max_gib": 13.109,
+   "swap_max_gib": 3.323,
+   "pressure_max": 2,
+   "n_cells": 1
+  },
+  {
+   "mode": "wired",
+   "ballast": 5.0,
+   "ctx": 2048,
+   "ttft_s": 1.257,
+   "decode_ms": 22.855,
+   "wired_max_gib": 12.507,
+   "swap_max_gib": 1.809,
+   "pressure_max": 2,
+   "n_cells": 1
+  },
+  {
+   "mode": "wired",
+   "ballast": 5.0,
+   "ctx": 8192,
+   "ttft_s": 6.223,
+   "decode_ms": 30.119,
+   "wired_max_gib": 12.629,
+   "swap_max_gib": 3.639,
+   "pressure_max": 2,
+   "n_cells": 4
+  },
+  {
+   "mode": "wired",
+   "ballast": 5.0,
+   "ctx": 16384,
+   "ttft_s": 15.094,
+   "decode_ms": 39.785,
+   "wired_max_gib": 14.105,
+   "swap_max_gib": 4.874,
+   "pressure_max": 2,
+   "n_cells": 3
+  },
+  {
+   "mode": "wired",
+   "ballast": 6.0,
+   "ctx": 2048,
+   "ttft_s": 1.262,
+   "decode_ms": 22.996,
+   "wired_max_gib": 13.375,
+   "swap_max_gib": 2.086,
+   "pressure_max": 2,
+   "n_cells": 1
+  },
+  {
+   "mode": "wired",
+   "ballast": 6.0,
+   "ctx": 8192,
+   "ttft_s": 6.013,
+   "decode_ms": 30.088,
+   "wired_max_gib": 13.266,
+   "swap_max_gib": 3.207,
+   "pressure_max": 2,
+   "n_cells": 2
+  },
+  {
+   "mode": "wired",
+   "ballast": 6.0,
+   "ctx": 16384,
+   "ttft_s": 16.769,
+   "decode_ms": 41.231,
+   "wired_max_gib": 14.814,
+   "swap_max_gib": 4.439,
+   "pressure_max": 2,
+   "n_cells": 1
+  },
+  {
+   "mode": "wired",
+   "ballast": 7.0,
+   "ctx": 2048,
+   "ttft_s": 1.259,
+   "decode_ms": 23.047,
+   "wired_max_gib": 12.768,
+   "swap_max_gib": 2.959,
+   "pressure_max": 4,
+   "n_cells": 1
+  },
+  {
+   "mode": "wired",
+   "ballast": 7.0,
+   "ctx": 8192,
+   "ttft_s": 6.015,
+   "decode_ms": 30.303,
+   "wired_max_gib": 13.958,
+   "swap_max_gib": 3.847,
+   "pressure_max": 4,
+   "n_cells": 2
+  }
+ ],
+ "swappable": {
+  "max_ttft_ratio_vs_ballast0": 1.000682367212162,
+  "max_decode_ratio_vs_ballast0": 1.0075807726802406,
+  "vs_wired": [
+   {
+    "ballast": 2.0,
+    "ctx": 2048,
+    "ttft_vs_wired": 0.996577850919709,
+    "dec_vs_wired": 1.0262485334565896
+   },
+   {
+    "ballast": 2.0,
+    "ctx": 8192,
+    "ttft_vs_wired": 1.0028436433947048,
+    "dec_vs_wired": 1.009816348947636
+   },
+   {
+    "ballast": 2.0,
+    "ctx": 16384,
+    "ttft_vs_wired": 0.9807659472507654,
+    "dec_vs_wired": 1.0077173293593689
+   },
+   {
+    "ballast": 4.0,
+    "ctx": 2048,
+    "ttft_vs_wired": 1.003967808931826,
+    "dec_vs_wired": 1.0348156111716758
+   },
+   {
+    "ballast": 4.0,
+    "ctx": 8192,
+    "ttft_vs_wired": 0.9987520132253679,
+    "dec_vs_wired": 1.0132583345585422
+   },
+   {
+    "ballast": 4.0,
+    "ctx": 16384,
+    "ttft_vs_wired": 0.971883668061668,
+    "dec_vs_wired": 1.011239337386522
+   },
+   {
+    "ballast": 5.0,
+    "ctx": 2048,
+    "ttft_vs_wired": 0.9964552290659114,
+    "dec_vs_wired": 1.0147503114749579
+   },
+   {
+    "ballast": 5.0,
+    "ctx": 8192,
+    "ttft_vs_wired": 0.9621731825601052,
+    "dec_vs_wired": 1.0041995816627227
+   },
+   {
+    "ballast": 5.0,
+    "ctx": 16384,
+    "ttft_vs_wired": 0.9961312298715764,
+    "dec_vs_wired": 1.0060757622519194
+   }
+  ],
+  "S3_ok": true
+ },
+ "swappable_incompressible": {
+  "max_ttft_ratio_vs_ballast0": 1.013505619949523,
+  "max_decode_ratio_vs_ballast0": 1.0101294713402722,
+  "vs_wired": [
+   {
+    "ballast": 2.0,
+    "ctx": 2048,
+    "ttft_vs_wired": 0.9987371242242845,
+    "dec_vs_wired": 1.0266215699522168
+   },
+   {
+    "ballast": 2.0,
+    "ctx": 8192,
+    "ttft_vs_wired": 1.0024946861502106,
+    "dec_vs_wired": 1.0137022319245672
+   },
+   {
+    "ballast": 2.0,
+    "ctx": 16384,
+    "ttft_vs_wired": 0.9857206914042473,
+    "dec_vs_wired": 1.0125436929628546
+   },
+   {
+    "ballast": 4.0,
+    "ctx": 2048,
+    "ttft_vs_wired": 1.0053039707587343,
+    "dec_vs_wired": 1.033992732545793
+   },
+   {
+    "ballast": 4.0,
+    "ctx": 8192,
+    "ttft_vs_wired": 0.9995950602764702,
+    "dec_vs_wired": 1.0164716802496299
+   },
+   {
+    "ballast": 4.0,
+    "ctx": 16384,
+    "ttft_vs_wired": 0.9888812301684672,
+    "dec_vs_wired": 1.0136930514513824
+   },
+   {
+    "ballast": 5.0,
+    "ctx": 2048,
+    "ttft_vs_wired": 0.9989506584558172,
+    "dec_vs_wired": 1.0265750540914615
+   },
+   {
+    "ballast": 5.0,
+    "ctx": 8192,
+    "ttft_vs_wired": 0.9624430265915246,
+    "dec_vs_wired": 1.0074514081334784
+   },
+   {
+    "ballast": 5.0,
+    "ctx": 16384,
+    "ttft_vs_wired": 1.0088961620206338,
+    "dec_vs_wired": 1.005590469285023
+   }
+  ],
+  "S3_ok": true
+ },
+ "S1": true,
+ "S2": true,
+ "S4_all_below_13_wired": true,
+ "max_wired_swappable_gib": 9.204925537109375
+}

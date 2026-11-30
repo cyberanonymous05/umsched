@@ -1,0 +1,75 @@
+{
+ "cell": "b6_l1_s13_pressure_aware",
+ "policy": "pressure_aware",
+ "ballast_gib": 6.0,
+ "ballast_mode": "swappable_incompressible",
+ "ctx": 0,
+ "load": 1.0,
+ "seed": 13,
+ "models": [
+  "router",
+  "extractor",
+  "summarizer",
+  "reasoner"
+ ],
+ "n_requests": 31,
+ "dur": 90.0,
+ "bursty": false,
+ "trace": "azure_conv",
+ "avail_before_ballast": 12011683840,
+ "swap_before": 1305477120,
+ "env": {
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "mlx": "0.32.3",
+  "mlx_lm": "0.32.0",
+  "ram_bytes": 17179869184,
+  "device": {
+   "device_name": "Apple M5",
+   "max_recommended_working_set_size": 12713115648,
+   "memory_size": 17179869184,
+   "architecture": "applegpu_g17g",
+   "max_buffer_length": 9534832640,
+   "resource_limit": 499000
+  },
+  "thermal_pressure_level": 0,
+  "macos": "27.2.1",
+  "build": "26B131",
+  "power": {
+   "source": "AC Power",
+   "battery_pct": 100,
+   "lowpowermode": 0
+  }
+ },
+ "thermal_level_start": 0,
+ "ns_thermal_start": 0,
+ "victim_gib": 2.0,
+ "policy_repr": "PressureAware(margin_gib=0.75, ladder=(16, 8), k_max=3, shed_after_s=30.0, pressure_margin_gib=1.0, overdue_admit=False, proactive_q=None)",
+ "load_info": {
+  "router": {
+   "load_s": 3.4238777079735883,
+   "active_gb": 0.3123474195599556
+  },
+  "summarizer": {
+   "load_s": 3.740651749976678,
+   "active_gb": 0.9015369489789009
+  },
+  "extractor": {
+   "load_s": 3.9016887079924345,
+   "active_gb": 0.647497184574604
+  },
+  "reasoner": {
+   "load_s": 4.170653957989998,
+   "active_gb": 2.109160430729389
+  }
+ },
+ "load_ok": true,
+ "load_error": "",
+ "avail_after_load": 2744205312,
+ "mono0": 170978.3984255,
+ "unix0": 1795596100.8519008,
+ "thermal_level_end": 0,
+ "ns_thermal_end": 0,
+ "aborted": false,
+ "abort_reason": ""
+}

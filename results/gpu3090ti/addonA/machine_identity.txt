@@ -1,0 +1,14 @@
+Fri Nov 27 20:24:36 UTC 2026
+Linux 0a49f4372956 6.8.0-147-generic #147-Ubuntu SMP PREEMPT_DYNAMIC Thu Sep 24 11:33:16 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+name, uuid, vbios_version, driver_version, memory.total [MiB], power.limit [W], pci.bus_id
+NVIDIA GeForce RTX 3090 Ti, GPU-4e013f6b-e7da-744a-e20d-117c1cdb41dd, 94.02.A0.00.01, 580.178.04, 24564 MiB, 450.00 W, 00000000:00:10.0
+nproc: 12
+               total        used        free      shared  buff/cache   available
+Mem:              62          13           5           0          44          48
+CPU(s):                                  12
+Model name:                              AMD Ryzen 9 9900X 12-Core Processor
+Socket(s):                               1
+--- earlier second-platform folders (Amendments 20/21/24 used /root/umsched_second_platform):
+ls: cannot access '/root/*second_platform*': No such file or directory
+ls: cannot access '/root/*umsched*': No such file or directory
+ls: cannot access '/root/umsched_second_platform': No such file or directory

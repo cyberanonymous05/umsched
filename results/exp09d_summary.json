@@ -1,0 +1,12 @@
+{
+ "windows": [
+  0,
+  4,
+  8,
+  12,
+  16
+ ],
+ "max_abs_onetoken_minus_fixed": 0.0011575520038604736,
+ "mean_onetoken_minus_gap": 0.1468961924314498,
+ "mean_fixed_minus_gap": 0.1467894464731216
+}

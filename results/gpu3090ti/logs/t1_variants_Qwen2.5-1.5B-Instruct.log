@@ -1,0 +1,87 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 15341.31it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+Qwen2.5-1.5B-Instruct diag: mean max/median key-channel ratio 6.6
+== Qwen2.5-1.5B-Instruct diag done
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=0 k4v8=+6.885 k8v4=+0.030 sink16=+6.706 kchan=+0.002 (base4 +6.610)
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=1 k4v8=+6.720 k8v4=+0.015 sink16=+6.764 kchan=+0.010 (base4 +6.855)
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=2 k4v8=+6.125 k8v4=+0.040 sink16=+6.260 kchan=+0.018 (base4 +6.069)
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=3 k4v8=+7.187 k8v4=+0.009 sink16=+7.613 kchan=+0.014 (base4 +6.963)
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=4 k4v8=+6.949 k8v4=+0.019 sink16=+6.937 kchan=+0.008 (base4 +6.922)
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=5 k4v8=+5.983 k8v4=+0.001 sink16=+5.976 kchan=+0.006 (base4 +5.801)
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=6 k4v8=+4.756 k8v4=+0.027 sink16=+4.774 kchan=+0.023 (base4 +4.648)
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=7 k4v8=+6.981 k8v4=+0.019 sink16=+7.114 kchan=+0.017 (base4 +6.909)
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=8 k4v8=+6.325 k8v4=-0.015 sink16=+6.483 kchan=-0.009 (base4 +6.916)
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=9 k4v8=+5.799 k8v4=+0.012 sink16=+5.759 kchan=-0.001 (base4 +5.816)
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=10 k4v8=+6.559 k8v4=+0.009 sink16=+6.874 kchan=+0.004 (base4 +6.555)
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=11 k4v8=+7.397 k8v4=+0.023 sink16=+7.384 kchan=-0.019 (base4 +7.398)
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=12 k4v8=+6.176 k8v4=-0.011 sink16=+6.021 kchan=-0.013 (base4 +5.980)
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=13 k4v8=+5.455 k8v4=+0.032 sink16=+5.582 kchan=+0.009 (base4 +5.605)
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=14 k4v8=+5.808 k8v4=+0.002 sink16=+5.981 kchan=-0.020 (base4 +5.626)
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=15 k4v8=+7.670 k8v4=+0.024 sink16=+7.154 kchan=-0.007 (base4 +7.670)
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=16 k4v8=+6.265 k8v4=+0.005 sink16=+6.092 kchan=+0.015 (base4 +6.276)
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=17 k4v8=+7.667 k8v4=+0.086 sink16=+7.834 kchan=+0.016 (base4 +7.326)
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=18 k4v8=+7.075 k8v4=+0.001 sink16=+6.830 kchan=-0.026 (base4 +7.229)
+Qwen2.5-1.5B-Instruct nll ctx=2048 w=19 k4v8=+7.469 k8v4=-0.009 sink16=+6.953 kchan=+0.025 (base4 +7.530)
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=0 k4v8=+8.325 k8v4=+0.023 sink16=+8.628 kchan=-0.021 (base4 +7.791)
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=1 k4v8=+7.652 k8v4=+0.026 sink16=+9.896 kchan=+0.001 (base4 +7.653)
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=2 k4v8=+6.676 k8v4=+0.029 sink16=+6.580 kchan=+0.004 (base4 +6.861)
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=3 k4v8=+6.594 k8v4=+0.023 sink16=+7.501 kchan=+0.024 (base4 +6.492)
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=4 k4v8=+10.795 k8v4=-0.005 sink16=+11.540 kchan=-0.023 (base4 +11.042)
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=5 k4v8=+8.192 k8v4=+0.026 sink16=+6.915 kchan=-0.003 (base4 +8.802)
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=6 k4v8=+6.736 k8v4=+0.042 sink16=+6.984 kchan=+0.028 (base4 +6.767)
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=7 k4v8=+7.326 k8v4=-0.035 sink16=+7.268 kchan=+0.005 (base4 +6.907)
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=8 k4v8=+8.716 k8v4=+0.057 sink16=+7.884 kchan=+0.034 (base4 +9.103)
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=9 k4v8=+9.036 k8v4=+0.020 sink16=+8.342 kchan=+0.018 (base4 +8.727)
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=10 k4v8=+7.416 k8v4=+0.055 sink16=+8.045 kchan=+0.044 (base4 +7.393)
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=11 k4v8=+7.816 k8v4=-0.011 sink16=+8.081 kchan=+0.003 (base4 +7.766)
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=12 k4v8=+7.031 k8v4=+0.019 sink16=+8.009 kchan=+0.026 (base4 +7.142)
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=13 k4v8=+8.258 k8v4=-0.008 sink16=+9.166 kchan=-0.020 (base4 +8.623)
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=14 k4v8=+9.278 k8v4=-0.008 sink16=+8.813 kchan=+0.000 (base4 +8.992)
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=15 k4v8=+6.255 k8v4=+0.016 sink16=+6.930 kchan=+0.045 (base4 +6.048)
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=16 k4v8=+7.801 k8v4=+0.009 sink16=+7.906 kchan=-0.010 (base4 +7.801)
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=17 k4v8=+9.916 k8v4=-0.027 sink16=+10.051 kchan=-0.045 (base4 +10.059)
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=18 k4v8=+8.657 k8v4=-0.022 sink16=+9.208 kchan=+0.000 (base4 +8.640)
+Qwen2.5-1.5B-Instruct nll ctx=8192 w=19 k4v8=+7.342 k8v4=+0.020 sink16=+7.149 kchan=-0.003 (base4 +7.199)
+== Qwen2.5-1.5B-Instruct nll done
+Qwen2.5-1.5B-Instruct passkey t=0 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=1 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=2 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=3 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=4 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=5 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=6 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=7 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=8 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=9 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=10 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=11 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=12 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=13 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=14 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=15 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=16 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=17 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=18 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=19 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=20 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=21 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=22 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=23 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=24 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=25 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=26 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=27 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=28 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=29 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=30 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=31 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=32 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=33 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=34 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=35 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=36 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=37 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=38 k4v8=0 k8v4=1 sink16=0 kchan=1
+Qwen2.5-1.5B-Instruct passkey t=39 k4v8=0 k8v4=1 sink16=0 kchan=1
+== Qwen2.5-1.5B-Instruct passkey done
+ALLDONE

@@ -1,0 +1,118 @@
+mlx 0.32.5 mlx-lm 0.32.2 device Device(gpu, 0) on Linux-6.8.0-147-generic-x86_64-with-glibc2.35
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+router     ctx= 4096 bits=16 step=2048 rep=0 peak-w=1.137 steady=0.465 ttft=42.24s
+router     ctx= 4096 bits=16 step=2048 rep=1 peak-w=1.137 steady=0.465 ttft=0.13s
+router     ctx= 4096 bits=16 step=1024 rep=0 peak-w=0.856 steady=0.466 ttft=0.24s
+router     ctx= 4096 bits=16 step=1024 rep=1 peak-w=0.856 steady=0.465 ttft=0.14s
+router     ctx= 4096 bits=16 step= 512 rep=0 peak-w=0.717 steady=0.465 ttft=0.37s
+router     ctx= 4096 bits=16 step= 512 rep=1 peak-w=0.717 steady=0.465 ttft=0.17s
+router     ctx= 4096 bits=16 step= 256 rep=0 peak-w=0.648 steady=0.465 ttft=0.67s
+router     ctx= 4096 bits=16 step= 256 rep=1 peak-w=0.659 steady=0.465 ttft=0.27s
+router     ctx= 4096 bits= 8 step=2048 rep=0 ERROR RuntimeError: [quantized_matmul] No implementation for problem shape: 2047x4095x128x16, transpose: true, activation: bfloat16, bits: 8, group size: 64, mode: "affine".
+Traceback (most recent call last):
+  File "/root/gpu3090_kit/code/kit_tasks/peaks_mlx.py", line 89, in main
+    for _ in gen.stream_generate(model, tok, ids, max_tokens=a.max_tokens, logits_processors=[ban], prompt_cache=cache,
+  File "/root/gpu3090_kit/.venv-mlx-latest/lib/python3.11/site-packages/mlx_lm/generate.py", line 734, in stream_generate
+    for n, (token, logprobs, from_draft) in enumerate(token_generator):
+  File "/root/gpu3090_kit/.venv-mlx-latest/lib/python3.11/site-packages/mlx_lm/generate.py", line 721, in <genexpr>
+    token_generator = (
+                      ^
+  File "/root/gpu3090_kit/.venv-mlx-latest/lib/python3.11/site-packages/mlx_lm/generate.py", line 450, in generate_step
+    mx.eval([c.state for c in prompt_cache])
+RuntimeError: [quantized_matmul] No implementation for problem shape: 2047x4095x128x16, transpose: true, activation: bfloat16, bits: 8, group size: 64, mode: "affine".
+router     ctx= 8192 bits=16 step=2048 rep=0 peak-w=1.711 steady=0.903 ttft=0.45s
+router     ctx= 8192 bits=16 step=2048 rep=1 peak-w=1.711 steady=0.903 ttft=0.33s
+router     ctx= 8192 bits=16 step=1024 rep=0 peak-w=1.434 steady=0.903 ttft=0.52s
+router     ctx= 8192 bits=16 step=1024 rep=1 peak-w=1.434 steady=0.903 ttft=0.39s
+router     ctx= 8192 bits=16 step= 512 rep=0 peak-w=1.295 steady=0.903 ttft=0.70s
+router     ctx= 8192 bits=16 step= 512 rep=1 peak-w=1.295 steady=0.903 ttft=0.46s
+router     ctx= 8192 bits=16 step= 256 rep=0 peak-w=1.226 steady=0.903 ttft=1.23s
+router     ctx= 8192 bits=16 step= 256 rep=1 peak-w=1.226 steady=0.903 ttft=0.79s
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (288937 > 131072). Running this sequence through the model will result in indexing errors
+extractor  ctx= 4096 bits=16 step=2048 rep=0 peak-w=1.172 steady=0.133 ttft=39.02s
+extractor  ctx= 4096 bits=16 step=2048 rep=1 peak-w=1.301 steady=0.133 ttft=0.19s
+extractor  ctx= 4096 bits=16 step=1024 rep=0 peak-w=0.855 steady=0.133 ttft=0.29s
+extractor  ctx= 4096 bits=16 step=1024 rep=1 peak-w=0.855 steady=0.133 ttft=0.18s
+extractor  ctx= 4096 bits=16 step= 512 rep=0 peak-w=0.472 steady=0.133 ttft=0.38s
+extractor  ctx= 4096 bits=16 step= 512 rep=1 peak-w=0.472 steady=0.133 ttft=0.19s
+extractor  ctx= 4096 bits=16 step= 256 rep=0 peak-w=0.334 steady=0.133 ttft=0.63s
+extractor  ctx= 4096 bits=16 step= 256 rep=1 peak-w=0.334 steady=0.133 ttft=0.23s
+extractor  ctx= 4096 bits= 8 step=2048 rep=0 ERROR RuntimeError: [quantized_matmul] No implementation for problem shape: 2047x4095x64x32, transpose: true, activation: float16, bits: 8, group size: 64, mode: "affine".
+Traceback (most recent call last):
+  File "/root/gpu3090_kit/code/kit_tasks/peaks_mlx.py", line 89, in main
+    for _ in gen.stream_generate(model, tok, ids, max_tokens=a.max_tokens, logits_processors=[ban], prompt_cache=cache,
+  File "/root/gpu3090_kit/.venv-mlx-latest/lib/python3.11/site-packages/mlx_lm/generate.py", line 734, in stream_generate
+    for n, (token, logprobs, from_draft) in enumerate(token_generator):
+  File "/root/gpu3090_kit/.venv-mlx-latest/lib/python3.11/site-packages/mlx_lm/generate.py", line 721, in <genexpr>
+    token_generator = (
+                      ^
+  File "/root/gpu3090_kit/.venv-mlx-latest/lib/python3.11/site-packages/mlx_lm/generate.py", line 450, in generate_step
+    mx.eval([c.state for c in prompt_cache])
+RuntimeError: [quantized_matmul] No implementation for problem shape: 2047x4095x64x32, transpose: true, activation: float16, bits: 8, group size: 64, mode: "affine".
+extractor  ctx= 8192 bits=16 step=2048 rep=0 peak-w=1.301 steady=0.258 ttft=0.52s
+extractor  ctx= 8192 bits=16 step=2048 rep=1 peak-w=1.301 steady=0.258 ttft=0.39s
+extractor  ctx= 8192 bits=16 step=1024 rep=0 peak-w=0.945 steady=0.258 ttft=0.53s
+extractor  ctx= 8192 bits=16 step=1024 rep=1 peak-w=0.945 steady=0.258 ttft=0.41s
+extractor  ctx= 8192 bits=16 step= 512 rep=0 peak-w=0.668 steady=0.258 ttft=0.65s
+extractor  ctx= 8192 bits=16 step= 512 rep=1 peak-w=0.668 steady=0.258 ttft=0.42s
+extractor  ctx= 8192 bits=16 step= 256 rep=0 peak-w=0.535 steady=0.258 ttft=0.93s
+extractor  ctx= 8192 bits=16 step= 256 rep=1 peak-w=0.535 steady=0.258 ttft=0.50s
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+summarizer ctx= 4096 bits=16 step=2048 rep=0 peak-w=1.367 steady=0.465 ttft=0.27s
+summarizer ctx= 4096 bits=16 step=2048 rep=1 peak-w=1.367 steady=0.465 ttft=0.27s
+summarizer ctx= 4096 bits=16 step=1024 rep=0 peak-w=1.031 steady=0.465 ttft=0.29s
+summarizer ctx= 4096 bits=16 step=1024 rep=1 peak-w=1.031 steady=0.465 ttft=0.29s
+summarizer ctx= 4096 bits=16 step= 512 rep=0 peak-w=0.805 steady=0.465 ttft=0.33s
+summarizer ctx= 4096 bits=16 step= 512 rep=1 peak-w=0.805 steady=0.465 ttft=0.33s
+summarizer ctx= 4096 bits=16 step= 256 rep=0 peak-w=0.691 steady=0.465 ttft=0.42s
+summarizer ctx= 4096 bits=16 step= 256 rep=1 peak-w=0.691 steady=0.465 ttft=0.43s
+summarizer ctx= 4096 bits= 8 step=2048 rep=0 ERROR RuntimeError: [quantized_matmul] No implementation for problem shape: 2047x4095x128x16, transpose: true, activation: bfloat16, bits: 8, group size: 64, mode: "affine".
+Traceback (most recent call last):
+  File "/root/gpu3090_kit/code/kit_tasks/peaks_mlx.py", line 89, in main
+    for _ in gen.stream_generate(model, tok, ids, max_tokens=a.max_tokens, logits_processors=[ban], prompt_cache=cache,
+  File "/root/gpu3090_kit/.venv-mlx-latest/lib/python3.11/site-packages/mlx_lm/generate.py", line 734, in stream_generate
+    for n, (token, logprobs, from_draft) in enumerate(token_generator):
+  File "/root/gpu3090_kit/.venv-mlx-latest/lib/python3.11/site-packages/mlx_lm/generate.py", line 721, in <genexpr>
+    token_generator = (
+                      ^
+  File "/root/gpu3090_kit/.venv-mlx-latest/lib/python3.11/site-packages/mlx_lm/generate.py", line 450, in generate_step
+    mx.eval([c.state for c in prompt_cache])
+RuntimeError: [quantized_matmul] No implementation for problem shape: 2047x4095x128x16, transpose: true, activation: bfloat16, bits: 8, group size: 64, mode: "affine".
+summarizer ctx= 8192 bits=16 step=2048 rep=0 peak-w=1.867 steady=0.903 ttft=0.63s
+summarizer ctx= 8192 bits=16 step=2048 rep=1 peak-w=1.867 steady=0.902 ttft=0.63s
+summarizer ctx= 8192 bits=16 step=1024 rep=0 peak-w=1.609 steady=0.902 ttft=0.68s
+summarizer ctx= 8192 bits=16 step=1024 rep=1 peak-w=1.609 steady=0.903 ttft=0.69s
+summarizer ctx= 8192 bits=16 step= 512 rep=0 peak-w=1.383 steady=0.902 ttft=0.80s
+summarizer ctx= 8192 bits=16 step= 512 rep=1 peak-w=1.383 steady=0.903 ttft=0.80s
+summarizer ctx= 8192 bits=16 step= 256 rep=0 peak-w=1.270 steady=0.902 ttft=1.08s
+summarizer ctx= 8192 bits=16 step= 256 rep=1 peak-w=1.270 steady=0.902 ttft=1.09s
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+reasoner   ctx= 4096 bits=16 step=2048 rep=0 peak-w=1.625 steady=0.598 ttft=0.71s
+reasoner   ctx= 4096 bits=16 step=2048 rep=1 peak-w=1.625 steady=0.598 ttft=0.60s
+reasoner   ctx= 4096 bits=16 step=1024 rep=0 peak-w=1.389 steady=0.598 ttft=0.76s
+reasoner   ctx= 4096 bits=16 step=1024 rep=1 peak-w=1.389 steady=0.598 ttft=0.65s
+reasoner   ctx= 4096 bits=16 step= 512 rep=0 peak-w=1.044 steady=0.598 ttft=0.93s
+reasoner   ctx= 4096 bits=16 step= 512 rep=1 peak-w=1.044 steady=0.598 ttft=0.71s
+reasoner   ctx= 4096 bits=16 step= 256 rep=0 peak-w=0.873 steady=0.598 ttft=1.32s
+reasoner   ctx= 4096 bits=16 step= 256 rep=1 peak-w=0.873 steady=0.598 ttft=0.85s
+reasoner   ctx= 4096 bits= 8 step=2048 rep=0 ERROR RuntimeError: [quantized_matmul] No implementation for problem shape: 2047x4095x128x32, transpose: true, activation: bfloat16, bits: 8, group size: 64, mode: "affine".
+Traceback (most recent call last):
+  File "/root/gpu3090_kit/code/kit_tasks/peaks_mlx.py", line 89, in main
+    for _ in gen.stream_generate(model, tok, ids, max_tokens=a.max_tokens, logits_processors=[ban], prompt_cache=cache,
+  File "/root/gpu3090_kit/.venv-mlx-latest/lib/python3.11/site-packages/mlx_lm/generate.py", line 734, in stream_generate
+    for n, (token, logprobs, from_draft) in enumerate(token_generator):
+  File "/root/gpu3090_kit/.venv-mlx-latest/lib/python3.11/site-packages/mlx_lm/generate.py", line 721, in <genexpr>
+    token_generator = (
+                      ^
+  File "/root/gpu3090_kit/.venv-mlx-latest/lib/python3.11/site-packages/mlx_lm/generate.py", line 450, in generate_step
+    mx.eval([c.state for c in prompt_cache])
+RuntimeError: [quantized_matmul] No implementation for problem shape: 2047x4095x128x32, transpose: true, activation: bfloat16, bits: 8, group size: 64, mode: "affine".
+reasoner   ctx= 8192 bits=16 step=2048 rep=0 peak-w=2.275 steady=1.160 ttft=1.48s
+reasoner   ctx= 8192 bits=16 step=2048 rep=1 peak-w=2.275 steady=1.160 ttft=1.34s
+reasoner   ctx= 8192 bits=16 step=1024 rep=0 peak-w=2.040 steady=1.160 ttft=1.64s
+reasoner   ctx= 8192 bits=16 step=1024 rep=1 peak-w=2.040 steady=1.160 ttft=1.50s
+reasoner   ctx= 8192 bits=16 step= 512 rep=0 peak-w=1.747 steady=1.160 ttft=1.94s
+reasoner   ctx= 8192 bits=16 step= 512 rep=1 peak-w=1.747 steady=1.160 ttft=1.69s
+reasoner   ctx= 8192 bits=16 step= 256 rep=0 peak-w=1.576 steady=1.160 ttft=2.51s
+reasoner   ctx= 8192 bits=16 step= 256 rep=1 peak-w=1.576 steady=1.160 ttft=2.06s
+ALLDONE /root/gpu3090_kit/out/t3_peaks_latest.csv

@@ -1,0 +1,81 @@
+router     w= 0 full=2.420 window=2.492 trunc=2.374 sink=2.375
+router     w= 1 full=1.506 window=2.406 trunc=1.501 sink=1.504
+router     w= 2 full=3.633 window=4.149 trunc=3.629 sink=3.624
+router     w= 3 full=4.069 window=4.233 trunc=3.984 sink=3.972
+router     w= 4 full=2.049 window=2.829 trunc=2.127 sink=2.135
+router     w= 5 full=3.064 window=4.007 trunc=3.056 sink=3.036
+router     w= 6 full=2.973 window=3.965 trunc=3.034 sink=3.049
+router     w= 7 full=2.101 window=2.541 trunc=2.126 sink=2.112
+router     w= 8 full=2.855 window=3.322 trunc=2.879 sink=2.874
+router     w= 9 full=2.581 window=3.546 trunc=2.804 sink=2.785
+router     w=10 full=2.680 window=3.933 trunc=2.678 sink=2.681
+router     w=11 full=2.817 window=3.094 trunc=2.783 sink=2.786
+router     w=12 full=2.854 window=3.110 trunc=2.984 sink=2.976
+router     w=13 full=3.848 window=4.082 trunc=3.882 sink=3.850
+router     w=14 full=2.907 window=3.408 trunc=2.907 sink=2.917
+router     w=15 full=3.044 window=3.531 trunc=3.260 sink=3.234
+router     w=16 full=2.988 window=3.190 trunc=3.066 sink=3.096
+router     w=17 full=2.605 window=2.823 trunc=2.561 sink=2.531
+router     w=18 full=3.459 window=3.965 trunc=3.454 sink=3.466
+router     w=19 full=2.822 window=3.728 trunc=2.881 sink=2.874
+extractor  w= 0 full=1.235 window=3.087 trunc=1.250 sink=1.251
+extractor  w= 1 full=2.210 window=3.918 trunc=2.157 sink=2.172
+extractor  w= 2 full=2.348 window=4.088 trunc=2.270 sink=2.270
+extractor  w= 3 full=3.120 window=4.369 trunc=3.045 sink=3.052
+extractor  w= 4 full=1.898 window=4.869 trunc=1.861 sink=1.858
+extractor  w= 5 full=1.711 window=3.657 trunc=1.776 sink=1.775
+extractor  w= 6 full=2.858 window=4.520 trunc=2.825 sink=2.825
+extractor  w= 7 full=2.235 window=4.821 trunc=2.197 sink=2.197
+extractor  w= 8 full=2.635 window=3.644 trunc=2.643 sink=2.580
+extractor  w= 9 full=2.833 window=4.596 trunc=2.783 sink=2.778
+extractor  w=10 full=2.662 window=4.919 trunc=2.647 sink=2.635
+extractor  w=11 full=1.546 window=4.145 trunc=1.526 sink=1.512
+extractor  w=12 full=1.576 window=3.235 trunc=1.847 sink=1.846
+extractor  w=13 full=2.779 window=4.624 trunc=2.807 sink=2.823
+extractor  w=14 full=3.124 window=5.357 trunc=3.090 sink=3.089
+extractor  w=15 full=2.588 window=3.948 trunc=2.552 sink=2.552
+extractor  w=16 full=2.171 window=3.763 trunc=2.438 sink=2.445
+extractor  w=17 full=2.548 window=3.548 trunc=2.502 sink=2.508
+extractor  w=18 full=2.628 window=4.258 trunc=2.633 sink=2.628
+extractor  w=19 full=2.308 window=3.584 trunc=2.243 sink=2.257
+summarizer w= 0 full=2.064 window=2.173 trunc=2.098 sink=2.085
+summarizer w= 1 full=1.564 window=2.226 trunc=1.540 sink=1.538
+summarizer w= 2 full=3.524 window=4.163 trunc=3.643 sink=3.622
+summarizer w= 3 full=3.368 window=3.478 trunc=3.380 sink=3.388
+summarizer w= 4 full=2.098 window=2.330 trunc=2.299 sink=2.288
+summarizer w= 5 full=2.909 window=3.177 trunc=2.913 sink=2.876
+summarizer w= 6 full=3.234 window=3.449 trunc=3.408 sink=3.341
+summarizer w= 7 full=2.239 window=2.294 trunc=2.211 sink=2.186
+summarizer w= 8 full=2.580 window=2.540 trunc=2.778 sink=2.784
+summarizer w= 9 full=2.716 window=2.756 trunc=2.599 sink=2.582
+summarizer w=10 full=2.320 window=3.064 trunc=2.263 sink=2.259
+summarizer w=11 full=2.834 window=3.076 trunc=2.887 sink=2.879
+summarizer w=12 full=2.831 window=2.796 trunc=3.223 sink=3.192
+summarizer w=13 full=3.500 window=3.590 trunc=3.594 sink=3.573
+summarizer w=14 full=2.447 window=2.486 trunc=2.477 sink=2.550
+summarizer w=15 full=3.103 window=3.376 trunc=3.255 sink=3.326
+summarizer w=16 full=2.264 window=2.536 trunc=2.257 sink=2.296
+summarizer w=17 full=2.565 window=2.525 trunc=2.655 sink=2.646
+summarizer w=18 full=3.141 window=3.071 trunc=3.153 sink=3.141
+summarizer w=19 full=2.756 window=3.436 trunc=2.904 sink=2.889
+reasoner   w= 0 full=2.553 window=2.194 trunc=2.561 sink=2.544
+reasoner   w= 1 full=1.297 window=1.384 trunc=1.290 sink=1.294
+reasoner   w= 2 full=3.078 window=3.034 trunc=3.069 sink=3.070
+reasoner   w= 3 full=3.351 window=3.065 trunc=3.290 sink=3.288
+reasoner   w= 4 full=1.646 window=1.590 trunc=1.651 sink=1.624
+reasoner   w= 5 full=2.420 window=2.763 trunc=2.471 sink=2.489
+reasoner   w= 6 full=2.843 window=2.864 trunc=2.812 sink=2.813
+reasoner   w= 7 full=1.799 window=1.731 trunc=1.760 sink=1.768
+reasoner   w= 8 full=2.375 window=2.220 trunc=2.414 sink=2.430
+reasoner   w= 9 full=2.018 window=2.306 trunc=2.165 sink=2.169
+reasoner   w=10 full=2.234 window=2.474 trunc=2.318 sink=2.294
+reasoner   w=11 full=2.815 window=2.642 trunc=2.754 sink=2.756
+reasoner   w=12 full=2.729 window=2.578 trunc=2.815 sink=2.832
+reasoner   w=13 full=3.362 window=3.341 trunc=3.388 sink=3.396
+reasoner   w=14 full=2.194 window=2.189 trunc=2.110 sink=2.090
+reasoner   w=15 full=2.883 window=2.862 trunc=3.089 sink=3.081
+reasoner   w=16 full=1.866 window=2.048 trunc=1.892 sink=1.877
+reasoner   w=17 full=2.081 window=2.091 trunc=2.142 sink=2.144
+reasoner   w=18 full=2.581 window=2.629 trunc=2.610 sink=2.620
+reasoner   w=19 full=2.286 window=2.638 trunc=2.314 sink=2.318
+OUT /root/umsched_second_platform/results/exp09_window_anomaly.csv

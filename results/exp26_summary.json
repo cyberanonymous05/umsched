@@ -1,0 +1,458 @@
+{
+ "cells": 55,
+ "cells_without_results": [],
+ "aborted": [],
+ "builds": [
+  "26B131"
+ ],
+ "phases": {
+  "A": {
+   "cells": 10,
+   "wired_max": 9.807510375976562,
+   "swap_max": 0.95208740234375,
+   "avail_min": 2.510589599609375,
+   "unreadable": 0.0,
+   "warn": 0.0,
+   "critical": 0.0,
+   "warn_no_swapout": null,
+   "warn_by_policy": {
+    "pressure_aware_tuned": 0.0,
+    "unmanaged": 0.0
+   },
+   "levels": {
+    "pressure_aware_tuned": {
+     "chain_slo": 0.8454545454545455,
+     "completed": 1.0,
+     "e2e_p50": 12.364002109479042,
+     "e2e_p95": 21.596419060655755,
+     "n": 5,
+     "shed": 0
+    },
+    "unmanaged": {
+     "chain_slo": 0.8454545454545455,
+     "completed": 1.0,
+     "e2e_p50": 12.386346806664369,
+     "e2e_p95": 21.496972220461174,
+     "n": 5,
+     "shed": 0
+    }
+   },
+   "vs_unmanaged": {
+    "pressure_aware_tuned": {
+     "chain_slo": {
+      "n": 5,
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "lower_in": 0,
+      "higher_in": 0
+     },
+     "completed": {
+      "n": 5,
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "lower_in": 0,
+      "higher_in": 0
+     },
+     "e2e_p50": {
+      "n": 5,
+      "mean": -0.02234469718532637,
+      "lo": -0.8438275282023283,
+      "hi": 0.7991381338316755,
+      "lower_in": 1,
+      "higher_in": 4
+     },
+     "e2e_p95": {
+      "n": 5,
+      "mean": 0.0994468401945781,
+      "lo": -0.5392762914276632,
+      "hi": 0.7381699718168193,
+      "lower_in": 3,
+      "higher_in": 2
+     },
+     "p50_within_10pct": 4
+    }
+   },
+   "vs_unmanaged_no_aborted_seeds": {}
+  },
+  "Boff": {
+   "cells": 10,
+   "wired_max": 8.653488159179688,
+   "swap_max": 1.3287353515625,
+   "avail_min": 3.1341094970703125,
+   "unreadable": 0.0,
+   "warn": 0.0,
+   "critical": 0.0,
+   "warn_no_swapout": null,
+   "warn_by_policy": {
+    "pressure_aware_tuned": 0.0,
+    "unmanaged": 0.0
+   },
+   "levels": {
+    "pressure_aware_tuned": {
+     "slo_offered": 0.7657955793499351,
+     "slo_decode": 0.6061445685198221,
+     "e2e_p50": 2.083131116995355,
+     "e2e_p95": 17.623830804598107,
+     "goodput_tps": 58.380768148173175,
+     "n": 5,
+     "shed": 1
+    },
+    "unmanaged": {
+     "slo_offered": 0.8437112462766413,
+     "slo_decode": 0.6197614829220907,
+     "e2e_p50": 1.6548638106469298,
+     "e2e_p95": 17.01855897253757,
+     "goodput_tps": 58.146055178417,
+     "n": 5,
+     "shed": 0
+    }
+   },
+   "vs_unmanaged": {
+    "pressure_aware_tuned": {
+     "slo_offered": {
+      "n": 5,
+      "mean": -0.07791566692670615,
+      "lo": -0.16128161659857493,
+      "hi": 0.005450282745162613,
+      "lower_in": 5,
+      "higher_in": 0
+     },
+     "slo_decode": {
+      "n": 5,
+      "mean": -0.013616914402268554,
+      "lo": -0.19811273519733621,
+      "hi": 0.1708789063927991,
+      "lower_in": 3,
+      "higher_in": 2
+     },
+     "e2e_p50": {
+      "n": 5,
+      "mean": 0.42826730634842536,
+      "lo": -0.35368507542432626,
+      "hi": 1.2102196881211769,
+      "lower_in": 2,
+      "higher_in": 3
+     },
+     "e2e_p95": {
+      "n": 5,
+      "mean": 0.6052718320605394,
+      "lo": -6.63291102683718,
+      "hi": 7.843454690958259,
+      "lower_in": 2,
+      "higher_in": 3
+     },
+     "goodput_tps": {
+      "n": 5,
+      "mean": 0.2347129697561769,
+      "lo": -0.6496021307353816,
+      "hi": 1.1190280702477353,
+      "lower_in": 4,
+      "higher_in": 1
+     }
+    }
+   },
+   "vs_unmanaged_no_aborted_seeds": {}
+  },
+  "Bon": {
+   "cells": 10,
+   "wired_max": 8.8199462890625,
+   "swap_max": 1.3521728515625,
+   "avail_min": 2.1315155029296875,
+   "unreadable": 0.0,
+   "warn": 0.014846235418875928,
+   "critical": 0.0,
+   "warn_no_swapout": 0.9821428571428571,
+   "warn_by_policy": {
+    "pressure_aware_tuned": 0.0005339028296849973,
+    "unmanaged": 0.028962611901000527
+   },
+   "levels": {
+    "pressure_aware_tuned": {
+     "slo_offered": 0.7292780871332706,
+     "slo_decode": 0.5398533487315631,
+     "e2e_p50": 2.464192018593894,
+     "e2e_p95": 16.590243340557787,
+     "goodput_tps": 58.11447631849412,
+     "n": 5,
+     "shed": 1
+    },
+    "unmanaged": {
+     "slo_offered": 0.8004181944713501,
+     "slo_decode": 0.5620803253872946,
+     "e2e_p50": 2.3831256053905236,
+     "e2e_p95": 19.180913182468785,
+     "goodput_tps": 57.76537684207109,
+     "n": 5,
+     "shed": 0
+    }
+   },
+   "vs_unmanaged": {
+    "pressure_aware_tuned": {
+     "slo_offered": {
+      "n": 5,
+      "mean": -0.0711401073380794,
+      "lo": -0.1302492756225815,
+      "hi": -0.012030939053577307,
+      "lower_in": 5,
+      "higher_in": 0
+     },
+     "slo_decode": {
+      "n": 5,
+      "mean": -0.02222697665573148,
+      "lo": -0.08289074394240917,
+      "hi": 0.0384367906309462,
+      "lower_in": 2,
+      "higher_in": 1
+     },
+     "e2e_p50": {
+      "n": 5,
+      "mean": 0.08106641320337075,
+      "lo": -0.37736782539045477,
+      "hi": 0.5395006517971963,
+      "lower_in": 1,
+      "higher_in": 4
+     },
+     "e2e_p95": {
+      "n": 5,
+      "mean": -2.590669841911,
+      "lo": -6.751042019567585,
+      "hi": 1.569702335745585,
+      "lower_in": 4,
+      "higher_in": 1
+     },
+     "goodput_tps": {
+      "n": 5,
+      "mean": 0.34909947642302086,
+      "lo": -0.5443646231212351,
+      "hi": 1.2425635759672768,
+      "lower_in": 1,
+      "higher_in": 4
+     }
+    }
+   },
+   "vs_unmanaged_no_aborted_seeds": {}
+  },
+  "C": {
+   "cells": 10,
+   "wired_max": 9.677764892578125,
+   "swap_max": 4.6607666015625,
+   "avail_min": 1.1065826416015625,
+   "unreadable": 0.0,
+   "warn": 0.15518585911099558,
+   "critical": 0.003769170782427866,
+   "warn_no_swapout": 0.9103852596314908,
+   "warn_by_policy": {
+    "pressure_aware_tuned": 0.15774428274428273,
+    "unmanaged": 0.15262610504420177
+   },
+   "levels": {
+    "pressure_aware_tuned": {
+     "chain_slo": 0.8454545454545455,
+     "completed": 1.0,
+     "e2e_p50": 13.231137133369339,
+     "e2e_p95": 22.869307038586122,
+     "n": 5,
+     "shed": 0
+    },
+    "unmanaged": {
+     "chain_slo": 0.8454545454545455,
+     "completed": 1.0,
+     "e2e_p50": 12.980975866277003,
+     "e2e_p95": 22.510959916535942,
+     "n": 5,
+     "shed": 0
+    }
+   },
+   "vs_unmanaged": {
+    "pressure_aware_tuned": {
+     "chain_slo": {
+      "n": 5,
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "lower_in": 0,
+      "higher_in": 0
+     },
+     "completed": {
+      "n": 5,
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "lower_in": 0,
+      "higher_in": 0
+     },
+     "e2e_p50": {
+      "n": 5,
+      "mean": 0.25016126709233505,
+      "lo": -0.32223046803256855,
+      "hi": 0.8225530022172387,
+      "lower_in": 0,
+      "higher_in": 5
+     },
+     "e2e_p95": {
+      "n": 5,
+      "mean": 0.35834712205018204,
+      "lo": -0.4641626744218905,
+      "hi": 1.1808569185222546,
+      "lower_in": 2,
+      "higher_in": 3
+     },
+     "p50_within_10pct": 5
+    }
+   },
+   "vs_unmanaged_no_aborted_seeds": {}
+  },
+  "D": {
+   "cells": 15,
+   "wired_max": 9.523651123046875,
+   "swap_max": 5.66937255859375,
+   "avail_min": 1.0057525634765625,
+   "unreadable": 0.0,
+   "warn": 0.3261095700416089,
+   "critical": 0.016816920943134535,
+   "warn_no_swapout": 0.8926103136629452,
+   "warn_by_policy": {
+    "pressure_aware": 0.41636077608809646,
+    "pressure_aware_tuned": 0.23732357553580763,
+    "unmanaged": 0.32494866529774125
+   },
+   "levels": {
+    "pressure_aware": {
+     "slo_offered": 0.7276991022159309,
+     "slo_decode": 0.5623634601000694,
+     "e2e_p50": 2.39432642616739,
+     "e2e_p95": 16.668705125178093,
+     "goodput_tps": 57.958456963129564,
+     "n": 5,
+     "shed": 1
+    },
+    "pressure_aware_tuned": {
+     "slo_offered": 0.7515185073596145,
+     "slo_decode": 0.5605398889302985,
+     "e2e_p50": 2.4813180435361573,
+     "e2e_p95": 16.634713483852387,
+     "goodput_tps": 57.86814916211879,
+     "n": 5,
+     "shed": 1
+    },
+    "unmanaged": {
+     "slo_offered": 0.835324425566329,
+     "slo_decode": 0.539908424004717,
+     "e2e_p50": 1.806772987594013,
+     "e2e_p95": 18.208759367811428,
+     "goodput_tps": 57.64835565151242,
+     "n": 5,
+     "shed": 0
+    }
+   },
+   "vs_unmanaged": {
+    "pressure_aware": {
+     "slo_offered": {
+      "n": 5,
+      "mean": -0.10762532335039798,
+      "lo": -0.2088886736802788,
+      "hi": -0.006361973020517178,
+      "lower_in": 4,
+      "higher_in": 0
+     },
+     "slo_decode": {
+      "n": 5,
+      "mean": 0.022455036095352453,
+      "lo": -0.034259829044326076,
+      "hi": 0.07916990123503098,
+      "lower_in": 1,
+      "higher_in": 2
+     },
+     "e2e_p50": {
+      "n": 5,
+      "mean": 0.5875534385733772,
+      "lo": -0.8816988168248263,
+      "hi": 2.0568056939715804,
+      "lower_in": 3,
+      "higher_in": 2
+     },
+     "e2e_p95": {
+      "n": 5,
+      "mean": -1.540054242633336,
+      "lo": -6.058040529652898,
+      "hi": 2.9779320443862254,
+      "lower_in": 4,
+      "higher_in": 1
+     },
+     "goodput_tps": {
+      "n": 5,
+      "mean": 0.3101013116171458,
+      "lo": -0.6092331972886149,
+      "hi": 1.2294358205229066,
+      "lower_in": 3,
+      "higher_in": 2
+     }
+    },
+    "pressure_aware_tuned": {
+     "slo_offered": {
+      "n": 5,
+      "mean": -0.08380591820671439,
+      "lo": -0.187500038527312,
+      "hi": 0.019888202113883216,
+      "lower_in": 4,
+      "higher_in": 0
+     },
+     "slo_decode": {
+      "n": 5,
+      "mean": 0.020631464925581478,
+      "lo": -0.05923065149397862,
+      "hi": 0.10049358134514157,
+      "lower_in": 2,
+      "higher_in": 3
+     },
+     "e2e_p50": {
+      "n": 5,
+      "mean": 0.6745450559421442,
+      "lo": -1.1534822529622255,
+      "hi": 2.5025723648465137,
+      "lower_in": 3,
+      "higher_in": 2
+     },
+     "e2e_p95": {
+      "n": 5,
+      "mean": -1.5740458839590372,
+      "lo": -5.3600260394169235,
+      "hi": 2.2119342714988486,
+      "lower_in": 4,
+      "higher_in": 1
+     },
+     "goodput_tps": {
+      "n": 5,
+      "mean": 0.21979351060637242,
+      "lo": -0.32560360393049625,
+      "hi": 0.7651906251432411,
+      "lower_in": 2,
+      "higher_in": 3
+     }
+    }
+   },
+   "vs_unmanaged_no_aborted_seeds": {}
+  }
+ },
+ "expected_cells": {
+  "A": 10,
+  "Boff": 10,
+  "Bon": 10,
+  "C": 10,
+  "D": 15
+ },
+ "predictions": {
+  "K1": true,
+  "K2": true,
+  "K3a": true,
+  "K3b": true,
+  "K4": true,
+  "K5": true,
+  "K7": true,
+  "K8": true,
+  "K6": true
+ },
+ "complete": true
+}

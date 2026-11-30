@@ -1,0 +1,37 @@
+RUN /Users/USER/Desktop/quantum hypothesis/.venv/bin/python -m experiments.exp01_cliff --models router,extractor,summarizer,reasoner --target reasoner --ballast 3.0 --ctx 2048,8192,16384 --gen 64 --reps 2 --cooldown 30 --swap-cap-gib 3.0 --tag esc_b3
+[b3_c2048] n=2 err=0 ttft_ms=[1255.9828749981534, 1253.1622919996153] abort=False  avail_gib=2.97
+[b3_c8192] n=2 err=0 ttft_ms=[6197.382792001008, 5989.650333001919] abort=False  avail_gib=2.93
+[b3_c16384] n=2 err=0 ttft_ms=[14873.553917001118, 15632.274374998815] abort=False  avail_gib=3.26
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp01_esc_b3_1791139866
+
+LEVEL 3.0: cliff=False 
+RUN /Users/USER/Desktop/quantum hypothesis/.venv/bin/python -m experiments.exp01_cliff --models router,extractor,summarizer,reasoner --target reasoner --ballast 4.0 --ctx 2048,8192,16384 --gen 64 --reps 2 --cooldown 30 --swap-cap-gib 3.0 --tag esc_b4
+[b4_c2048] n=2 err=0 ttft_ms=[1245.2800840001146, 1251.049292000971] abort=False  avail_gib=2.36
+[b4_c8192] n=2 err=0 ttft_ms=[5996.825833997718, 5982.636042001104] abort=False  avail_gib=2.44
+[b4_c16384] n=2 err=0 ttft_ms=[14922.963958000764, 15664.809792000597] abort=False  avail_gib=2.43
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp01_esc_b4_1791140034
+
+LEVEL 4.0: cliff=False 
+RUN /Users/USER/Desktop/quantum hypothesis/.venv/bin/python -m experiments.exp01_cliff --models router,extractor,summarizer,reasoner --target reasoner --ballast 5.0 --ctx 2048,8192,16384 --gen 64 --reps 2 --cooldown 30 --swap-cap-gib 3.0 --tag esc_b5
+[b5_c2048] n=2 err=0 ttft_ms=[1254.3417919987405, 1260.4895410004247] abort=False  avail_gib=1.88
+[b5_c8192] n=2 err=0 ttft_ms=[6316.156666001916, 5995.817792001617] abort=False  avail_gib=1.88
+[b5_c16384] n=2 err=0 ttft_ms=[14982.778665998921, 15722.124167001311] abort=False  avail_gib=1.70
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp01_esc_b5_1791140201
+
+LEVEL 5.0: cliff=False 
+RUN /Users/USER/Desktop/quantum hypothesis/.venv/bin/python -m experiments.exp01_cliff --models router,extractor,summarizer,reasoner --target reasoner --ballast 6.0 --ctx 2048,8192,16384 --gen 64 --reps 2 --cooldown 30 --swap-cap-gib 3.0 --tag esc_b6
+[b6_c2048] n=2 err=0 ttft_ms=[1265.3868750021502, 1258.63895799921] abort=False  avail_gib=1.24
+[b6_c8192] n=2 err=0 ttft_ms=[6016.2558750016615, 6024.641957999847] abort=False  avail_gib=1.30
+[b6_c16384] n=0 err=0 ttft_ms=[] abort=True swap 5.0 GiB > cap avail_gib=1.32
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp01_esc_b6_1791140369
+
+LEVEL 6.0: cliff=True hard_failure:swap 5.0 GiB > cap
+RUN /Users/USER/Desktop/quantum hypothesis/.venv/bin/python -m experiments.exp01_cliff --models router,extractor,summarizer,reasoner --target reasoner --ballast 7.0 --ctx 2048,8192,16384 --gen 64 --reps 2 --cooldown 30 --swap-cap-gib 3.0 --tag esc_b7
+[b7_c2048] n=2 err=0 ttft_ms=[1265.9101670033124, 1253.063750002184] abort=False  avail_gib=1.01
+[b7_c8192] n=2 err=0 ttft_ms=[6037.936583001283, 6007.195375001174] abort=False  avail_gib=0.61
+[b7_c16384] n=0 err=0 ttft_ms=[] abort=True swap 4.8 GiB > cap avail_gib=0.69
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp01_esc_b7_1791140530
+
+LEVEL 7.0: cliff=True hard_failure:swap 4.8 GiB > cap
+ESCALATION DONE ['/Users/USER/Desktop/quantum hypothesis/results/raw/exp01_esc_b3_1791139866', '/Users/USER/Desktop/quantum hypothesis/results/raw/exp01_esc_b4_1791140034', '/Users/USER/Desktop/quantum hypothesis/results/raw/exp01_esc_b5_1791140201', '/Users/USER/Desktop/quantum hypothesis/results/raw/exp01_esc_b6_1791140369', '/Users/USER/Desktop/quantum hypothesis/results/raw/exp01_esc_b7_1791140530']
+chain done Mon Oct  5 00:34:55 IST 2026

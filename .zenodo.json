@@ -1,0 +1,42 @@
+{
+  "title": "umsched: memory behavior of concurrent small-language-model inference on a 16 GB unified-memory Apple-silicon device (artifact)",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Prakash, Adesh Kanna",
+      "affiliation": "Vellore Institute of Technology, Chennai, India",
+      "orcid": "0009-0009-4209-3878"
+    },
+    {
+      "name": "Palivela, Lakshmi Harika",
+      "affiliation": "Vellore Institute of Technology, Chennai, India",
+      "orcid": "0000-0002-3373-2991"
+    },
+    {
+      "name": "Subramanian, Ananyaa",
+      "affiliation": "Vellore Institute of Technology, Chennai, India",
+      "orcid": "0009-0005-5145-9115"
+    },
+    {
+      "name": "Sethupathy, Dhanisha",
+      "affiliation": "Vellore Institute of Technology, Chennai, India",
+      "orcid": "0009-0005-8565-7945"
+    },
+    {
+      "name": "Singh, Veer Pratap",
+      "affiliation": "Vellore Institute of Technology, Chennai, India",
+      "orcid": "0009-0006-8976-1966"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Apple silicon",
+    "key-value cache quantization",
+    "memory pressure",
+    "on-device inference",
+    "reproducibility",
+    "small language models",
+    "unified memory"
+  ],
+  "description": "Harness, experiment scripts and configurations, pre-registration log (dated amendments numbered to 55), raw per-request results and host telemetry, analysis scripts, and the replication kits for a second Mac and for NVIDIA GPUs with their results, for the manuscript \"Memory Behavior of Concurrent Small-Language-Model Inference on a 16 GB Unified-Memory Apple-Silicon Device\" (IEEE Access, Access-2026-57039). Model weights and public datasets are not included; see README.md. Code: MIT. Data: CC BY 4.0 (LICENSE-DATA.md)."
+}

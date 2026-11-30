@@ -1,0 +1,290 @@
+{
+ "cells": 52,
+ "aborted_cells": [
+  {
+   "policy": "window4096",
+   "seed": 12,
+   "load": 1.5,
+   "reason": "wired 14.53 GiB above guard 14.20 GiB"
+  }
+ ],
+ "load1_levels": {
+  "edf_cap2": {
+   "n_seeds": 5,
+   "slo_5gib": 0.5777503247584825,
+   "slo_4gib": 0.6205253495658896,
+   "slo_served": 0.5777503247584825,
+   "slo_decode": 0.5196919275166251,
+   "shed": 0,
+   "wired_max": 13.42742919921875,
+   "e2e_p95": 19.327459374450846,
+   "tokens_per_s": 57.062566150645054,
+   "slo_offered_diff": [
+    -0.20061696046580124,
+    -0.31011213448964614,
+    -0.09112178644195632,
+    5,
+    5
+   ],
+   "slo_decode_diff": [
+    -0.004622620938853073,
+    -0.025475937735114956,
+    0.01623069585740881,
+    2,
+    5
+   ]
+  },
+  "fixedkv8": {
+   "n_seeds": 5,
+   "slo_5gib": 0.7993225434664433,
+   "slo_4gib": 0.8314312108833478,
+   "slo_served": 0.7993225434664433,
+   "slo_decode": 0.5669677296659781,
+   "shed": 0,
+   "wired_max": 13.579010009765625,
+   "e2e_p95": 17.666299137579475,
+   "tokens_per_s": 57.778846532186265,
+   "slo_offered_diff": [
+    0.020955258242159512,
+    -0.05200387879462052,
+    0.09391439527893955,
+    1,
+    5
+   ],
+   "slo_decode_diff": [
+    0.04265318121049992,
+    -0.04089416720176277,
+    0.12620052962276262,
+    1,
+    5
+   ]
+  },
+  "load_on_demand": {
+   "n_seeds": 5,
+   "slo_5gib": 0.6284485997876,
+   "slo_4gib": 0.6538872888289798,
+   "slo_served": 0.6284485997876,
+   "slo_decode": 0.46221914532632047,
+   "shed": 0,
+   "wired_max": 12.102325439453125,
+   "e2e_p95": 27.16239814883709,
+   "tokens_per_s": 56.20699306510655,
+   "slo_offered_diff": [
+    -0.14991868543668363,
+    -0.2345174076630385,
+    -0.06531996321032876,
+    5,
+    5
+   ],
+   "slo_decode_diff": [
+    -0.06209540312915764,
+    -0.12492115217913086,
+    0.0007303459208155769,
+    5,
+    5
+   ]
+  },
+  "pressure_aware": {
+   "n_seeds": 5,
+   "slo_5gib": 0.5561312174993616,
+   "slo_4gib": 0.6819363363900797,
+   "slo_served": 0.5572590370482338,
+   "slo_decode": 0.46514330703481105,
+   "shed": 1,
+   "wired_max": 13.039276123046875,
+   "e2e_p95": 17.647278414882457,
+   "tokens_per_s": 57.842000086049055,
+   "slo_offered_diff": [
+    -0.22223606772492213,
+    -0.3489661843561333,
+    -0.09550595109371096,
+    5,
+    5
+   ],
+   "slo_decode_diff": [
+    -0.05917124142066703,
+    -0.16713726830001824,
+    0.04879478545868418,
+    4,
+    5
+   ]
+  },
+  "pressure_aware_tuned": {
+   "n_seeds": 5,
+   "slo_5gib": 0.6959163488362241,
+   "slo_4gib": 0.709728316649714,
+   "slo_served": 0.7002544668585526,
+   "slo_decode": 0.5282265957721928,
+   "shed": 2,
+   "wired_max": 13.313217163085938,
+   "e2e_p95": 16.14330096126068,
+   "tokens_per_s": 57.96148656275459,
+   "slo_offered_diff": [
+    -0.08245093638805952,
+    -0.1922541444534448,
+    0.02735227167732575,
+    3,
+    5
+   ],
+   "slo_decode_diff": [
+    0.003912047316714596,
+    -0.11181995243777453,
+    0.11964404707120373,
+    3,
+    5
+   ]
+  },
+  "static_partition": {
+   "n_seeds": 5,
+   "slo_5gib": 0.7999952032578499,
+   "slo_4gib": 0.8217208330973303,
+   "slo_served": 0.7999952032578499,
+   "slo_decode": 0.5587105584967993,
+   "shed": 0,
+   "wired_max": 13.637527465820312,
+   "e2e_p95": 19.66161640937716,
+   "tokens_per_s": 57.22089410870293,
+   "slo_offered_diff": [
+    0.021627918033566295,
+    -0.08796667126669265,
+    0.13122250733382523,
+    2,
+    5
+   ],
+   "slo_decode_diff": [
+    0.03439601004132127,
+    -0.10770508210627301,
+    0.17649710218891557,
+    2,
+    5
+   ]
+  },
+  "unmanaged": {
+   "n_seeds": 5,
+   "slo_5gib": 0.7783672852242836,
+   "slo_4gib": 0.8112550133756123,
+   "slo_served": 0.7783672852242836,
+   "slo_decode": 0.5243145484554781,
+   "shed": 0,
+   "wired_max": 13.536849975585938,
+   "e2e_p95": 20.21909578415361,
+   "tokens_per_s": 56.906340296157246
+  },
+  "window4096": {
+   "n_seeds": 5,
+   "slo_5gib": 0.7793961679054371,
+   "slo_4gib": 0.8267198740133294,
+   "slo_served": 0.7793961679054371,
+   "slo_decode": 0.5152674749626719,
+   "shed": 0,
+   "wired_max": 13.792068481445312,
+   "e2e_p95": 20.455016927688114,
+   "tokens_per_s": 56.98295436053763,
+   "slo_offered_diff": [
+    0.0010288826811535312,
+    -0.11168363929096899,
+    0.11374140465327605,
+    2,
+    5
+   ],
+   "slo_decode_diff": [
+    -0.009047073492806224,
+    -0.10256725475556178,
+    0.08447310776994932,
+    2,
+    5
+   ]
+  }
+ },
+ "B1_no_trip": false,
+ "B2_unmanaged_within_0.05_of_4GiB": true,
+ "B3": false,
+ "B4": true,
+ "B5": true,
+ "load1.5_partial": [
+  {
+   "policy": "edf_cap2",
+   "seed": 11,
+   "slo_offered": 0.329,
+   "aborted": false,
+   "wired_max": 13.501
+  },
+  {
+   "policy": "fixedkv8",
+   "seed": 11,
+   "slo_offered": 0.671,
+   "aborted": false,
+   "wired_max": 14.026
+  },
+  {
+   "policy": "load_on_demand",
+   "seed": 11,
+   "slo_offered": 0.585,
+   "aborted": false,
+   "wired_max": 11.569
+  },
+  {
+   "policy": "pressure_aware",
+   "seed": 11,
+   "slo_offered": 0.451,
+   "aborted": false,
+   "wired_max": 13.09
+  },
+  {
+   "policy": "pressure_aware_tuned",
+   "seed": 11,
+   "slo_offered": 0.378,
+   "aborted": false,
+   "wired_max": 13.736
+  },
+  {
+   "policy": "static_partition",
+   "seed": 11,
+   "slo_offered": 0.671,
+   "aborted": false,
+   "wired_max": 13.743
+  },
+  {
+   "policy": "unmanaged",
+   "seed": 11,
+   "slo_offered": 0.659,
+   "aborted": false,
+   "wired_max": 13.876
+  },
+  {
+   "policy": "window4096",
+   "seed": 11,
+   "slo_offered": 0.671,
+   "aborted": false,
+   "wired_max": 14.157
+  },
+  {
+   "policy": "edf_cap2",
+   "seed": 12,
+   "slo_offered": 0.154,
+   "aborted": false,
+   "wired_max": 13.201
+  },
+  {
+   "policy": "fixedkv8",
+   "seed": 12,
+   "slo_offered": 0.41,
+   "aborted": false,
+   "wired_max": 13.925
+  },
+  {
+   "policy": "unmanaged",
+   "seed": 12,
+   "slo_offered": 0.359,
+   "aborted": false,
+   "wired_max": 13.688
+  },
+  {
+   "policy": "window4096",
+   "seed": 12,
+   "slo_offered": 0.346,
+   "aborted": true,
+   "wired_max": 13.953
+  }
+ ]
+}

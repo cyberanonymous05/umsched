@@ -1,0 +1,223 @@
+model,variant,trial,depth,key,answer,correct
+Llama-3.2-1B-Instruct,k4v8,0,0.8177710407756604,95041,95041. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,0,0.8177710407756604,95041,95041. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,0,0.8177710407756604,95041,95041. Remember it.<|eot_id|>,1
+Llama-3.2-1B-Instruct,kchan,0,0.8177710407756604,95041,95041. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,1,0.2801657519924735,62046,62046. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,1,0.2801657519924735,62046,62046. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,1,0.2801657519924735,62046,62046. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,1,0.2801657519924735,62046,62046. Remember it.<|eot_id|>,1
+Llama-3.2-1B-Instruct,k4v8,2,0.7988427563170095,14997,14997. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,2,0.7988427563170095,14997,14997. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,2,0.7988427563170095,14997,14997. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,2,0.7988427563170095,14997,14997. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,3,0.756982734706213,92136,92136. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,3,0.756982734706213,92136,92136. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,3,0.756982734706213,92136,92136. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,3,0.756982734706213,92136,92136. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,4,0.47434796227497666,21829,21829. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,4,0.47434796227497666,21829,21829. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,4,0.47434796227497666,21829,21829.<|eot_id|><|start_header_id|>assistant,1
+Llama-3.2-1B-Instruct,kchan,4,0.47434796227497666,21829,"21829. 
+
+ = = =",1
+Llama-3.2-1B-Instruct,k4v8,5,0.32274048968061864,83481,83481. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,5,0.32274048968061864,83481,83481. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,5,0.32274048968061864,83481,83481. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,5,0.32274048968061864,83481,83481. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,6,0.4560610447061173,74752,74752. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,6,0.4560610447061173,74752,74752. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,6,0.4560610447061173,74752,74752. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,6,0.4560610447061173,74752,74752. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,7,0.542797881659594,53033,53033. Remember it. It,1
+Llama-3.2-1B-Instruct,k8v4,7,0.542797881659594,53033,53033. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,7,0.542797881659594,53033,"53033. 
+
+ = = =",1
+Llama-3.2-1B-Instruct,kchan,7,0.542797881659594,53033,"53033. 
+
+ = = Pass",1
+Llama-3.2-1B-Instruct,k4v8,8,0.7341295353710025,55850,55850. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,8,0.7341295353710025,55850,55850. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,8,0.7341295353710025,55850,55850. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,8,0.7341295353710025,55850,55850. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,9,0.8911681181455079,73024,73024. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,9,0.8911681181455079,73024,"73024.
+
+ = = = =",1
+Llama-3.2-1B-Instruct,sink16,9,0.8911681181455079,73024,"73024.
+
+ = = = =",1
+Llama-3.2-1B-Instruct,kchan,9,0.8911681181455079,73024,"73024.
+
+ = = = =",1
+Llama-3.2-1B-Instruct,k4v8,10,0.22816962708627564,51960,51960. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,10,0.22816962708627564,51960,51960. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,10,0.22816962708627564,51960,51960. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,10,0.22816962708627564,51960,51960. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,11,0.1351536063691067,87170,87170. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,11,0.1351536063691067,87170,87170. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,11,0.1351536063691067,87170,87170. Remember it.<|eot_id|>,1
+Llama-3.2-1B-Instruct,kchan,11,0.1351536063691067,87170,87170. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,12,0.5119110562170962,50028,50028. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,12,0.5119110562170962,50028,50028. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,12,0.5119110562170962,50028,50028. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,12,0.5119110562170962,50028,50028. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,13,0.8337342185542819,97323,97323. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,13,0.8337342185542819,97323,97323. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,13,0.8337342185542819,97323,97323. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,13,0.8337342185542819,97323,"97323. 
+
+ = = The",1
+Llama-3.2-1B-Instruct,k4v8,14,0.5112941172796112,84111,84111. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,14,0.5112941172796112,84111,84111. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,14,0.5112941172796112,84111,84111. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,14,0.5112941172796112,84111,84111. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,15,0.2980119376218647,33964,33964. Remember it.<|eot_id|>,1
+Llama-3.2-1B-Instruct,k8v4,15,0.2980119376218647,33964,"33964. 
+
+ = = Awards",1
+Llama-3.2-1B-Instruct,sink16,15,0.2980119376218647,33964,33964. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,15,0.2980119376218647,33964,"33964. 
+
+ = = Awards",1
+Llama-3.2-1B-Instruct,k4v8,16,0.2539217151882485,99392,99392. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,16,0.2539217151882485,99392,99392. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,16,0.2539217151882485,99392,"99392.
+
+ = = The Heart",1
+Llama-3.2-1B-Instruct,kchan,16,0.2539217151882485,99392,99392. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,17,0.26048537918959613,97211,97211. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,17,0.26048537918959613,97211,97211. Remember it. V,1
+Llama-3.2-1B-Instruct,sink16,17,0.26048537918959613,97211,97211. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,17,0.26048537918959613,97211,97211. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,18,0.10298739364166076,74887,74887. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,18,0.10298739364166076,74887,74887. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,18,0.10298739364166076,74887,74887. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,18,0.10298739364166076,74887,74887. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,19,0.2235688648491519,65578,"65578.
+
+ = = = The",1
+Llama-3.2-1B-Instruct,k8v4,19,0.2235688648491519,65578,"65578.
+
+ = = = Operation",1
+Llama-3.2-1B-Instruct,sink16,19,0.2235688648491519,65578,65578. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,19,0.2235688648491519,65578,"65578.
+
+ = = = =",1
+Llama-3.2-1B-Instruct,k4v8,20,0.8042657231846629,58042,"58042. 
+
+ = = =",1
+Llama-3.2-1B-Instruct,k8v4,20,0.8042657231846629,58042,58042. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,20,0.8042657231846629,58042,58042. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,20,0.8042657231846629,58042,58042. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,21,0.7777201970926955,26760,"26760. 
+
+ = =",1
+Llama-3.2-1B-Instruct,k8v4,21,0.7777201970926955,26760,26760. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,21,0.7777201970926955,26760,"26760.
+
+ = = = =",1
+Llama-3.2-1B-Instruct,kchan,21,0.7777201970926955,26760,26760. Remember it. One,1
+Llama-3.2-1B-Instruct,k4v8,22,0.6934167578894856,73713,73713. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,22,0.6934167578894856,73713,73713. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,22,0.6934167578894856,73713,"73713.
+
+ = = = =",1
+Llama-3.2-1B-Instruct,kchan,22,0.6934167578894856,73713,73713. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,23,0.532915057101191,52616,52616. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,23,0.532915057101191,52616,52616. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,23,0.532915057101191,52616,52616. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,23,0.532915057101191,52616,52616. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,24,0.7970715013543045,75410,75410. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,24,0.7970715013543045,75410,75410. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,24,0.7970715013543045,75410,75410. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,24,0.7970715013543045,75410,75410. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,25,0.5785472537657704,71741,71741. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,25,0.5785472537657704,71741,71741. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,25,0.5785472537657704,71741,71741. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,25,0.5785472537657704,71741,71741. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,26,0.41010544088858303,19740,19740. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,26,0.41010544088858303,19740,19740. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,26,0.41010544088858303,19740,19740.<|eot_id|><|start_header_id|><|start_header_id|><|start_header_id|>,1
+Llama-3.2-1B-Instruct,kchan,26,0.41010544088858303,19740,"19740. 
+
+ = = =",1
+Llama-3.2-1B-Instruct,k4v8,27,0.2201597832563615,63849,"63849. 
+
+ = = =",1
+Llama-3.2-1B-Instruct,k8v4,27,0.2201597832563615,63849,"63849. 
+
+ = = =",1
+Llama-3.2-1B-Instruct,sink16,27,0.2201597832563615,63849,63849. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,27,0.2201597832563615,63849,"63849. 
+
+ = = =",1
+Llama-3.2-1B-Instruct,k4v8,28,0.40355693724025,44342,44342. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,28,0.40355693724025,44342,44342.<|eot_id|><|start_header_id|><|start_header_id|><|start_header_id|>,1
+Llama-3.2-1B-Instruct,sink16,28,0.40355693724025,44342,"44342. 
+
+ = = =",1
+Llama-3.2-1B-Instruct,kchan,28,0.40355693724025,44342,44342.<|eot_id|><|start_header_id|><|start_header_id|><|start_header_id|>,1
+Llama-3.2-1B-Instruct,k4v8,29,0.5719933544084882,61784,61784. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,29,0.5719933544084882,61784,61784. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,29,0.5719933544084882,61784,61784. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,29,0.5719933544084882,61784,61784. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,30,0.6103972646306658,49553,49553.<|eot_id|><|start_header_id|><|start_header_id|><|start_header_id|>,1
+Llama-3.2-1B-Instruct,k8v4,30,0.6103972646306658,49553,"49553.
+
+ = = = =",1
+Llama-3.2-1B-Instruct,sink16,30,0.6103972646306658,49553,49553. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,30,0.6103972646306658,49553,49553. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,31,0.22063041533469496,59243,59243. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,31,0.22063041533469496,59243,59243. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,31,0.22063041533469496,59243,59243. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,31,0.22063041533469496,59243,59243. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,32,0.2916511694636187,60547,60547. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,32,0.2916511694636187,60547,60547. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,32,0.2916511694636187,60547,60547. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,32,0.2916511694636187,60547,60547. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,33,0.17736327514539652,14703,14703. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,33,0.17736327514539652,14703,"14703. 
+
+ = = =",1
+Llama-3.2-1B-Instruct,sink16,33,0.17736327514539652,14703,14703. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,33,0.17736327514539652,14703,14703. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,34,0.27200322988470405,46549,46549. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,34,0.27200322988470405,46549,46549. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,34,0.27200322988470405,46549,46549. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,34,0.27200322988470405,46549,46549. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,35,0.3403360651832562,10683,"10683.
+
+ = = = =",1
+Llama-3.2-1B-Instruct,k8v4,35,0.3403360651832562,10683,10683. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,35,0.3403360651832562,10683,10683. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,35,0.3403360651832562,10683,10683. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,36,0.629771790670763,54735,"54735. 
+
+ = = =",1
+Llama-3.2-1B-Instruct,k8v4,36,0.629771790670763,54735,54735. Remember it.<|eot_id|>,1
+Llama-3.2-1B-Instruct,sink16,36,0.629771790670763,54735,"54735. 
+
+ = = =",1
+Llama-3.2-1B-Instruct,kchan,36,0.629771790670763,54735,"54735. 
+
+ = = =",1
+Llama-3.2-1B-Instruct,k4v8,37,0.7760594566996424,57973,57973. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,37,0.7760594566996424,57973,57973. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,37,0.7760594566996424,57973,57973. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,37,0.7760594566996424,57973,57973. Remember it.<|eot_id|>,1
+Llama-3.2-1B-Instruct,k4v8,38,0.8231334305567415,53442,53442. Remember it.,1
+Llama-3.2-1B-Instruct,k8v4,38,0.8231334305567415,53442,53442. Remember it.,1
+Llama-3.2-1B-Instruct,sink16,38,0.8231334305567415,53442,53442. Remember it.,1
+Llama-3.2-1B-Instruct,kchan,38,0.8231334305567415,53442,53442. Remember it.,1
+Llama-3.2-1B-Instruct,k4v8,39,0.21636796300874153,96452,"96452. 
+
+ = = =",1
+Llama-3.2-1B-Instruct,k8v4,39,0.21636796300874153,96452,96452. Remember it.<|eot_id|>,1
+Llama-3.2-1B-Instruct,sink16,39,0.21636796300874153,96452,"96452.
+
+ = = = =",1
+Llama-3.2-1B-Instruct,kchan,39,0.21636796300874153,96452,"96452. 
+
+ = = =",1

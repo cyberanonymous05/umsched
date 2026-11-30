@@ -1,0 +1,88 @@
+Loading weights:   0%|          | 0/326 [00:00<?, ?it/s]Loading weights: 100%|██████████| 326/326 [00:00<00:00, 13345.27it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (288936 > 131072). Running this sequence through the model will result in indexing errors
+SmolLM3-3B diag: mean max/median key-channel ratio 3.2
+== SmolLM3-3B diag done
+SmolLM3-3B nll ctx=2048 w=0 k4v8=-0.014 k8v4=+0.016 sink16=+0.022 kchan=+0.002 (base4 +0.043)
+SmolLM3-3B nll ctx=2048 w=1 k4v8=+0.007 k8v4=+0.011 sink16=+0.029 kchan=+0.004 (base4 +0.019)
+SmolLM3-3B nll ctx=2048 w=2 k4v8=+0.031 k8v4=+0.001 sink16=+0.021 kchan=+0.009 (base4 +0.011)
+SmolLM3-3B nll ctx=2048 w=3 k4v8=+0.009 k8v4=-0.013 sink16=+0.008 kchan=-0.017 (base4 -0.023)
+SmolLM3-3B nll ctx=2048 w=4 k4v8=+0.026 k8v4=-0.005 sink16=+0.006 kchan=-0.004 (base4 +0.023)
+SmolLM3-3B nll ctx=2048 w=5 k4v8=+0.031 k8v4=+0.007 sink16=+0.035 kchan=+0.010 (base4 +0.034)
+SmolLM3-3B nll ctx=2048 w=6 k4v8=-0.002 k8v4=-0.004 sink16=+0.001 kchan=+0.022 (base4 -0.019)
+SmolLM3-3B nll ctx=2048 w=7 k4v8=+0.021 k8v4=+0.007 sink16=+0.023 kchan=-0.001 (base4 +0.023)
+SmolLM3-3B nll ctx=2048 w=8 k4v8=+0.002 k8v4=+0.036 sink16=+0.003 kchan=-0.025 (base4 -0.035)
+SmolLM3-3B nll ctx=2048 w=9 k4v8=+0.083 k8v4=-0.017 sink16=+0.055 kchan=-0.010 (base4 +0.052)
+SmolLM3-3B nll ctx=2048 w=10 k4v8=+0.001 k8v4=+0.003 sink16=-0.015 kchan=+0.016 (base4 +0.035)
+SmolLM3-3B nll ctx=2048 w=11 k4v8=+0.015 k8v4=+0.004 sink16=+0.002 kchan=+0.019 (base4 +0.024)
+SmolLM3-3B nll ctx=2048 w=12 k4v8=+0.000 k8v4=+0.002 sink16=+0.012 kchan=+0.018 (base4 +0.005)
+SmolLM3-3B nll ctx=2048 w=13 k4v8=+0.042 k8v4=+0.001 sink16=-0.022 kchan=-0.001 (base4 +0.018)
+SmolLM3-3B nll ctx=2048 w=14 k4v8=+0.017 k8v4=+0.003 sink16=+0.009 kchan=-0.018 (base4 +0.021)
+SmolLM3-3B nll ctx=2048 w=15 k4v8=-0.036 k8v4=+0.020 sink16=-0.034 kchan=-0.000 (base4 -0.022)
+SmolLM3-3B nll ctx=2048 w=16 k4v8=-0.019 k8v4=+0.014 sink16=-0.020 kchan=+0.022 (base4 -0.013)
+SmolLM3-3B nll ctx=2048 w=17 k4v8=+0.070 k8v4=+0.007 sink16=+0.049 kchan=+0.018 (base4 +0.044)
+SmolLM3-3B nll ctx=2048 w=18 k4v8=+0.045 k8v4=-0.018 sink16=-0.005 kchan=-0.018 (base4 +0.021)
+SmolLM3-3B nll ctx=2048 w=19 k4v8=+0.086 k8v4=-0.004 sink16=+0.041 kchan=+0.008 (base4 +0.029)
+SmolLM3-3B nll ctx=8192 w=0 k4v8=-0.010 k8v4=-0.000 sink16=-0.016 kchan=-0.007 (base4 -0.002)
+SmolLM3-3B nll ctx=8192 w=1 k4v8=+0.021 k8v4=+0.005 sink16=+0.030 kchan=+0.000 (base4 +0.033)
+SmolLM3-3B nll ctx=8192 w=2 k4v8=+0.033 k8v4=-0.021 sink16=+0.038 kchan=-0.022 (base4 +0.048)
+SmolLM3-3B nll ctx=8192 w=3 k4v8=-0.021 k8v4=-0.000 sink16=-0.013 kchan=+0.015 (base4 +0.014)
+SmolLM3-3B nll ctx=8192 w=4 k4v8=+0.055 k8v4=-0.034 sink16=+0.041 kchan=-0.008 (base4 +0.043)
+SmolLM3-3B nll ctx=8192 w=5 k4v8=+0.007 k8v4=+0.000 sink16=-0.036 kchan=-0.033 (base4 -0.014)
+SmolLM3-3B nll ctx=8192 w=6 k4v8=+0.019 k8v4=-0.005 sink16=+0.001 kchan=-0.015 (base4 -0.075)
+SmolLM3-3B nll ctx=8192 w=7 k4v8=+0.031 k8v4=-0.007 sink16=+0.017 kchan=-0.024 (base4 +0.002)
+SmolLM3-3B nll ctx=8192 w=8 k4v8=-0.009 k8v4=-0.012 sink16=+0.008 kchan=-0.021 (base4 +0.038)
+SmolLM3-3B nll ctx=8192 w=9 k4v8=+0.011 k8v4=-0.009 sink16=+0.018 kchan=+0.008 (base4 +0.058)
+SmolLM3-3B nll ctx=8192 w=10 k4v8=+0.030 k8v4=+0.012 sink16=+0.045 kchan=+0.003 (base4 +0.011)
+SmolLM3-3B nll ctx=8192 w=11 k4v8=+0.106 k8v4=-0.011 sink16=+0.107 kchan=-0.014 (base4 +0.178)
+SmolLM3-3B nll ctx=8192 w=12 k4v8=+0.083 k8v4=+0.007 sink16=+0.076 kchan=-0.009 (base4 +0.075)
+SmolLM3-3B nll ctx=8192 w=13 k4v8=+0.059 k8v4=+0.011 sink16=+0.045 kchan=+0.034 (base4 +0.075)
+SmolLM3-3B nll ctx=8192 w=14 k4v8=+0.063 k8v4=+0.015 sink16=+0.084 kchan=+0.023 (base4 +0.052)
+SmolLM3-3B nll ctx=8192 w=15 k4v8=-0.010 k8v4=-0.012 sink16=-0.003 kchan=-0.021 (base4 +0.045)
+SmolLM3-3B nll ctx=8192 w=16 k4v8=-0.003 k8v4=-0.012 sink16=+0.051 kchan=+0.001 (base4 -0.001)
+SmolLM3-3B nll ctx=8192 w=17 k4v8=-0.024 k8v4=+0.002 sink16=-0.045 kchan=+0.006 (base4 -0.034)
+SmolLM3-3B nll ctx=8192 w=18 k4v8=+0.012 k8v4=+0.004 sink16=+0.064 kchan=-0.010 (base4 +0.041)
+SmolLM3-3B nll ctx=8192 w=19 k4v8=+0.101 k8v4=-0.003 sink16=+0.073 kchan=+0.009 (base4 +0.038)
+== SmolLM3-3B nll done
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+SmolLM3-3B passkey t=0 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=1 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=2 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=3 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=4 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=5 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=6 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=7 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=8 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=9 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=10 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=11 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=12 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=13 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=14 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=15 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=16 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=17 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=18 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=19 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=20 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=21 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=22 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=23 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=24 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=25 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=26 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=27 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=28 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=29 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=30 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=31 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=32 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=33 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=34 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=35 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=36 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=37 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=38 k4v8=1 k8v4=1 sink16=1 kchan=1
+SmolLM3-3B passkey t=39 k4v8=1 k8v4=1 sink16=1 kchan=1
+== SmolLM3-3B passkey done
+ALLDONE

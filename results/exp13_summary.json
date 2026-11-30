@@ -1,0 +1,197 @@
+{
+ "version": "version: 0.6.0 (build 11429, commit d81235049)",
+ "extractor": {
+  "name": "Llama-3.2-1B",
+  "kv_cells": 8448,
+  "kv_mib_f16": 264.0,
+  "kv_mib_q8": 140.25,
+  "kv_change_pct": -46.875,
+  "ub512": {
+   "gpu_above_weights_mib": {
+    "f16": 336.26,
+    "q8_0": 212.54000000000002
+   },
+   "gpu_change_pct": -36.792957830250394,
+   "all_above_weights_mib": {
+    "f16": 360.53,
+    "q8_0": 236.84000000000003
+   },
+   "all_change_pct": -34.3078245915735,
+   "compute_mtl_mib": {
+    "f16": 72.26,
+    "q8_0": 72.29
+   },
+   "ttft_ratio_q8": 1.0302135026866557,
+   "decode_ratio_q8": 1.067527394886288
+  },
+  "ub2048": {
+   "gpu_above_weights_mib": {
+    "f16": 553.05,
+    "q8_0": 429.34
+   },
+   "gpu_change_pct": -22.368682759244184,
+   "all_above_weights_mib": {
+    "f16": 650.1199999999999,
+    "q8_0": 526.4399999999999
+   },
+   "all_change_pct": -19.024180151356674,
+   "compute_mtl_mib": {
+    "f16": 289.05,
+    "q8_0": 289.09
+   },
+   "ttft_ratio_q8": 1.0135632209903607,
+   "decode_ratio_q8": 0.9467526859626846
+  },
+  "fa_off_compute_mib": {
+   "512": 562.51,
+   "2048": 2250.04
+  },
+  "fa_off_bytes_per_added_score": 4.261439393939394,
+  "fa_off_q8_refused": true,
+  "wired": {
+   "faoff_f16_ub512": {
+    "metal_buffers_gib": 1.5520703125,
+    "d_wired_idle_gib": 1.556182861328125,
+    "d_wired_req_peak_gib": 1.6064453125,
+    "d_wired_after_req_gib": 1.567413330078125,
+    "idle_over_buffers": 1.0026497181184406
+   },
+   "faon_q8_0_ub512": {
+    "metal_buffers_gib": 0.9524902343749999,
+    "d_wired_idle_gib": 0.95501708984375,
+    "d_wired_req_peak_gib": 0.9940643310546876,
+    "d_wired_after_req_gib": 0.952972412109375,
+    "idle_over_buffers": 1.002652893832983
+   },
+   "faon_f16_ub2048": {
+    "metal_buffers_gib": 1.28501953125,
+    "d_wired_idle_gib": 1.2880401611328125,
+    "d_wired_req_peak_gib": 1.53497314453125,
+    "d_wired_after_req_gib": 1.4100189208984375,
+    "idle_over_buffers": 1.0023506490052134
+   },
+   "faon_f16_ub512": {
+    "metal_buffers_gib": 1.073310546875,
+    "d_wired_idle_gib": 1.0290298461914062,
+    "d_wired_req_peak_gib": 1.172760009765625,
+    "d_wired_after_req_gib": 0.8497314453125,
+    "idle_over_buffers": 0.9587438129509495
+   },
+   "faoff_f16_ub2048": {
+    "metal_buffers_gib": 3.200048828125,
+    "d_wired_idle_gib": 3.194061279296875,
+    "d_wired_req_peak_gib": 3.233062744140625,
+    "d_wired_after_req_gib": 3.1907196044921875,
+    "idle_over_buffers": 0.998128919541633
+   },
+   "faon_q8_0_ub2048": {
+    "metal_buffers_gib": 1.1642089843749999,
+    "d_wired_idle_gib": 1.16363525390625,
+    "d_wired_req_peak_gib": 1.2030029296875,
+    "d_wired_after_req_gib": 1.164398193359375,
+    "idle_over_buffers": 0.9995071928868012
+   }
+  },
+  "idle_over_buffers_range": [
+   0.9587438129509495,
+   1.002652893832983
+  ]
+ },
+ "router": {
+  "name": "Qwen3-0.6B",
+  "kv_cells": 8448,
+  "kv_mib_f16": 924.0,
+  "kv_mib_q8": 490.88,
+  "kv_change_pct": -46.87445887445888,
+  "ub512": {
+   "gpu_above_weights_mib": {
+    "f16": 997.46,
+    "q8_0": 556.67
+   },
+   "gpu_change_pct": -44.19124576424118,
+   "all_above_weights_mib": {
+    "f16": 1013.73,
+    "q8_0": 573.02
+   },
+   "all_change_pct": -43.474100598778776,
+   "compute_mtl_mib": {
+    "f16": 73.46,
+    "q8_0": 65.79
+   },
+   "ttft_ratio_q8": 1.0980686245515145,
+   "decode_ratio_q8": 0.7713243704952063
+  },
+  "ub2048": {
+   "gpu_above_weights_mib": {
+    "f16": 1088.46,
+    "q8_0": 629.67
+   },
+   "gpu_change_pct": -42.15037759770686,
+   "all_above_weights_mib": {
+    "f16": 1153.53,
+    "q8_0": 694.8199999999999
+   },
+   "all_change_pct": -39.76576248558772,
+   "compute_mtl_mib": {
+    "f16": 164.46,
+    "q8_0": 138.79
+   },
+   "ttft_ratio_q8": 1.046640172161792,
+   "decode_ratio_q8": 0.7682964703810059
+  },
+  "fa_off_compute_mib": {
+   "512": 302.51,
+   "2048": 1210.04
+  },
+  "fa_off_bytes_per_added_score": 4.583484848484848,
+  "fa_off_q8_refused": true,
+  "wired": {
+   "faoff_f16_ub512": {
+    "metal_buffers_gib": 1.78775390625,
+    "d_wired_idle_gib": 1.646270751953125,
+    "d_wired_req_peak_gib": 2.094085693359375,
+    "d_wired_after_req_gib": 1.8542633056640625,
+    "idle_over_buffers": 0.9208598265106573
+   },
+   "faon_q8_0_ub512": {
+    "metal_buffers_gib": 1.13361328125,
+    "d_wired_idle_gib": 1.1441726684570312,
+    "d_wired_req_peak_gib": 1.3305435180664062,
+    "d_wired_after_req_gib": 1.0178604125976562,
+    "idle_over_buffers": 1.0093148054823315
+   },
+   "faon_f16_ub2048": {
+    "metal_buffers_gib": 1.6529394531250001,
+    "d_wired_idle_gib": 1.555938720703125,
+    "d_wired_req_peak_gib": 1.546234130859375,
+    "d_wired_after_req_gib": 1.4355697631835938,
+    "idle_over_buffers": 0.9413162216931248
+   },
+   "faon_f16_ub512": {
+    "metal_buffers_gib": 1.5640722656250001,
+    "d_wired_idle_gib": 1.5635223388671875,
+    "d_wired_req_peak_gib": 1.6040496826171875,
+    "d_wired_after_req_gib": 1.627593994140625,
+    "idle_over_buffers": 0.9996484006718239
+   },
+   "faoff_f16_ub2048": {
+    "metal_buffers_gib": 2.674013671875,
+    "d_wired_idle_gib": 2.677093505859375,
+    "d_wired_req_peak_gib": 2.720245361328125,
+    "d_wired_after_req_gib": 2.6748504638671875,
+    "idle_over_buffers": 1.0011517644867596
+   },
+   "faon_q8_0_ub2048": {
+    "metal_buffers_gib": 1.20490234375,
+    "d_wired_idle_gib": 1.2076263427734375,
+    "d_wired_req_peak_gib": 1.248504638671875,
+    "d_wired_after_req_gib": 1.20660400390625,
+    "idle_over_buffers": 1.0022607633204195
+   }
+  },
+  "idle_over_buffers_range": [
+   0.9208598265106573,
+   1.0093148054823315
+  ]
+ }
+}

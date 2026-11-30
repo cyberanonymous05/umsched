@@ -1,0 +1,69 @@
+{
+ "s_fit": 0.71,
+ "fit_cells": 5,
+ "uncalibrated_on_fit_cells": {
+  "cells": 5,
+  "mean_signed_error": 2.384,
+  "mean_abs_error": 2.384,
+  "max_abs_error": 3.108,
+  "passes": false
+ },
+ "V1_unmanaged_load1.5": {
+  "cells": 5,
+  "mean_signed_error": 0.003,
+  "mean_abs_error": 0.271,
+  "max_abs_error": 0.492,
+  "passes": true,
+  "uncalibrated_s1": {
+   "cells": 5,
+   "mean_signed_error": 2.506,
+   "mean_abs_error": 2.506,
+   "max_abs_error": 2.95,
+   "passes": false
+  },
+  "by_policy": {
+   "unmanaged": 0.003
+  }
+ },
+ "V2_ballast5_admission_policies": {
+  "cells": 10,
+  "mean_signed_error": -0.663,
+  "mean_abs_error": 0.724,
+  "max_abs_error": 1.157,
+  "passes": false,
+  "uncalibrated_s1": {
+   "cells": 10,
+   "mean_signed_error": 1.216,
+   "mean_abs_error": 1.216,
+   "max_abs_error": 2.474,
+   "passes": false
+  },
+  "by_policy": {
+   "edf_cap2": -1.025,
+   "pressure_aware_tuned": -0.301
+  }
+ },
+ "V3_all_other_ballast4": {
+  "cells": 60,
+  "mean_signed_error": -0.384,
+  "mean_abs_error": 0.547,
+  "max_abs_error": 1.718,
+  "passes": true,
+  "uncalibrated_s1": {
+   "cells": 60,
+   "mean_signed_error": 1.66,
+   "mean_abs_error": 1.664,
+   "max_abs_error": 3.217,
+   "passes": false
+  },
+  "by_policy": {
+   "edf_cap2": -1.132,
+   "load_on_demand": -0.096,
+   "pressure_aware": -0.444,
+   "pressure_aware_tuned": -0.783,
+   "static_partition": 0.063,
+   "window4096": 0.085
+  }
+ },
+ "all_validation_sets_pass": false
+}

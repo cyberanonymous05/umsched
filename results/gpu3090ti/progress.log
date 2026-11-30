@@ -1,0 +1,45 @@
+[2026-11-27 17:12:03] preflight
+[2026-11-27 17:12:04] preflight OK: GPU 0 NVIDIA GeForce RTX 3090 Ti, 580.178.04, 24564 MiB, 215 GB free, 46 C
+[2026-11-27 17:14:03] preflight
+[2026-11-27 17:14:03] preflight OK: GPU 0 NVIDIA GeForce RTX 3090 Ti, 580.178.04, 24564 MiB, 215 GB free, 46 C
+[2026-11-27 17:14:03] setting up venvs (first time: 10-20 min)
+[2026-11-27 17:18:04] downloading models (~45 GB; time depends on the network)
+[2026-11-27 17:23:23] T2 peaks, pinned MLX (about 15-30 min)
+[2026-11-27 17:27:19] T3 peaks, newest MLX, 16 and 8 bit (about 10-20 min)
+[2026-11-27 17:29:47] T4 rotating-window check, newest mlx-lm (about 15-30 min)
+[2026-11-27 17:34:27] T1 Qwen2.5-1.5B-Instruct (10-40 min per model)
+[2026-11-27 17:45:14] T1 granite-3.3-2b-instruct (10-40 min per model)
+[2026-11-27 18:02:21] T1 SmolLM3-3B (10-40 min per model)
+[2026-11-27 18:19:20] T1 Phi-4-mini-instruct (10-40 min per model)
+[2026-11-27 18:38:39] T1 Qwen3-8B (10-40 min per model)
+[2026-11-27 19:12:23] summarizing
+[2026-11-27 19:12:24] DONE. Bring back this file: /root/gpu3090_kit/gpu3090_results_20261127_1912.zip  sha256 15a14503941cd4a754991eb7355fbca964e38f1e7bedee4bc419baa016c18ec5
+2026-11-27 17:27:19	t2	OK
+2026-11-27 17:29:47	t3	OK
+2026-11-27 17:34:27	t4	OK
+2026-11-27 17:45:14	t1_Qwen2.5-1.5B-Instruct	OK
+2026-11-27 18:02:21	t1_granite-3.3-2b-instruct	OK
+2026-11-27 18:19:20	t1_SmolLM3-3B	OK
+2026-11-27 18:38:39	t1_Phi-4-mini-instruct	OK
+2026-11-27 19:12:23	t1_Qwen3-8B	OK
+[2026-11-27 19:21:26] preflight
+[2026-11-27 19:21:26] preflight OK: GPU 0 NVIDIA GeForce RTX 3090 Ti, 580.178.04, 24564 MiB, 153 GB free, 59 C
+[2026-11-27 19:21:27] setting up venvs (first time: 10-20 min)
+[2026-11-27 19:21:27] T2 peaks, pinned MLX (about 15-30 min)
+[2026-11-27 19:25:28] summarizing
+[2026-11-27 19:25:29] DONE. Bring back this file: /root/gpu3090_kit/gpu3090_results_20261127_1925.zip  sha256 f87a25080abeca9fa2d510419c8893c5445e3f9e9803b1a056ee663387219866
+2026-11-27 17:27:19	t2	OK
+2026-11-27 17:29:47	t3	OK
+2026-11-27 17:34:27	t4	OK
+2026-11-27 17:45:14	t1_Qwen2.5-1.5B-Instruct	OK
+2026-11-27 18:02:21	t1_granite-3.3-2b-instruct	OK
+2026-11-27 18:19:20	t1_SmolLM3-3B	OK
+2026-11-27 18:38:39	t1_Phi-4-mini-instruct	OK
+2026-11-27 19:12:23	t1_Qwen3-8B	OK
+2026-11-27 19:15:35	t3b_check	FAILED rc=1 (see out/logs/t3b_selfcheck.log)
+2026-11-27 19:20:56	t3b	OK
+2026-11-27 19:25:28	t2	OK
+[2026-11-27 19:33:22] preflight
+[2026-11-27 19:33:22] preflight OK: GPU 0 NVIDIA GeForce RTX 3090 Ti, 580.178.04, 24564 MiB, 153 GB free, 60 C
+[2026-11-27 19:33:22] setting up venvs (first time: 10-20 min)
+[2026-11-27 19:33:23] summarizing

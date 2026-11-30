@@ -1,0 +1,6 @@
+baseline,scenarios,mean_diff,scen_tuned_better,scen_tuned_worse,min_p
+unmanaged,15,-0.0223,1,14,0.0156
+fixedkv8,15,0.0226,13,2,0.1094
+edf_cap2,15,0.0366,12,3,0.0156
+pa_wired,15,0.0458,12,0,0.0156
+pa_wired_14,15,0.0926,15,0,0.0078

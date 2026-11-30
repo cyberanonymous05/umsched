@@ -1,0 +1,12 @@
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp04_q_router_1791136558.csv
+ctx=  2048 bits=16 mean_nll=3.3272 ppl=27.861
+ctx=  2048 bits= 8 mean_nll=3.3271 ppl=27.858
+ctx=  2048 bits= 4 mean_nll=6.0160 ppl=409.956
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp04_q_extractor_1791136570.csv
+ctx=  2048 bits=16 mean_nll=3.0312 ppl=20.722
+ctx=  2048 bits= 8 mean_nll=3.0306 ppl=20.710
+ctx=  2048 bits= 4 mean_nll=3.1783 ppl=24.007
+OUT /Users/USER/Desktop/quantum hypothesis/results/raw/exp04_q_summarizer_1791136586.csv
+ctx=  2048 bits=16 mean_nll=3.1680 ppl=23.760
+ctx=  2048 bits= 8 mean_nll=3.1670 ppl=23.737
+ctx=  2048 bits= 4 mean_nll=6.7802 ppl=880.273

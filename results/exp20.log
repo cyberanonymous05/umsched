@@ -1,0 +1,204 @@
+router passkey 0 fp16=1 uniform4=0 chan4=1
+router passkey 1 fp16=1 uniform4=0 chan4=1
+router passkey 2 fp16=1 uniform4=0 chan4=1
+router passkey 3 fp16=1 uniform4=0 chan4=1
+router passkey 4 fp16=1 uniform4=0 chan4=1
+router passkey 5 fp16=1 uniform4=0 chan4=1
+router passkey 6 fp16=1 uniform4=0 chan4=1
+router passkey 7 fp16=1 uniform4=0 chan4=1
+router passkey 8 fp16=1 uniform4=0 chan4=1
+router passkey 9 fp16=1 uniform4=0 chan4=1
+router passkey 10 fp16=1 uniform4=0 chan4=1
+router passkey 11 fp16=1 uniform4=0 chan4=1
+router passkey 12 fp16=1 uniform4=0 chan4=1
+router passkey 13 fp16=1 uniform4=0 chan4=1
+router passkey 14 fp16=1 uniform4=0 chan4=1
+router passkey 15 fp16=1 uniform4=0 chan4=1
+router passkey 16 fp16=1 uniform4=0 chan4=1
+router passkey 17 fp16=1 uniform4=0 chan4=1
+router passkey 18 fp16=1 uniform4=0 chan4=1
+router passkey 19 fp16=1 uniform4=0 chan4=1
+router passkey 20 fp16=1 uniform4=0 chan4=1
+router passkey 21 fp16=1 uniform4=0 chan4=1
+router passkey 22 fp16=1 uniform4=0 chan4=1
+router passkey 23 fp16=1 uniform4=0 chan4=1
+router passkey 24 fp16=1 uniform4=0 chan4=1
+router passkey 25 fp16=1 uniform4=0 chan4=1
+router passkey 26 fp16=1 uniform4=0 chan4=1
+router passkey 27 fp16=1 uniform4=0 chan4=1
+router passkey 28 fp16=1 uniform4=0 chan4=1
+router passkey 29 fp16=1 uniform4=0 chan4=1
+router passkey 30 fp16=1 uniform4=0 chan4=1
+router passkey 31 fp16=1 uniform4=0 chan4=1
+router passkey 32 fp16=1 uniform4=0 chan4=1
+router passkey 33 fp16=1 uniform4=0 chan4=1
+router passkey 34 fp16=1 uniform4=0 chan4=1
+router passkey 35 fp16=1 uniform4=0 chan4=1
+router passkey 36 fp16=1 uniform4=0 chan4=1
+router passkey 37 fp16=1 uniform4=0 chan4=1
+router passkey 38 fp16=1 uniform4=0 chan4=1
+router passkey 39 fp16=1 uniform4=0 chan4=1
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+router ablation 0 chk3b64=+0.025 chk2b64=+0.234 chk4b32=-0.007 chk4b128=+0.022
+router ablation 1 chk3b64=+0.030 chk2b64=+0.587 chk4b32=+0.031 chk4b128=-0.013
+router ablation 2 chk3b64=+0.069 chk2b64=+0.215 chk4b32=-0.025 chk4b128=-0.049
+router ablation 3 chk3b64=-0.072 chk2b64=+0.087 chk4b32=-0.017 chk4b128=+0.043
+router ablation 4 chk3b64=+0.035 chk2b64=+0.382 chk4b32=+0.013 chk4b128=-0.062
+router ablation 5 chk3b64=-0.094 chk2b64=-0.048 chk4b32=-0.013 chk4b128=-0.041
+router ablation 6 chk3b64=-0.012 chk2b64=+0.463 chk4b32=+0.154 chk4b128=+0.064
+router ablation 7 chk3b64=-0.045 chk2b64=-0.013 chk4b32=-0.044 chk4b128=-0.005
+router ablation 8 chk3b64=+0.013 chk2b64=+0.129 chk4b32=+0.013 chk4b128=+0.058
+router ablation 9 chk3b64=-0.003 chk2b64=+0.574 chk4b32=+0.121 chk4b128=+0.048
+router ablation 10 chk3b64=+0.055 chk2b64=+0.510 chk4b32=+0.121 chk4b128=-0.030
+router ablation 11 chk3b64=-0.062 chk2b64=+0.204 chk4b32=-0.018 chk4b128=+0.091
+router ablation 12 chk3b64=-0.064 chk2b64=+0.068 chk4b32=+0.015 chk4b128=+0.062
+router ablation 13 chk3b64=-0.012 chk2b64=+0.069 chk4b32=+0.024 chk4b128=+0.001
+router ablation 14 chk3b64=+0.037 chk2b64=+0.278 chk4b32=+0.024 chk4b128=+0.038
+router ablation 15 chk3b64=-0.029 chk2b64=+0.195 chk4b32=+0.017 chk4b128=+0.023
+router ablation 16 chk3b64=+0.065 chk2b64=+0.298 chk4b32=+0.065 chk4b128=+0.067
+router ablation 17 chk3b64=+0.144 chk2b64=+0.246 chk4b32=-0.005 chk4b128=+0.079
+router ablation 18 chk3b64=-0.017 chk2b64=+0.062 chk4b32=+0.025 chk4b128=-0.033
+router ablation 19 chk3b64=+0.025 chk2b64=+0.381 chk4b32=+0.060 chk4b128=+0.061
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+extractor passkey 0 fp16=1 uniform4=1 chan4=1
+extractor passkey 1 fp16=1 uniform4=1 chan4=1
+extractor passkey 2 fp16=1 uniform4=1 chan4=1
+extractor passkey 3 fp16=1 uniform4=1 chan4=1
+extractor passkey 4 fp16=1 uniform4=1 chan4=1
+extractor passkey 5 fp16=1 uniform4=1 chan4=1
+extractor passkey 6 fp16=1 uniform4=1 chan4=1
+extractor passkey 7 fp16=1 uniform4=1 chan4=1
+extractor passkey 8 fp16=1 uniform4=1 chan4=1
+extractor passkey 9 fp16=1 uniform4=1 chan4=1
+extractor passkey 10 fp16=1 uniform4=1 chan4=1
+extractor passkey 11 fp16=1 uniform4=1 chan4=1
+extractor passkey 12 fp16=1 uniform4=1 chan4=1
+extractor passkey 13 fp16=1 uniform4=1 chan4=1
+extractor passkey 14 fp16=1 uniform4=1 chan4=1
+extractor passkey 15 fp16=1 uniform4=1 chan4=1
+extractor passkey 16 fp16=1 uniform4=1 chan4=1
+extractor passkey 17 fp16=1 uniform4=1 chan4=1
+extractor passkey 18 fp16=1 uniform4=1 chan4=1
+extractor passkey 19 fp16=1 uniform4=1 chan4=1
+extractor passkey 20 fp16=1 uniform4=1 chan4=1
+extractor passkey 21 fp16=1 uniform4=1 chan4=1
+extractor passkey 22 fp16=1 uniform4=1 chan4=1
+extractor passkey 23 fp16=1 uniform4=1 chan4=1
+extractor passkey 24 fp16=1 uniform4=1 chan4=1
+extractor passkey 25 fp16=1 uniform4=1 chan4=1
+extractor passkey 26 fp16=1 uniform4=1 chan4=1
+extractor passkey 27 fp16=1 uniform4=1 chan4=1
+extractor passkey 28 fp16=1 uniform4=1 chan4=1
+extractor passkey 29 fp16=1 uniform4=1 chan4=1
+extractor passkey 30 fp16=1 uniform4=1 chan4=1
+extractor passkey 31 fp16=1 uniform4=1 chan4=1
+extractor passkey 32 fp16=1 uniform4=1 chan4=1
+extractor passkey 33 fp16=1 uniform4=1 chan4=1
+extractor passkey 34 fp16=1 uniform4=1 chan4=1
+extractor passkey 35 fp16=1 uniform4=1 chan4=1
+extractor passkey 36 fp16=1 uniform4=1 chan4=1
+extractor passkey 37 fp16=1 uniform4=1 chan4=1
+extractor passkey 38 fp16=1 uniform4=1 chan4=1
+extractor passkey 39 fp16=1 uniform4=1 chan4=1
+summarizer passkey 0 fp16=1 uniform4=0 chan4=1
+summarizer passkey 1 fp16=1 uniform4=0 chan4=1
+summarizer passkey 2 fp16=1 uniform4=0 chan4=1
+summarizer passkey 3 fp16=1 uniform4=0 chan4=1
+summarizer passkey 4 fp16=1 uniform4=0 chan4=1
+summarizer passkey 5 fp16=1 uniform4=0 chan4=1
+summarizer passkey 6 fp16=1 uniform4=0 chan4=1
+summarizer passkey 7 fp16=1 uniform4=0 chan4=1
+summarizer passkey 8 fp16=1 uniform4=0 chan4=1
+summarizer passkey 9 fp16=1 uniform4=0 chan4=1
+summarizer passkey 10 fp16=1 uniform4=0 chan4=1
+summarizer passkey 11 fp16=1 uniform4=0 chan4=1
+summarizer passkey 12 fp16=1 uniform4=0 chan4=1
+summarizer passkey 13 fp16=1 uniform4=0 chan4=1
+summarizer passkey 14 fp16=1 uniform4=0 chan4=1
+summarizer passkey 15 fp16=1 uniform4=0 chan4=1
+summarizer passkey 16 fp16=1 uniform4=0 chan4=1
+summarizer passkey 17 fp16=1 uniform4=0 chan4=1
+summarizer passkey 18 fp16=1 uniform4=0 chan4=1
+summarizer passkey 19 fp16=1 uniform4=0 chan4=1
+summarizer passkey 20 fp16=1 uniform4=0 chan4=1
+summarizer passkey 21 fp16=1 uniform4=0 chan4=1
+summarizer passkey 22 fp16=1 uniform4=0 chan4=1
+summarizer passkey 23 fp16=1 uniform4=0 chan4=1
+summarizer passkey 24 fp16=1 uniform4=0 chan4=1
+summarizer passkey 25 fp16=1 uniform4=0 chan4=1
+summarizer passkey 26 fp16=1 uniform4=0 chan4=1
+summarizer passkey 27 fp16=1 uniform4=0 chan4=1
+summarizer passkey 28 fp16=1 uniform4=0 chan4=1
+summarizer passkey 29 fp16=1 uniform4=0 chan4=1
+summarizer passkey 30 fp16=1 uniform4=0 chan4=1
+summarizer passkey 31 fp16=1 uniform4=0 chan4=1
+summarizer passkey 32 fp16=1 uniform4=0 chan4=1
+summarizer passkey 33 fp16=1 uniform4=0 chan4=1
+summarizer passkey 34 fp16=1 uniform4=0 chan4=1
+summarizer passkey 35 fp16=1 uniform4=0 chan4=1
+summarizer passkey 36 fp16=1 uniform4=0 chan4=1
+summarizer passkey 37 fp16=1 uniform4=0 chan4=1
+summarizer passkey 38 fp16=1 uniform4=0 chan4=1
+summarizer passkey 39 fp16=1 uniform4=0 chan4=1
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+summarizer ablation 0 chk3b64=+0.094 chk2b64=+0.102 chk4b32=-0.033 chk4b128=+0.001
+summarizer ablation 1 chk3b64=+0.109 chk2b64=+0.310 chk4b32=+0.051 chk4b128=-0.035
+summarizer ablation 2 chk3b64=+0.057 chk2b64=-0.205 chk4b32=-0.026 chk4b128=-0.041
+summarizer ablation 3 chk3b64=-0.044 chk2b64=-0.092 chk4b32=+0.001 chk4b128=-0.012
+summarizer ablation 4 chk3b64=+0.218 chk2b64=+0.045 chk4b32=+0.041 chk4b128=+0.056
+summarizer ablation 5 chk3b64=+0.056 chk2b64=-0.007 chk4b32=+0.009 chk4b128=+0.048
+summarizer ablation 6 chk3b64=-0.048 chk2b64=-0.345 chk4b32=-0.009 chk4b128=+0.028
+summarizer ablation 7 chk3b64=-0.070 chk2b64=-0.136 chk4b32=-0.006 chk4b128=+0.045
+summarizer ablation 8 chk3b64=+0.038 chk2b64=+0.074 chk4b32=-0.029 chk4b128=+0.006
+summarizer ablation 9 chk3b64=-0.069 chk2b64=-0.299 chk4b32=-0.093 chk4b128=-0.025
+summarizer ablation 10 chk3b64=+0.058 chk2b64=+0.004 chk4b32=+0.022 chk4b128=+0.028
+summarizer ablation 11 chk3b64=+0.091 chk2b64=+0.105 chk4b32=+0.039 chk4b128=+0.012
+summarizer ablation 12 chk3b64=+0.012 chk2b64=+0.043 chk4b32=+0.034 chk4b128=-0.004
+summarizer ablation 13 chk3b64=+0.003 chk2b64=-0.044 chk4b32=+0.032 chk4b128=-0.040
+summarizer ablation 14 chk3b64=-0.014 chk2b64=+0.118 chk4b32=-0.057 chk4b128=+0.001
+summarizer ablation 15 chk3b64=-0.013 chk2b64=+0.081 chk4b32=-0.012 chk4b128=+0.057
+summarizer ablation 16 chk3b64=-0.054 chk2b64=-0.144 chk4b32=-0.098 chk4b128=-0.123
+summarizer ablation 17 chk3b64=+0.013 chk2b64=-0.172 chk4b32=-0.054 chk4b128=-0.084
+summarizer ablation 18 chk3b64=-0.133 chk2b64=-0.091 chk4b32=+0.006 chk4b128=-0.048
+summarizer ablation 19 chk3b64=-0.011 chk2b64=+0.165 chk4b32=-0.002 chk4b128=-0.032
+reasoner passkey 0 fp16=1 uniform4=1 chan4=1
+reasoner passkey 1 fp16=1 uniform4=1 chan4=1
+reasoner passkey 2 fp16=1 uniform4=1 chan4=1
+reasoner passkey 3 fp16=1 uniform4=1 chan4=1
+reasoner passkey 4 fp16=1 uniform4=1 chan4=1
+reasoner passkey 5 fp16=1 uniform4=1 chan4=1
+reasoner passkey 6 fp16=1 uniform4=1 chan4=1
+reasoner passkey 7 fp16=1 uniform4=1 chan4=1
+reasoner passkey 8 fp16=1 uniform4=1 chan4=1
+reasoner passkey 9 fp16=1 uniform4=1 chan4=1
+reasoner passkey 10 fp16=1 uniform4=1 chan4=1
+reasoner passkey 11 fp16=1 uniform4=1 chan4=1
+reasoner passkey 12 fp16=1 uniform4=1 chan4=1
+reasoner passkey 13 fp16=1 uniform4=1 chan4=1
+reasoner passkey 14 fp16=1 uniform4=1 chan4=1
+reasoner passkey 15 fp16=1 uniform4=1 chan4=1
+reasoner passkey 16 fp16=1 uniform4=1 chan4=1
+reasoner passkey 17 fp16=1 uniform4=1 chan4=1
+reasoner passkey 18 fp16=1 uniform4=1 chan4=1
+reasoner passkey 19 fp16=1 uniform4=1 chan4=1
+reasoner passkey 20 fp16=1 uniform4=1 chan4=1
+reasoner passkey 21 fp16=1 uniform4=1 chan4=1
+reasoner passkey 22 fp16=1 uniform4=1 chan4=1
+reasoner passkey 23 fp16=1 uniform4=1 chan4=1
+reasoner passkey 24 fp16=1 uniform4=1 chan4=1
+reasoner passkey 25 fp16=1 uniform4=1 chan4=1
+reasoner passkey 26 fp16=1 uniform4=1 chan4=1
+reasoner passkey 27 fp16=1 uniform4=1 chan4=1
+reasoner passkey 28 fp16=1 uniform4=1 chan4=1
+reasoner passkey 29 fp16=1 uniform4=1 chan4=1
+reasoner passkey 30 fp16=1 uniform4=1 chan4=1
+reasoner passkey 31 fp16=1 uniform4=1 chan4=1
+reasoner passkey 32 fp16=1 uniform4=1 chan4=1
+reasoner passkey 33 fp16=1 uniform4=1 chan4=1
+reasoner passkey 34 fp16=1 uniform4=1 chan4=1
+reasoner passkey 35 fp16=1 uniform4=1 chan4=1
+reasoner passkey 36 fp16=1 uniform4=1 chan4=1
+reasoner passkey 37 fp16=1 uniform4=1 chan4=1
+reasoner passkey 38 fp16=1 uniform4=1 chan4=1
+reasoner passkey 39 fp16=1 uniform4=1 chan4=1
+OUT

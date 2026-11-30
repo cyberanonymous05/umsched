@@ -1,0 +1,106 @@
+{
+ "cell": "s4_edf_cap2",
+ "policy": "edf_cap2",
+ "seed": 4,
+ "chain_rate": 0.08,
+ "dur": 240.0,
+ "n_chains": 12,
+ "n_requests": 48,
+ "ballast_gib": 0.0,
+ "models": [
+  "router",
+  "extractor",
+  "summarizer",
+  "reasoner"
+ ],
+ "chain_of": {
+  "0": 0,
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "10": 1,
+  "11": 1,
+  "12": 1,
+  "13": 1,
+  "20": 2,
+  "21": 2,
+  "22": 2,
+  "23": 2,
+  "30": 3,
+  "31": 3,
+  "32": 3,
+  "33": 3,
+  "40": 4,
+  "41": 4,
+  "42": 4,
+  "43": 4,
+  "50": 5,
+  "51": 5,
+  "52": 5,
+  "53": 5,
+  "60": 6,
+  "61": 6,
+  "62": 6,
+  "63": 6,
+  "70": 7,
+  "71": 7,
+  "72": 7,
+  "73": 7,
+  "80": 8,
+  "81": 8,
+  "82": 8,
+  "83": 8,
+  "90": 9,
+  "91": 9,
+  "92": 9,
+  "93": 9,
+  "100": 10,
+  "101": 10,
+  "102": 10,
+  "103": 10,
+  "110": 11,
+  "111": 11,
+  "112": 11,
+  "113": 11
+ },
+ "env": {
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "mlx": "0.32.3",
+  "mlx_lm": "0.32.0",
+  "ram_bytes": 17179869184,
+  "device": {
+   "device_name": "Apple M5",
+   "max_recommended_working_set_size": 12713115648,
+   "memory_size": 17179869184,
+   "architecture": "applegpu_g17g",
+   "max_buffer_length": 9534832640,
+   "resource_limit": 499000
+  },
+  "thermal": "nominal"
+ },
+ "thermal_start": "nominal",
+ "load_ok": true,
+ "load_error": "",
+ "load_info": {
+  "router": {
+   "load_s": 1.3772649579914287,
+   "active_gb": 0.3123474195599556
+  },
+  "extractor": {
+   "load_s": 1.4373410419939319,
+   "active_gb": 0.647497184574604
+  },
+  "summarizer": {
+   "load_s": 1.5012587089877343,
+   "active_gb": 0.9015369489789009
+  },
+  "reasoner": {
+   "load_s": 1.7389082500012591,
+   "active_gb": 2.109160430729389
+  }
+ },
+ "thermal_end": "nominal",
+ "aborted": false,
+ "abort_reason": ""
+}

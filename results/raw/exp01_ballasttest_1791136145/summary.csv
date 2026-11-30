@@ -1,0 +1,2 @@
+cell,ballast_gib,ctx,kv_bits,aborted,abort_reason,avail_after_load_gib,load_ok,swapouts,swapins,pageouts,compress,decompress,swap_max_gib,avail_min_gib,pressure_max,rid,model,error,ttft_ms,dec_ms_mean,dec_ms_p95,dec_ms_max,n_tok,peak_gb,rss_gb,cache_gb,prompt_tps,gen_tps
+b2_c1024,2.0,1024,0,False,,4.1982574462890625,True,0,0,14,55105,4131,0.0,4.1982574462890625,1,0,router,,100.30545800145774,4.6783444666895475,5.350571399503678,6.159041999126202,16,0.937641303986311,0.729888916015625,0.21890171989798546,10262.911950808744,227.9084591415575

@@ -1,0 +1,11 @@
+run,pol,b,load,seed,hw,sim,err,set
+exp03_heldout_hw_b5,edf_cap2,5.0,1.0,11,12.421417236328125,11.264453219942366,-1.1569640163857589,V2_ballast5_admission_policies
+exp03_heldout_hw_b5,edf_cap2,5.0,1.0,12,12.6259765625,11.497281814937223,-1.1286947475627773,V2_ballast5_admission_policies
+exp03_heldout_hw_b5,edf_cap2,5.0,1.0,13,12.192855834960938,11.197134339305014,-0.995721495655923,V2_ballast5_admission_policies
+exp03_heldout_hw_b5,edf_cap2,5.0,1.0,14,12.254608154296875,11.51952595467727,-0.7350821996196046,V2_ballast5_admission_policies
+exp03_heldout_hw_b5,edf_cap2,5.0,1.0,15,12.33642578125,11.229164702227253,-1.1072610790227468,V2_ballast5_admission_policies
+exp03_heldout_hw_b5,pressure_aware_tuned,5.0,1.0,11,12.272018432617188,12.577992011564369,0.3059735789471816,V2_ballast5_admission_policies
+exp03_heldout_hw_b5,pressure_aware_tuned,5.0,1.0,12,13.382278442382812,12.451588728492862,-0.9306897138899508,V2_ballast5_admission_policies
+exp03_heldout_hw_b5,pressure_aware_tuned,5.0,1.0,13,12.692672729492188,12.328520758607958,-0.36415197088422957,V2_ballast5_admission_policies
+exp03_heldout_hw_b5,pressure_aware_tuned,5.0,1.0,14,12.435226440429688,12.316121853596691,-0.11910458683299652,V2_ballast5_admission_policies
+exp03_heldout_hw_b5,pressure_aware_tuned,5.0,1.0,15,12.716567993164062,12.320873340027795,-0.3956946531362675,V2_ballast5_admission_policies

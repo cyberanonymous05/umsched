@@ -1,0 +1,145 @@
+{
+ "requests": 11953,
+ "cells": 247,
+ "runs": 16,
+ "pct_requests_warn": 19.75,
+ "pct_requests_crit": 0.65,
+ "max_swapout_pages_s": 113590.9612779137,
+ "min_avail_gib": 0.444,
+ "max_wired_gib": 14.814,
+ "one_concurrent_multiplier": {
+  "est": 2.2737,
+  "lo": 2.2388,
+  "hi": 2.3116
+ },
+ "solo_n": 3599,
+ "solo_cells": 247,
+ "solo_median_by_swapout": {
+  "none": {
+   "median": 0.9731,
+   "n": 3382
+  },
+  "<500/s": {
+   "median": 0.9913,
+   "n": 6
+  },
+  "500-5000/s": {
+   "median": 0.9926,
+   "n": 67
+  },
+  ">5000/s": {
+   "median": 0.9991,
+   "n": 144
+  }
+ },
+ "solo_median_by_os_level": {
+  "1": {
+   "median": 0.9723,
+   "n": 3091
+  },
+  "2": {
+   "median": 0.9853,
+   "n": 491
+  },
+  "4": {
+   "median": 1.0126,
+   "n": 17
+  }
+ },
+ "within_family_solo": {
+  "families": 13,
+  "requests": 3498,
+  "cells": 240,
+  "terms": {
+   "fg": {
+    "pct": -2.427,
+    "lo": -2.667,
+    "hi": -2.183
+   },
+   "press_warn": {
+    "pct": 2.033,
+    "lo": 1.351,
+    "hi": 2.905
+   },
+   "press_crit": {
+    "pct": -0.148,
+    "lo": -2.374,
+    "hi": 2.352
+   },
+   "swap_k": {
+    "pct": 0.063,
+    "lo": 0.033,
+    "hi": 0.099
+   }
+  },
+  "per_family_pct": [
+   3.087,
+   0.921,
+   0.64,
+   1.964,
+   2.172,
+   4.186,
+   4.564
+  ]
+ },
+ "within_family_all": {
+  "families": 14,
+  "requests": 11945,
+  "cells": 243,
+  "terms": {
+   "log1p_conc": {
+    "pct": 222.757,
+    "lo": 216.04,
+    "hi": 229.468
+   },
+   "fg": {
+    "pct": -3.313,
+    "lo": -4.077,
+    "hi": -2.523
+   },
+   "press_warn": {
+    "pct": -2.966,
+    "lo": -4.552,
+    "hi": -1.517
+   },
+   "press_crit": {
+    "pct": -9.012,
+    "lo": -14.423,
+    "hi": -4.182
+   },
+   "swap_k": {
+    "pct": 0.25,
+    "lo": 0.135,
+    "hi": 0.37
+   }
+  },
+  "per_family_pct": [
+   -1.448,
+   0.694,
+   -5.472,
+   -7.735,
+   -2.245,
+   2.903,
+   -3.278
+  ]
+ },
+ "robustness": {
+  "by_solo_threshold": {
+   "0.05": 2.088,
+   "0.1": 2.033,
+   "0.25": 2.203,
+   "0.5": 3.349
+  },
+  "leave_one_family_out": {
+   "min": 1.513,
+   "max": 2.484,
+   "n": 16
+  }
+ },
+ "prefill_pct_per_1000_swapout": 0.971,
+ "prefill_pct_warn": {
+  "pct": 4.967,
+  "lo": 1.422,
+  "hi": 8.879
+ }
+}

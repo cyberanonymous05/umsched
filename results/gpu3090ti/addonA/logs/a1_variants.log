@@ -1,0 +1,88 @@
+addon A: LongRoPE fix installed, results -> /root/gpu3090_kit/gpu3090_addon_phi8k/out/t1
+[transformers] This model config has set a `rope_parameters['original_max_position_embeddings']` field, to be used together with `max_position_embeddings` to determine a scaling factor. Please set the `factor` field of `rope_parameters`with this ratio instead -- we recommend the use of this field over `original_max_position_embeddings`, as it is compatible with most model architectures.
+Loading weights:   0%|          | 0/194 [00:00<?, ?it/s]Loading weights: 100%|██████████| 194/194 [00:00<00:00, 16072.03it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (287070 > 131072). Running this sequence through the model will result in indexing errors
+Phi-4-mini-instruct nll ctx=2048 w=0 k4v8=+0.066 k8v4=+0.028 sink16=+0.021 kchan=+0.004 (base4 +0.053)
+Phi-4-mini-instruct nll ctx=2048 w=1 k4v8=+0.018 k8v4=+0.004 sink16=+0.006 kchan=-0.029 (base4 +0.030)
+Phi-4-mini-instruct nll ctx=2048 w=2 k4v8=+0.037 k8v4=+0.030 sink16=+0.047 kchan=+0.034 (base4 +0.048)
+Phi-4-mini-instruct nll ctx=2048 w=3 k4v8=+0.000 k8v4=-0.003 sink16=+0.016 kchan=+0.002 (base4 +0.000)
+Phi-4-mini-instruct nll ctx=2048 w=4 k4v8=-0.000 k8v4=-0.015 sink16=-0.011 kchan=-0.001 (base4 +0.009)
+Phi-4-mini-instruct nll ctx=2048 w=5 k4v8=-0.006 k8v4=+0.021 sink16=+0.007 kchan=+0.011 (base4 +0.019)
+Phi-4-mini-instruct nll ctx=2048 w=6 k4v8=+0.005 k8v4=+0.024 sink16=-0.005 kchan=+0.028 (base4 -0.005)
+Phi-4-mini-instruct nll ctx=2048 w=7 k4v8=+0.088 k8v4=-0.014 sink16=+0.075 kchan=+0.007 (base4 +0.074)
+Phi-4-mini-instruct nll ctx=2048 w=8 k4v8=+0.021 k8v4=-0.023 sink16=-0.014 kchan=-0.028 (base4 -0.017)
+Phi-4-mini-instruct nll ctx=2048 w=9 k4v8=+0.004 k8v4=-0.019 sink16=-0.044 kchan=+0.008 (base4 -0.022)
+Phi-4-mini-instruct nll ctx=2048 w=10 k4v8=+0.003 k8v4=+0.015 sink16=-0.017 kchan=-0.000 (base4 -0.004)
+Phi-4-mini-instruct nll ctx=2048 w=11 k4v8=+0.010 k8v4=-0.001 sink16=+0.001 kchan=+0.021 (base4 +0.023)
+Phi-4-mini-instruct nll ctx=2048 w=12 k4v8=+0.041 k8v4=+0.013 sink16=+0.048 kchan=+0.023 (base4 +0.037)
+Phi-4-mini-instruct nll ctx=2048 w=13 k4v8=-0.001 k8v4=-0.008 sink16=+0.008 kchan=+0.049 (base4 +0.023)
+Phi-4-mini-instruct nll ctx=2048 w=14 k4v8=-0.006 k8v4=-0.009 sink16=+0.005 kchan=-0.002 (base4 +0.003)
+Phi-4-mini-instruct nll ctx=2048 w=15 k4v8=+0.038 k8v4=+0.023 sink16=-0.007 kchan=-0.009 (base4 +0.048)
+Phi-4-mini-instruct nll ctx=2048 w=16 k4v8=-0.001 k8v4=+0.006 sink16=+0.038 kchan=+0.013 (base4 +0.043)
+Phi-4-mini-instruct nll ctx=2048 w=17 k4v8=+0.058 k8v4=-0.002 sink16=+0.042 kchan=+0.016 (base4 +0.013)
+Phi-4-mini-instruct nll ctx=2048 w=18 k4v8=+0.050 k8v4=+0.013 sink16=+0.048 kchan=+0.030 (base4 +0.057)
+Phi-4-mini-instruct nll ctx=2048 w=19 k4v8=-0.031 k8v4=+0.020 sink16=-0.042 kchan=+0.024 (base4 -0.012)
+Phi-4-mini-instruct nll ctx=8192 w=0 k4v8=+0.106 k8v4=-0.005 sink16=+0.072 kchan=-0.002 (base4 +0.077)
+Phi-4-mini-instruct nll ctx=8192 w=1 k4v8=+0.165 k8v4=-0.034 sink16=+0.276 kchan=+0.006 (base4 +0.146)
+Phi-4-mini-instruct nll ctx=8192 w=2 k4v8=+0.067 k8v4=+0.017 sink16=+0.120 kchan=+0.032 (base4 +0.052)
+Phi-4-mini-instruct nll ctx=8192 w=3 k4v8=+0.035 k8v4=+0.011 sink16=+0.006 kchan=+0.007 (base4 +0.039)
+Phi-4-mini-instruct nll ctx=8192 w=4 k4v8=-0.039 k8v4=+0.007 sink16=+0.054 kchan=+0.010 (base4 +0.033)
+Phi-4-mini-instruct nll ctx=8192 w=5 k4v8=+0.055 k8v4=-0.000 sink16=+0.097 kchan=+0.024 (base4 +0.056)
+Phi-4-mini-instruct nll ctx=8192 w=6 k4v8=+0.000 k8v4=+0.005 sink16=+0.063 kchan=-0.031 (base4 +0.006)
+Phi-4-mini-instruct nll ctx=8192 w=7 k4v8=+0.113 k8v4=+0.037 sink16=+0.113 kchan=-0.026 (base4 +0.069)
+Phi-4-mini-instruct nll ctx=8192 w=8 k4v8=-0.029 k8v4=-0.015 sink16=-0.052 kchan=-0.024 (base4 +0.072)
+Phi-4-mini-instruct nll ctx=8192 w=9 k4v8=+0.086 k8v4=-0.008 sink16=+0.096 kchan=+0.024 (base4 +0.047)
+Phi-4-mini-instruct nll ctx=8192 w=10 k4v8=+0.066 k8v4=+0.027 sink16=-0.003 kchan=-0.001 (base4 +0.073)
+Phi-4-mini-instruct nll ctx=8192 w=11 k4v8=+0.090 k8v4=+0.020 sink16=+0.102 kchan=+0.005 (base4 +0.109)
+Phi-4-mini-instruct nll ctx=8192 w=12 k4v8=-0.096 k8v4=-0.020 sink16=-0.054 kchan=-0.034 (base4 -0.084)
+Phi-4-mini-instruct nll ctx=8192 w=13 k4v8=+0.043 k8v4=+0.002 sink16=+0.074 kchan=+0.007 (base4 +0.017)
+Phi-4-mini-instruct nll ctx=8192 w=14 k4v8=+0.049 k8v4=+0.009 sink16=-0.015 kchan=+0.016 (base4 +0.070)
+Phi-4-mini-instruct nll ctx=8192 w=15 k4v8=+0.101 k8v4=+0.018 sink16=+0.035 kchan=+0.038 (base4 +0.103)
+Phi-4-mini-instruct nll ctx=8192 w=16 k4v8=+0.003 k8v4=+0.023 sink16=-0.032 kchan=+0.041 (base4 -0.015)
+Phi-4-mini-instruct nll ctx=8192 w=17 k4v8=+0.082 k8v4=+0.027 sink16=+0.093 kchan=+0.019 (base4 +0.101)
+Phi-4-mini-instruct nll ctx=8192 w=18 k4v8=+0.055 k8v4=-0.012 sink16=+0.041 kchan=-0.006 (base4 +0.005)
+Phi-4-mini-instruct nll ctx=8192 w=19 k4v8=+0.062 k8v4=+0.003 sink16=+0.065 kchan=+0.000 (base4 +0.015)
+== Phi-4-mini-instruct nll done
+Phi-4-mini-instruct passkey t=0 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=1 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=2 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=3 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=4 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=5 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=6 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=7 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=8 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=9 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=10 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=11 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=12 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=13 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=14 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=15 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=16 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=17 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=18 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=19 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=20 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=21 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=22 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=23 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=24 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=25 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=26 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=27 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=28 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=29 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=30 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=31 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=32 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=33 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=34 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=35 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=36 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=37 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=38 k4v8=1 k8v4=1 sink16=1 kchan=1
+Phi-4-mini-instruct passkey t=39 k4v8=1 k8v4=1 sink16=1 kchan=1
+== Phi-4-mini-instruct passkey done
+ALLDONE
+fix stats variants {'long_applied': 81, 'short_unchanged': 80, 'not_longrope': 0}

@@ -1,0 +1,49 @@
+{
+ "extractor": {
+  "n": 15,
+  "median_ms": 11.96,
+  "cv_pct": 0.93,
+  "worst_dev_pct": 3.23,
+  "proc_mean_range_pct": 1.09,
+  "ttft_cv_pct": 0.63,
+  "T1": true,
+  "T2": true
+ },
+ "reasoner": {
+  "n": 15,
+  "median_ms": 30.24,
+  "cv_pct": 4.62,
+  "worst_dev_pct": 16.14,
+  "proc_mean_range_pct": 8.61,
+  "ttft_cv_pct": 0.9,
+  "T1": false,
+  "T2": false
+ },
+ "router": {
+  "n": 15,
+  "median_ms": 12.02,
+  "cv_pct": 0.53,
+  "worst_dev_pct": 1.4,
+  "proc_mean_range_pct": 0.84,
+  "ttft_cv_pct": 0.33,
+  "T1": true,
+  "T2": true
+ },
+ "summarizer": {
+  "n": 15,
+  "median_ms": 17.28,
+  "cv_pct": 0.48,
+  "worst_dev_pct": 1.26,
+  "proc_mean_range_pct": 0.79,
+  "ttft_cv_pct": 0.45,
+  "T1": true,
+  "T2": true
+ },
+ "thermal_states": {
+  "nominal": 382
+ },
+ "thermal_samples": 382,
+ "T3": true,
+ "all_T1": false,
+ "all_T2": false
+}

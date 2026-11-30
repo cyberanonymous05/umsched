@@ -1,0 +1,12 @@
+2026-11-27 17:27:19	t2	OK
+2026-11-27 17:29:47	t3	OK
+2026-11-27 17:34:27	t4	OK
+2026-11-27 17:45:14	t1_Qwen2.5-1.5B-Instruct	OK
+2026-11-27 18:02:21	t1_granite-3.3-2b-instruct	OK
+2026-11-27 18:19:20	t1_SmolLM3-3B	OK
+2026-11-27 18:38:39	t1_Phi-4-mini-instruct	OK
+2026-11-27 19:12:23	t1_Qwen3-8B	OK
+2026-11-27 19:15:35	t3b_check	FAILED rc=1 (see out/logs/t3b_selfcheck.log)
+2026-11-27 19:20:56	t3b	OK
+2026-11-27 19:25:28	t2	OK
+2026-11-27 19:33:22	t3b_check2	OK (worst max abs difference 0.00781; see out/logs/t3b_selfcheck2.log)

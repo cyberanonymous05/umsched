@@ -1,0 +1,2 @@
+Original exp03_heldout_hw cells, except window4096 and static_partition which come from exp03_heldout_hw_fixwin
+(max_kv_size was silently ignored for the Llama extractor in the originals; see results/findings_log.md F17).

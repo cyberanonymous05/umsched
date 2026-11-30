@@ -1,0 +1,72 @@
+{
+ "blocks": [
+  {
+   "block": 1,
+   "chains": 14,
+   "completed": 1.0,
+   "e2e_median": 13.410218513949076
+  },
+  {
+   "block": 2,
+   "chains": 7,
+   "completed": 1.0,
+   "e2e_median": 7.184385949556599
+  },
+  {
+   "block": 3,
+   "chains": 26,
+   "completed": 1.0,
+   "e2e_median": 78.05276525939553
+  },
+  {
+   "block": 4,
+   "chains": 22,
+   "completed": 1.0,
+   "e2e_median": 17.64940123030101
+  },
+  {
+   "block": 5,
+   "chains": 14,
+   "completed": 1.0,
+   "e2e_median": 13.043294064395013
+  }
+ ],
+ "thermal_samples": 298,
+ "thermal_nominal": 298,
+ "non_nominal": [],
+ "aborted": false,
+ "n_chains": 83,
+ "decode_tps_median_by_block": {
+  "router": [
+   225.4,
+   228.0,
+   44.4,
+   67.3,
+   227.6
+  ],
+  "extractor": [
+   142.0,
+   143.7,
+   34.8,
+   65.8,
+   132.9
+  ],
+  "summarizer": [
+   102.5,
+   105.8,
+   40.8,
+   47.6,
+   103.1
+  ],
+  "reasoner": [
+   46.6,
+   48.8,
+   36.7,
+   35.1,
+   46.6
+  ]
+ },
+ "TH1": true,
+ "TH2": true,
+ "TH3": true
+}
