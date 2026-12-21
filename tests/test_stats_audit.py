@@ -10,7 +10,7 @@ from scipy import stats
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "analysis"))
 from equivalence import tost  # noqa: E402
-from kv_noninferiority import exact_paired  # noqa: E402
+from kv_noninferiority import paired_counts, tango_interval  # noqa: E402
 from stats import paired_by_seed  # noqa: E402
 
 
@@ -56,11 +56,34 @@ def test_tost_equals_two_one_sided_t_tests():
     assert (r["tost_p"] < 0.05) == (ci[0] > -0.05 and ci[1] < 0.05)   # TOST at 0.05 <=> the 90% interval lies inside the margin
 
 
-def test_exact_paired_interval_matches_clopper_pearson_by_hand():
+def test_tango_interval_matches_score_inversion_from_scratch():
+    """Third version: the Tango score interval (replacing the conditional Clopper-Pearson mapping) is checked against a
+    from-scratch inversion: restricted MLE by numerical maximization, score statistic, bounds by a grid search."""
+    from scipy.optimize import minimize_scalar
     a = np.r_[np.ones(250), np.ones(6), np.zeros(4), np.zeros(40)]
     b = np.r_[np.ones(250), np.zeros(6), np.ones(4), np.zeros(40)]
-    diff, lo, hi, n01, n10 = exact_paired(a, b, 0.90)
-    D, k, n = n01 + n10, n01, len(a)
-    p_lo, p_hi = stats.beta.ppf(0.05, k, D - k + 1), stats.beta.ppf(0.95, k + 1, D - k)
-    assert (n01, n10) == (6, 4) and abs(diff - (4 - 6) / 300) < 1e-12
-    assert abs(lo - (D - 2 * p_hi * D) / n) < 1e-9 and abs(hi - (D - 2 * p_lo * D) / n) < 1e-9
+    n01, n10, n = paired_counts(a, b)
+    assert (n01, n10, n) == (6, 4, 300)
+    est, lo, hi = tango_interval(n01, n10, n, 0.90)
+    assert abs(est - (4 - 6) / 300) < 1e-12
+    z = stats.norm.ppf(0.95)
+
+    def score(d):
+        rest = n - n01 - n10
+
+        def nll(q):
+            pg, pc = q + d, 1 - 2 * q - d
+            if q <= 0 or pg <= 0 or pc <= 0:
+                return 1e18
+            return -(n01 * np.log(q) + n10 * np.log(pg) + rest * np.log(pc))
+        q = minimize_scalar(nll, bounds=(max(1e-12, -d + 1e-12), (1 - d) / 2 - 1e-12), method="bounded",
+                            options={"xatol": 1e-12}).x
+        return (n10 - n01 - n * d) / np.sqrt(n * (2 * q + d * (1 - d)))
+    grid = np.arange(-0.06, 0.04, 5e-5)
+    inside = [d for d in grid if abs(score(d)) <= z]
+    assert abs(min(inside) - lo) < 1e-4 and abs(max(inside) - hi) < 1e-4
+    assert tango_interval(1, 0, 300)[1] < -1 / 300   # not confined to [-D/N, D/N], unlike the conditional mapping
+    assert tango_interval(0, 0, 300)[1] < 0 < tango_interval(0, 0, 300)[2]   # D = 0 gives non-zero width
+    # values reported in the manuscript (one-sided 95% lower bounds)
+    assert round(tango_interval(4, 3, 300)[1], 4) == -0.0207
+    assert round(tango_interval(16, 15, 600)[1], 4) == -0.0176

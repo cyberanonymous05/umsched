@@ -28,17 +28,17 @@
  "equivalence_margins": {
   "press_warn": {
    "ci90": [
-    1.413,
+    1.415,
     2.655
    ],
    "smallest_symmetric_margin_pct": 2.65
   },
   "press_crit": {
    "ci90": [
-    -2.009,
-    2.058
+    -1.875,
+    1.609
    ],
-   "smallest_symmetric_margin_pct": 2.06
+   "smallest_symmetric_margin_pct": 1.88
   }
  }
 }

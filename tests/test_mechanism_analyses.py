@@ -10,24 +10,27 @@ sys.path.insert(0, os.path.join(ROOT, "experiments"))
 sys.path.insert(0, ROOT)
 
 
-def test_exact_paired_interval_brackets_difference_and_is_conservative():
-    from kv_noninferiority import exact_paired
+def test_tango_interval_brackets_difference():
+    from kv_noninferiority import paired_counts, tango_interval
     a = np.array([1] * 200 + [0] * 100)
     b = a.copy()
     b[:5] = 0          # five questions lost
     b[200:209] = 1     # nine gained
-    diff, lo, hi, n01, n10 = exact_paired(a, b)
-    assert (n01, n10) == (5, 9)
+    n01, n10, n = paired_counts(a, b)
+    assert (n01, n10, n) == (5, 9, 300)
+    diff, lo, hi = tango_interval(n01, n10, n)
     assert abs(diff - 4 / 300) < 1e-12
     assert lo < diff < hi
     assert lo > -0.02 and hi < 0.05
 
 
-def test_exact_paired_no_discordance_is_zero_width():
-    from kv_noninferiority import exact_paired
-    a = np.array([1, 0, 1, 1, 0])
-    diff, lo, hi, *_ = exact_paired(a, a.copy())
-    assert diff == lo == hi == 0
+def test_tango_interval_without_discordance_has_nonzero_width():
+    """The conditional Clopper-Pearson mapping used before gave zero width when no answer changed; Tango does not."""
+    from kv_noninferiority import paired_counts, tango_interval
+    a = np.array([1, 0, 1, 1, 0] * 60)
+    n01, n10, n = paired_counts(a, a.copy())
+    diff, lo, hi = tango_interval(n01, n10, n)
+    assert diff == 0 and lo < 0 < hi
 
 
 def test_llamacpp_buffer_parser_reads_runtime_log_lines():

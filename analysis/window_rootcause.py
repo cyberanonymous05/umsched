@@ -1,7 +1,7 @@
 """Summarize exp09b (Amendment 16): does unmasking the attention-sink slots remove the rotating-window artifact?
 
 Pairs every window of exp09b (stock and sink-safe rotating cache) with the same window of exp09 (full cache, truncation, sink control),
-and reports per model the mean excess NLL over the sink control with a 95% bootstrap interval over windows, plus the share of the stock
+and reports per model the mean excess NLL over the sink control with a 95% t interval over windows, plus the share of the stock
 artifact that the fix removes. Writes results/exp09b_summary.csv.
 """
 from __future__ import annotations
@@ -16,9 +16,11 @@ NAME = {"router": "Qwen3-0.6B", "extractor": "Llama-3.2-1B", "summarizer": "Qwen
 
 
 def boot(x, n=10000, seed=0):
+    """95% t interval over windows (the paper's interval method since the third version; name kept for the call sites)."""
+    from scipy import stats as _st
     x = np.asarray(x, float)
-    m = np.random.default_rng(seed).choice(x, size=(n, len(x))).mean(axis=1)
-    return float(np.percentile(m, 2.5)), float(np.percentile(m, 97.5))
+    h = _st.t.ppf(0.975, len(x) - 1) * x.std(ddof=1) / np.sqrt(len(x))
+    return float(x.mean() - h), float(x.mean() + h)
 
 
 def main() -> None:

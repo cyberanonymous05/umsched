@@ -1,5 +1,5 @@
-model,n,diff,lo90,hi90,lost,gained,noninferior
-extractor,600,-0.0017,-0.0087,0.0064,4,3,True
-reasoner,600,0.0,-0.0054,0.0054,2,2,True
-router,600,-0.0017,-0.0179,0.0148,16,15,True
-summarizer,600,-0.0067,-0.0121,0.0027,6,2,True
+setting,model,bits,n,n01,n10,lost,gained,diff,lo90,hi90,method,noninferior
+"a priori, 600 new questions",extractor,8,600,4,3,4,3,-0.0016666666666666668,-0.010380656581867655,0.0066037513127058375,Tango score,True
+"a priori, 600 new questions",reasoner,8,600,2,2,2,2,0.0,-0.007067064603734783,0.007067064603734784,Tango score,True
+"a priori, 600 new questions",router,8,600,16,15,16,15,-0.0016666666666666668,-0.017565861935785028,0.01412117600597815,Tango score,True
+"a priori, 600 new questions",summarizer,8,600,6,2,6,2,-0.006666666666666667,-0.01629101720178868,0.0012941531831938418,Tango score,True

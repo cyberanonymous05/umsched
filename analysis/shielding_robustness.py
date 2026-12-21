@@ -8,9 +8,13 @@ from __future__ import annotations
 
 import json
 import os
+import sys
 
 import numpy as np
 import pandas as pd
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from stats import cluster_t  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RNG = np.random.default_rng(20261029)
@@ -57,17 +61,11 @@ def within_demean(d: pd.DataFrame, cols: list[str], by: str) -> tuple[np.ndarray
     return X, y, d.cell_id.to_numpy()
 
 
-def fe_fit(d: pd.DataFrame, cols: list[str], by: str, B: int = 1000, ci=(2.5, 97.5)) -> dict:
-    """OLS with one intercept per `by` (within transformation), cell-clustered bootstrap over cells."""
+def fe_fit(d: pd.DataFrame, cols: list[str], by: str, B: int | None = None, ci=(2.5, 97.5)) -> dict:
+    """OLS with one intercept per `by` (within transformation), cell-clustered (CR1) t interval over cells.
+    `ci` gives the two percentiles of the interval, e.g. (5, 95) for the 90% interval used by the equivalence test."""
     X, y, cid = within_demean(d, cols, by)
-    beta = np.linalg.lstsq(X, y, rcond=None)[0]
-    cells = np.unique(cid)
-    idx = {c: np.flatnonzero(cid == c) for c in cells}
-    boots = []
-    for _ in range(B):
-        r = np.concatenate([idx[c] for c in RNG.choice(cells, len(cells))])
-        boots.append(np.linalg.lstsq(X[r], y[r], rcond=None)[0])
-    lo, hi = np.percentile(np.array(boots), ci, axis=0)
+    beta, lo, hi = cluster_t(X, y, cid, conf=(ci[1] - ci[0]) / 100.0)
     return {c: dict(pct=round(PCT(b), 3), lo=round(PCT(a), 3), hi=round(PCT(h), 3)) for c, b, a, h in zip(cols, beta, lo, hi)}
 
 
@@ -128,7 +126,10 @@ def s4_tail(solo: pd.DataFrame, B: int = 1000) -> dict:
         return float(np.exp(np.percentile(a, 95) - np.percentile(b, 95))) if len(a) >= 20 and len(b) >= 20 else np.nan
 
     est = p95_ratio(d[["rel", "press_warn"]].to_numpy())
-    boots = [p95_ratio(np.concatenate([grp[c] for c in RNG.choice(cells, len(cells))])) for _ in range(B)]
+    # A percentile ratio has no t interval; it uses a percentile bootstrap over cells (about 220 clusters, where the
+    # undercoverage seen with five to eight seeds does not arise), with its own seed so it does not depend on other checks.
+    rng = np.random.default_rng(20261029 + 4)
+    boots = [p95_ratio(np.concatenate([grp[c] for c in rng.choice(cells, len(cells))])) for _ in range(B)]
     boots = np.array([b for b in boots if np.isfinite(b)])
     # also the plain medians for context
     return dict(requests=int(len(d)), cells=int(len(cells)), n_pressure=int((d.press_warn == 1).sum()), n_normal=int((d.press_warn == 0).sum()),

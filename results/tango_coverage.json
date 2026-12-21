@@ -1,0 +1,20 @@
+{
+ "Qwen3-4B rates, N=300": {
+  "simulations": 20000,
+  "nominal": 0.9,
+  "tango": 0.8943,
+  "conditional_cp": 0.9432
+ },
+ "Qwen3-0.6B rates, N=300": {
+  "simulations": 20000,
+  "nominal": 0.9,
+  "tango": 0.9028,
+  "conditional_cp": 0.931
+ },
+ "Qwen3-4B rates, N=600": {
+  "simulations": 20000,
+  "nominal": 0.9,
+  "tango": 0.9003,
+  "conditional_cp": 0.9818
+ }
+}

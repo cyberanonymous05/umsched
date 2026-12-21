@@ -38,5 +38,5 @@
     "small language models",
     "unified memory"
   ],
-  "description": "Harness, experiment scripts and configurations, pre-registration log (dated amendments numbered to 55), raw per-request results and host telemetry, analysis scripts, and the replication kits for a second Mac and for NVIDIA GPUs with their results, for the manuscript \"Memory Behavior of Concurrent Small-Language-Model Inference on a 16 GB Unified-Memory Apple-Silicon Device\" (IEEE Access, Access-2026-57039). Model weights and public datasets are not included; see README.md. Code: MIT. Data: CC BY 4.0 (LICENSE-DATA.md)."
+  "description": "Harness, experiment scripts and configurations, pre-registration log (dated amendments numbered to 57), raw per-request results and host telemetry, analysis scripts, and the replication kits for a second Mac and for NVIDIA GPUs with their results, for the manuscript \"Memory Behavior of Concurrent Small-Language-Model Inference on a 16 GB Unified-Memory Apple-Silicon Device\" (submitted to IEEE Access). Model weights and public datasets are not included; see README.md. Code: MIT. Data: CC BY 4.0 (LICENSE-DATA.md)."
 }

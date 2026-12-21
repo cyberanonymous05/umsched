@@ -9,6 +9,39 @@ import pandas as pd
 from scipy import stats
 
 
+def t_ci(x, conf: float = 0.95) -> tuple[float, float]:
+    """t interval for the mean of independent units (seeds, windows, repetitions). The paper's single interval method for
+    means: a simulation (analysis/stats_audit.py) showed that a percentile bootstrap over five to eight seeds undercovers
+    (about 83% and 88% for a nominal 95%), whereas t intervals cover correctly."""
+    x = np.asarray([v for v in np.asarray(x, dtype=float) if np.isfinite(v)])
+    if len(x) < 2:
+        return (float("nan"), float("nan"))
+    h = stats.t.ppf(0.5 + conf / 2, len(x) - 1) * x.std(ddof=1) / np.sqrt(len(x))
+    return (float(x.mean() - h), float(x.mean() + h))
+
+
+def cluster_t(X, y, cluster, conf: float = 0.95):
+    """OLS with cluster-robust (CR1) standard errors and a t interval with G-1 degrees of freedom (G = number of clusters).
+    The independent unit is the cluster (a cell); this is the t interval over clusters used for the pooled regressions.
+    Returns (beta, lo, hi) as arrays over the columns of X."""
+    X = np.asarray(X, float); y = np.asarray(y, float); cl = np.asarray(cluster)
+    n, k = X.shape
+    XtX_inv = np.linalg.pinv(X.T @ X)
+    beta = XtX_inv @ X.T @ y
+    u = y - X @ beta
+    groups = np.unique(cl); G = len(groups)
+    meat = np.zeros((k, k))
+    for g in groups:
+        m = cl == g
+        s_g = X[m].T @ u[m]
+        meat += np.outer(s_g, s_g)
+    c = (G / (G - 1)) * ((n - 1) / (n - k))
+    V = c * XtX_inv @ meat @ XtX_inv
+    se = np.sqrt(np.clip(np.diag(V), 0, None))
+    q = stats.t.ppf(0.5 + conf / 2, G - 1)
+    return beta, beta - q * se, beta + q * se
+
+
 def paired_compare(cells: pd.DataFrame, a: str, b: str, metric: str, by=("ballast", "load")) -> pd.DataFrame:
     """For each operating point, paired difference (a - b) of `metric` across seeds."""
     rows = []
@@ -83,13 +116,16 @@ def paired_pooled(cells: pd.DataFrame, a: str, b: str, metric: str, by: str = "b
 
 def paired_by_seed(cells: pd.DataFrame, a: str, b: str, metric: str) -> dict:
     """Independent-unit analysis (PREREGISTRATION Amendment 11): average the (seed, load) differences within a seed, then
-    bootstrap over seeds and run an exact Wilcoxon over seeds. Smallest attainable p: 0.0625 (5 seeds), 0.0078 (8 seeds)."""
+    report a t interval over seeds (the paper's interval; the percentile bootstrap is kept as boot_lo/boot_hi for the
+    archive) and run an exact Wilcoxon over seeds. Smallest attainable p: 0.0625 (5 seeds), 0.0078 (8 seeds)."""
     x = cells[cells.policy.isin([a, b])].pivot_table(index=["seed", "load"], columns="policy", values=metric).reset_index().dropna()
     x["diff"] = x[a] - x[b]
     s = x.groupby("seed")["diff"].mean()
     rng = np.random.default_rng(0)
-    bs = rng.choice(s.to_numpy(), size=(4000, len(s))).mean(axis=1)
+    bs = rng.choice(s.to_numpy(), size=(4000, len(s))).mean(axis=1)      # kept for the archive only (undercovers)
     v = s.to_numpy()
+    tlo, thi = t_ci(v)
     exact = bool(np.all(v != 0) and len(np.unique(np.abs(v))) == len(v))      # scipy uses a normal approximation when there are zeros or tied |d|
-    return dict(n_seeds=int(len(s)), mean_diff=float(s.mean()), ci_lo=float(np.percentile(bs, 2.5)), ci_hi=float(np.percentile(bs, 97.5)),
+    return dict(n_seeds=int(len(s)), mean_diff=float(s.mean()), ci_lo=tlo, ci_hi=thi, ci_method="t over seeds",
+                boot_lo=float(np.percentile(bs, 2.5)), boot_hi=float(np.percentile(bs, 97.5)),
                 n_neg=int((s < 0).sum()), n_pos=int((s > 0).sum()), p=float(stats.wilcoxon(s).pvalue) if np.any(s != 0) else float("nan"), p_exact=exact)

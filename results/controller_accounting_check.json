@@ -1,0 +1,26 @@
+{
+ "frozen controller, 4 GiB, 27.0.1": {
+  "samples": 951,
+  "kcap": 917,
+  "mem_old": 3,
+  "mem_new": 0,
+  "freed": 3,
+  "max_wired_gib": 12.94
+ },
+ "corrected controller, 4 GiB, 27.2.1": {
+  "samples": 900,
+  "kcap": 870,
+  "mem_old": 0,
+  "mem_new": 0,
+  "freed": 0,
+  "max_wired_gib": 12.39
+ },
+ "corrected controller, 4 GiB, 27.3 (Amendment 57)": {
+  "samples": 631,
+  "kcap": 613,
+  "mem_old": 2,
+  "mem_new": 0,
+  "freed": 2,
+  "max_wired_gib": 12.36
+ }
+}

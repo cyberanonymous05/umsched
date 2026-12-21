@@ -9,8 +9,8 @@ Per completed 16-bit, full-cache request we compute:
   prefill_ratio = measured prefill time    / isolated prefill time for that model at that prompt length
   concurrency   = time-weighted number of OTHER requests in flight in the same cell during this request's window
   pressure      = from host telemetry inside the window: max OS pressure level, mean swap-out rate, min available RAM
-Model: log(ratio) ~ log1p(concurrency) + foreground-load flag + pressure terms, with a CELL-CLUSTERED bootstrap
-(requests in one cell are not independent). The cleanest subset is solo decodes (concurrency ~ 0), where any
+Model: log(ratio) ~ log1p(concurrency) + foreground-load flag + pressure terms, with CELL-CLUSTERED (CR1) standard errors and
+t intervals over cells (requests in one cell are not independent; the cell is the independent unit). The cleanest subset is solo decodes (concurrency ~ 0), where any
 slowdown cannot come from GPU sharing.
 """
 from __future__ import annotations
@@ -23,9 +23,12 @@ import sys
 import numpy as np
 import pandas as pd
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from stats import cluster_t  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GIB = 2**30
-SKIP = ("smoke", "ballasttest", "gate0", "recipe_kv8", "heldout_hw_merged", "swapbal", "chain", "heldout_hw_b5all", "heldout_hw_pacorr", "exp18", "energy", "exp19")
+SKIP = ("smoke", "ballasttest", "gate0", "recipe_kv8", "heldout_hw_merged", "swapbal", "chain", "heldout_hw_b5all", "heldout_hw_pacorr", "exp18", "energy", "exp19", "heldout_hw_matched")
 
 
 def isolated_curves():
@@ -59,6 +62,8 @@ def build() -> pd.DataFrame:
         if not (os.path.exists(hp) and os.path.exists(mp)):
             continue
         meta = json.load(open(mp))
+        if "27.0.1" not in meta.get("env", {}).get("platform", ""):   # the pooled analysis covers macOS 27.0.1 only
+            continue
         res = json.load(open(rp))
         h = pd.read_csv(hp)
         if len(h) < 2:
@@ -105,42 +110,20 @@ def ols(X, y):
     return beta
 
 
-def cluster_boot(df, cols, ycol, B=1000, seed=0):
-    rng = np.random.default_rng(seed)
-    cells = df.cell_id.unique()
-    groups = {c: df.index[df.cell_id == c].to_numpy() for c in cells}
-    Xf = np.column_stack([np.ones(len(df))] + [df[c].to_numpy(float) for c in cols])
-    yf = df[ycol].to_numpy(float)
-    est = ols(Xf, yf)
-    boots = []
-    for _ in range(B):
-        idx = np.concatenate([groups[c] for c in rng.choice(cells, size=len(cells), replace=True)])
-        sub = df.loc[idx]
-        X = np.column_stack([np.ones(len(sub))] + [sub[c].to_numpy(float) for c in cols])
-        boots.append(ols(X, sub[ycol].to_numpy(float)))
-    boots = np.array(boots)
-    lo, hi = np.percentile(boots, [2.5, 97.5], axis=0)
-    return est, lo, hi
+def cluster_boot(df, cols, ycol, B=None, seed=None, conf=0.95):
+    """OLS with cell-clustered (CR1) standard errors; t interval over cells. (Name kept from the bootstrap version it replaced.)"""
+    X = np.column_stack([np.ones(len(df))] + [df[c].to_numpy(float) for c in cols])
+    return cluster_t(X, df[ycol].to_numpy(float), df.cell_id.to_numpy(), conf)
 
 
-def fe_boot(df, cols, ycol, group="run", B=600, seed=3):
+def fe_boot(df, cols, ycol, group="run", B=None, seed=None, conf=0.95):
     """OLS with one intercept per experiment family (fixed effects), so pressure is compared only with no pressure
-    inside the same family; cell-clustered bootstrap. Returns estimates for `cols` only."""
-    rng = np.random.default_rng(seed)
-    cells = df.cell_id.unique()
-    groups = {c: df.index[df.cell_id == c].to_numpy() for c in cells}
+    inside the same family; cell-clustered (CR1) t interval over cells. Returns estimates for `cols` only."""
     levels = np.array(sorted(df[group].unique()))
-
-    def fit(sub):
-        D = (sub[group].to_numpy()[:, None] == levels[None, :]).astype(float)
-        X = np.column_stack([sub[c].to_numpy(float) for c in cols] + [D])
-        return ols(X, sub[ycol].to_numpy(float))[:len(cols)]
-
-    est = fit(df)
-    boots = np.array([fit(df.loc[np.concatenate([groups[c] for c in rng.choice(cells, size=len(cells), replace=True)])])
-                      for _ in range(B)])
-    lo, hi = np.percentile(boots, [2.5, 97.5], axis=0)
-    return est, lo, hi
+    D = (df[group].to_numpy()[:, None] == levels[None, :]).astype(float)
+    X = np.column_stack([df[c].to_numpy(float) for c in cols] + [D])
+    est, lo, hi = cluster_t(X, df[ycol].to_numpy(float), df.cell_id.to_numpy(), conf)
+    return est[:len(cols)], lo[:len(cols)], hi[:len(cols)]
 
 
 def within_family(df, label, cols) -> dict:
@@ -171,7 +154,7 @@ def within_family(df, label, cols) -> dict:
 
 def robustness(df) -> dict:
     """Sensitivity of the primary (solo, within-family) warning-pressure estimate to the solo threshold, and
-    leave-one-family-out point estimates. Point estimates only (the bootstrap is reported for the primary spec)."""
+    leave-one-family-out point estimates. Point estimates only (the interval is reported for the primary spec)."""
     cols = ["fg", "press_warn", "press_crit", "swap_k"]
 
     def warn_pct(d):
@@ -211,7 +194,7 @@ def main() -> None:
           f"wired up to {df.wired_max_gib.max():.2f} GiB; ballast 0-{df.ballast.max():g} GiB")
     cols = ["log1p_conc", "fg", "press_warn", "press_crit", "swap_k", "avail_short"]
     est, lo, hi = cluster_boot(df, cols, "log_dec", B=600)
-    print("\nALL requests: log(decode ratio) ~ terms   [cell-clustered bootstrap 95% CI]")
+    print("\nALL requests: log(decode ratio) ~ terms   [cell-clustered t 95% CI]")
     for name, e, a, b in zip(["intercept"] + cols, est, lo, hi):
         print(f"  {name:12s} {e:+.4f}  [{a:+.4f}, {b:+.4f}]   -> x{np.exp(e):.3f}")
     solo = df[df.concurrency < 0.1].reset_index(drop=True)

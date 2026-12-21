@@ -60,17 +60,17 @@
    },
    "press_warn": {
     "pct": 1.795,
-    "lo": 1.166,
-    "hi": 2.557
+    "lo": 1.084,
+    "hi": 2.511
    },
    "press_crit": {
     "pct": -0.847,
-    "lo": -3.413,
-    "hi": 2.62
+    "lo": -3.507,
+    "hi": 1.886
    },
    "swap_k": {
     "pct": 0.065,
-    "lo": 0.03,
+    "lo": 0.031,
     "hi": 0.099
    }
   },
@@ -90,8 +90,8 @@
   "n_pressure": 462,
   "n_normal": 2375,
   "p95_ratio_pressure_over_normal": 1.0718,
-  "lo": 1.045,
-  "hi": 1.0986,
+  "lo": 1.0441,
+  "hi": 1.0998,
   "P4_pass": true
  },
  "S5_equivalence": {
@@ -102,24 +102,24 @@
    "press_warn": {
     "est_pct": 2.033,
     "ci95": [
-     1.323,
-     2.793
+     1.296,
+     2.776
     ],
     "ci90": [
-     1.469,
-     2.699
+     1.415,
+     2.655
     ],
     "equivalent_within_pct": true
    },
    "press_crit": {
     "est_pct": -0.148,
     "ci95": [
-     -2.291,
-     2.811
+     -2.205,
+     1.951
     ],
     "ci90": [
-     -2.036,
-     1.907
+     -1.875,
+     1.609
     ],
     "equivalent_within_pct": true
    }

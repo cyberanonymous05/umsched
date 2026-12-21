@@ -1,4 +1,4 @@
-"""Aggregate exp04 CSVs into per-model/config dNLL with bootstrap CIs (paired by window)."""
+"""Aggregate exp04 CSVs into per-model/config dNLL with 95% t intervals over windows (paired by window)."""
 from __future__ import annotations
 
 import glob
@@ -10,7 +10,7 @@ import pandas as pd
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "analysis"))
-from policy_summary import boot_ci  # noqa: E402
+from stats import t_ci as boot_ci  # noqa: E402  (t interval over windows; name kept for the call sites)
 
 
 def load(pattern: str) -> pd.DataFrame:

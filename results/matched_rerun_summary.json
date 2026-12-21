@@ -1,0 +1,53 @@
+{
+ "cells": 20,
+ "platforms": [
+  "macOS-27.3-arm64-arm-64bit"
+ ],
+ "aborted": [],
+ "seeds": [
+  11,
+  12,
+  13,
+  14,
+  15
+ ],
+ "levels": {
+  "unmanaged": 0.722485427157273,
+  "corrected": 0.6243743867994678,
+  "unmanaged_decode": 0.49241032317887956,
+  "corrected_decode": 0.4997365763854257
+ },
+ "ttft_corrected_minus_unmanaged": {
+  "mean": -0.09811104035780527,
+  "lo": -0.1948527530728571,
+  "hi": -0.0013693276427534373,
+  "below": 5,
+  "n": 5,
+  "wilcoxon_p": 0.0625
+ },
+ "decode_corrected_minus_unmanaged": {
+  "mean": 0.007326253206545963,
+  "lo": -0.011960461290249507,
+  "hi": 0.02661296770334143,
+  "below": 2,
+  "n": 5,
+  "wilcoxon_p": 0.3125
+ },
+ "shed_corrected": 8,
+ "shed_unmanaged": 0,
+ "M1": true,
+ "M2": true,
+ "M3": true,
+ "M4": true,
+ "reconstruction": {
+  "samples": 631,
+  "kcap": 613,
+  "mem_old": 2.0,
+  "mem_new": 0.0,
+  "freed": 2.0
+ },
+ "M5": true,
+ "peak_wired_max_gib": 13.05560302734375,
+ "M6": true,
+ "pressure_readable_all_cells": true
+}

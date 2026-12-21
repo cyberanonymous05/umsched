@@ -1,15 +1,16 @@
 # umsched -- memory behavior of concurrent small-language-model inference on a 16 GB unified-memory Mac
 
 Code and data for the manuscript *Memory Behavior of Concurrent Small-Language-Model Inference on a 16 GB Unified-Memory
-Apple-Silicon Device* (IEEE Access, manuscript Access-2026-57039, under review). Archived on Zenodo:
-[doi:10.5281/zenodo.24696883](https://doi.org/10.5281/zenodo.24696883) (v1.0.0; all versions: [doi:10.5281/zenodo.24696882](https://doi.org/10.5281/zenodo.24696882)). Contents: the measurement harness, every
+Apple-Silicon Device* (submitted to IEEE Access). Archived on Zenodo, all versions:
+[doi:10.5281/zenodo.24696882](https://doi.org/10.5281/zenodo.24696882); v1.0.0 is [doi:10.5281/zenodo.24696883](https://doi.org/10.5281/zenodo.24696883), and v1.1.0
+matches the third version of the manuscript. Contents: the measurement harness, every
 experiment script and its configuration, the analysis scripts, the replication kits for a second Mac and for NVIDIA
 GPUs, the processed results and the raw per-request measurements and host telemetry.
 
 **Where to start**
 - `CLAIMS.md` -- the claims register: every quantitative claim of the paper with the result file and the script that
   produce it, and its evidence grade.
-- `PREREGISTRATION.md` -- the protocol and its dated amendments (numbered to 55; 23 is unused), each written before the
+- `PREREGISTRATION.md` -- the protocol and its dated amendments (numbered to 57; 23 is unused), each written before the
   data it governs, with its predictions and outcome, including failed predictions and errors found in our own protocol.
   Each amendment names its experiment script, configuration and result files.
 - `LIMITATIONS.md` -- what the evidence does not show. `POSTHOC_REGISTER.md` -- every analysis not fixed in advance.
@@ -24,14 +25,17 @@ One device: Apple M5, 16 GB unified memory; four 4-bit models (0.6-4B parameters
   request 7-12 times slower.
 - **Abrupt failure.** Three induced kernel panics occurred at 14.88-14.89 GiB wired memory on this machine.
 - **8-bit KV cache** keeps quality within a pre-registered bound but raises peak memory at the default prefill chunk,
-  because quantized attention materializes its score matrix; a 256-token chunk saves 21-34% at 60-177% longer
-  time to first token. A second Mac (M2, 8 GB) reproduced these peaks within 0.007 GiB.
+  because quantized attention materializes its score matrix; with a 256-token chunk, single-model peak system wired memory
+  was 12-30% below a 16-bit cache (21-34% above the weights in MLX's counter) at 60-177% longer time to first token. A second Mac (M2, 8 GB) reproduced these peaks within 0.007 GiB.
 - **4-bit KV cache.** Uniform 4-bit quantization collapses three of nine models through their keys, which a key-outlier
   ratio does not predict; per-channel keys avoid it.
 - **Windowed caches.** The penalty of the stock rotating-window cache is mostly a masking bug, reproduced on NVIDIA hardware.
-- **Predictor.** A learned predictor cuts in-range peak-memory error 5.6-fold.
-- **Scheduling.** In a pre-registered comparison, admission control, concurrency caps and eviction did not improve
-  time-to-first-token attainment.
+- **Predictor.** A measured-footprint predictor cuts in-range peak-memory error 5.6-fold, but under concurrency system
+  wired memory exceeded the summed admission estimate plus a 1 GiB margin in 0.9% of samples, mostly within a second
+  after a request ended, so admission needs a guard on measured wired memory.
+- **Scheduling.** In a pre-registered comparison at 4 GiB of wired ballast, admission control, a concurrency cap and
+  eviction each lowered time-to-first-token attainment; a controller with two known defects corrected, rerun with its
+  unmanaged baseline on one OS build (Amendment 57), also lowered it.
 
 ## Layout
 - `umsched/` -- harness: telemetry (`sysmon`), wired `ballast`, workers, `runner`, `workload`, `policies`, `sim`,

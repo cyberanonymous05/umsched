@@ -31,9 +31,14 @@ class Verdict:
     detail: str
 
 
+_Q_HEADS = {"router": 16, "extractor": 32, "summarizer": 16, "reasoner": 32}   # num_attention_heads of the pinned configs (results/kv8_mechanism.csv)
+
+
 def _cfg_heads(target: str) -> int:
     import json
     import os
+    if target in _Q_HEADS:
+        return _Q_HEADS[target]
     local = os.path.join(STACK[target].resolve(), "config.json")
     if not os.path.exists(local):
         from huggingface_hub import try_to_load_from_cache
