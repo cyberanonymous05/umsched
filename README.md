@@ -2,7 +2,7 @@
 
 Code and data for the manuscript *Memory Behavior of Concurrent Small-Language-Model Inference on a 16 GB Unified-Memory
 Apple-Silicon Device* (submitted to IEEE Access). Archived on Zenodo, all versions:
-[doi:10.5281/zenodo.24696882](https://doi.org/10.5281/zenodo.24696882); v1.0.0 is [doi:10.5281/zenodo.24696883](https://doi.org/10.5281/zenodo.24696883), and v1.1.0
+[doi:10.5281/zenodo.24696882](https://doi.org/10.5281/zenodo.24696882); v1.0.0 is [doi:10.5281/zenodo.24696883](https://doi.org/10.5281/zenodo.24696883), and v1.1.0, [doi:10.5281/zenodo.25505886](https://doi.org/10.5281/zenodo.25505886),
 matches the third version of the manuscript. Contents: the measurement harness, every
 experiment script and its configuration, the analysis scripts, the replication kits for a second Mac and for NVIDIA
 GPUs, the processed results and the raw per-request measurements and host telemetry.
